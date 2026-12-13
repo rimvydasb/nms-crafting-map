@@ -6,6 +6,8 @@ Painless visual representation for every possible crafting and recipe combinatio
 
 Live page: [nmscd.com/crafting-map](https://nmscd.com/crafting-map/)
 
+This fork on GitHub Pages: [rimvydasb.github.io/nms-crafting-map](https://rimvydasb.github.io/nms-crafting-map/)
+
 originally created by [@akupiec](https://github.com/akupiec)
 
 
