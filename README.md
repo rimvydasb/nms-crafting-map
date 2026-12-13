@@ -22,20 +22,36 @@ npm run serve    # build, then serve _site/ at http://localhost:4173
 npm test         # prettier, type check, eslint, unit tests
 ```
 
+### Game data
+
+Items, values and recipes come from the game files, as extracted by [NMSE](https://github.com/vectorcmdr/NMSE).
+`data/source.json` names the version in use. See [data/README.md](data/README.md) for what the last update changed
+and the full update process. To update after a game update, ask Claude Code to "update the game
+data": it follows `.claude/skills/update-game-data/SKILL.md`. By hand:
+
+```sh
+npm run data:update -- --dry-run          # show what would change (newest NMSE commit)
+npm run data:update -- --ref <commit>     # write data/ and fetch icons of new items
+npm run data:check                        # compare values with the wiki (the wiki can lag behind the game)
+```
+
 ### Project structure
 
 ```
 index.html                 page entry (Vite)
 vite.config.ts             Vite + vitest config
 data/                      source of truth for items and recipes, bundled into the app by Vite
-  items.json, recipes.json   from the wiki scraper; overwritten by `npm run data:import`
-  manual/                    hand-added items and recipes; never touched by the scraper
+  items.json, recipes.json   generated from the game files by `npm run data:update`; do not edit by hand
+  source.json                which game data version they were generated from
+  scope.json                 which game items and recipes go on the map
+  manual/                    hand-added items and recipes; never touched by `data:update`
   archive/                   old CSV files, for reference only
 public/assets/             item icons, served as-is
 scripts/
   vite-plugin-game-data.ts   merges + validates data/ for `import gameData from "virtual:game-data"`
-  import-scraped.ts          converts scraper output into data/items.json + data/recipes.json
-  updaters/                  wiki scraper (legacy, `npm run data:scrape`)
+  update-game-data.ts        downloads the game data and regenerates data/ (`npm run data:update`)
+  lib/convertGameData.ts     the conversion and scope rules (pure, tested)
+  check-wiki-values.ts       compares item values with the wiki, lists obsolete items (`npm run data:check`)
 src/
   domain/                    data layer: types, validation, RecipeGraph, search. No D3, no DOM.
   data/                      creates the RecipeGraph from the bundled data

@@ -2,5 +2,4 @@
 *.iml
 /node_modules/
 /_site/
-/scripts/updaters/temps/
-/scripts/updaters/new_data.json
+/.cache/

@@ -4,13 +4,16 @@ import { GameDataSource, Item, RecipeSource } from "../../src/domain/types";
 
 type DataFiles = { readonly items: string; readonly recipes: string };
 
-/** Data produced by the wiki scraper (scripts/updaters). Overwritten by `npm run data:import`. */
-export const SCRAPED_FILES: DataFiles = { items: "data/items.json", recipes: "data/recipes.json" };
-/** Hand-added items and recipes. Never touched by the scraper. */
+/** Data generated from the game files by `npm run data:update`. Do not edit by hand. */
+export const GENERATED_FILES: DataFiles = { items: "data/items.json", recipes: "data/recipes.json" };
+/** Hand-added items and recipes. Never touched by `npm run data:update`. */
 export const MANUAL_FILES: DataFiles = { items: "data/manual/items.json", recipes: "data/manual/recipes.json" };
 
+/** Which game data version data/items.json and data/recipes.json were generated from. */
+export const SOURCE_FILE = "data/source.json";
+
 /** Every source file, e.g. for watching. */
-export const DATA_FILES = [SCRAPED_FILES.items, SCRAPED_FILES.recipes, MANUAL_FILES.items, MANUAL_FILES.recipes];
+export const DATA_FILES = [GENERATED_FILES.items, GENERATED_FILES.recipes, MANUAL_FILES.items, MANUAL_FILES.recipes];
 
 /** Item icons, served as-is by Vite from public/. */
 export const ASSETS_DIR = "public/assets";
@@ -39,7 +42,7 @@ export function mergeData(...sets: GameDataSource[]): GameDataSource {
 
 /** Reads and merges scraped and manual data. Does not validate: call validateGameData() on the result. */
 export function readSourceData(root = process.cwd()): GameDataSource {
-  return mergeData(readDataFiles(SCRAPED_FILES, root), readDataFiles(MANUAL_FILES, root));
+  return mergeData(readDataFiles(GENERATED_FILES, root), readDataFiles(MANUAL_FILES, root));
 }
 
 /** Returns the items whose icon file is missing from the assets folder. */

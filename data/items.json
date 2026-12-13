@@ -1,172 +1,145 @@
 [
   {
-    "id": "chromatic_metal",
-    "name": "Chromatic Metal",
-    "category": "Special",
-    "type": "Highly Refined Stellar Metal",
-    "value": 245,
-    "image": "chromatic_metal.png",
-    "wikiPath": "/wiki/Chromatic_Metal"
+    "id": "acid",
+    "name": "Acid",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 188000,
+    "image": "acid.png",
+    "wikiPath": "/wiki/Acid"
   },
   {
-    "id": "condensed_carbon",
-    "name": "Condensed Carbon",
-    "category": "Fuel",
-    "type": "Refined Organic Element",
-    "value": 24,
-    "image": "condensed_carbon.png",
-    "wikiPath": "/wiki/Condensed_Carbon"
+    "id": "activated_cadmium",
+    "name": "Activated Cadmium",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Red",
+    "value": 111,
+    "image": "activated_cadmium.png",
+    "wikiPath": "/wiki/Activated_Cadmium"
+  },
+  {
+    "id": "activated_copper",
+    "name": "Activated Copper",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Yellow",
+    "value": 75,
+    "image": "activated_copper.png",
+    "wikiPath": "/wiki/Activated_Copper"
+  },
+  {
+    "id": "activated_emeril",
+    "name": "Activated Emeril",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Green",
+    "value": 134,
+    "image": "activated_emeril.png",
+    "wikiPath": "/wiki/Activated_Emeril"
+  },
+  {
+    "id": "activated_indium",
+    "name": "Activated Indium",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Blue",
+    "value": 165,
+    "image": "activated_indium.png",
+    "wikiPath": "/wiki/Activated_Indium"
+  },
+  {
+    "id": "activated_quartzite",
+    "name": "Activated Quartzite",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Purple",
+    "value": 165,
+    "image": "activated_quartzite.png",
+    "wikiPath": "/wiki/Activated_Quartzite"
+  },
+  {
+    "id": "albumen_pearl_orb",
+    "name": "Albumen Pearl Orb",
+    "category": "",
+    "type": "Orb Plant",
+    "value": 3,
+    "image": "albumen_pearl_orb.png",
+    "wikiPath": "/wiki/Albumen_Pearl_Orb"
+  },
+  {
+    "id": "amino_chamber",
+    "name": "Amino Chamber",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 12300,
+    "image": "amino_chamber.png",
+    "wikiPath": "/wiki/Amino_Chamber"
+  },
+  {
+    "id": "ammonia",
+    "name": "Ammonia",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "ammonia.png",
+    "wikiPath": "/wiki/Ammonia"
   },
   {
     "id": "antimatter",
     "name": "Antimatter",
-    "category": "Component",
+    "category": "",
     "type": "Crafted Technology Component",
     "value": 5233,
     "image": "antimatter.png",
     "wikiPath": "/wiki/Antimatter"
   },
   {
-    "id": "metal_plating",
-    "name": "Metal Plating",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 800,
-    "image": "metal_plating.png",
-    "wikiPath": "/wiki/Metal_Plating"
-  },
-  {
-    "id": "ionised_cobalt",
-    "name": "Ionised Cobalt",
-    "category": "Earth",
-    "type": "Processed Subterranean Mineral",
-    "value": 401,
-    "image": "ionised_cobalt.png",
-    "wikiPath": "/wiki/Ionised_Cobalt"
-  },
-  {
-    "id": "gold",
-    "name": "Gold",
-    "category": "Exotic",
-    "type": "Valuable Asteroid Mineral",
-    "value": 353,
-    "image": "gold.png",
-    "wikiPath": "/wiki/Gold"
-  },
-  {
-    "id": "platinum",
-    "name": "Platinum",
-    "category": "Exotic",
-    "type": "Valuable Asteroid Mineral",
-    "value": 505,
-    "image": "platinum.png",
-    "wikiPath": "/wiki/Platinum"
-  },
-  {
     "id": "antimatter_housing",
     "name": "Antimatter Housing",
-    "category": "Component",
+    "category": "",
     "type": "Crafted Technology Component",
     "value": 6500,
     "image": "antimatter_housing.png",
     "wikiPath": "/wiki/Antimatter_Housing"
   },
   {
-    "id": "magnetic_resonator",
-    "name": "Magnetic Resonator",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 6150,
-    "image": "magnetic_resonator.png",
-    "wikiPath": "/wiki/Magnetic_Resonator"
-  },
-  {
-    "id": "quantum_computer",
-    "name": "Quantum Computer",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 4200,
-    "image": "quantum_computer.png",
-    "wikiPath": "/wiki/Quantum_Computer"
-  },
-  {
-    "id": "microprocessor",
-    "name": "Microprocessor",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 2000,
-    "image": "microprocessor.png",
-    "wikiPath": "/wiki/Microprocessor"
-  },
-  {
-    "id": "life_support_gel",
-    "name": "Life Support Gel",
-    "category": "Consumable",
-    "type": "Portable Life Support Power",
-    "value": 200,
-    "image": "life_support_gel.png",
-    "wikiPath": "/wiki/Life_Support_Gel"
-  },
-  {
-    "id": "sodium_nitrate",
-    "name": "Sodium Nitrate",
-    "category": "Catalyst",
-    "type": "Refined Catalytic Element",
-    "value": 82,
-    "image": "sodium_nitrate.png",
-    "wikiPath": "/wiki/Sodium_Nitrate"
-  },
-  {
-    "id": "oxygen",
-    "name": "Oxygen",
-    "category": "Fuel",
-    "type": "Concentrated Liquid Fuel",
-    "value": 34,
-    "image": "oxygen.png",
-    "wikiPath": "/wiki/Oxygen"
-  },
-  {
-    "id": "ferrite_dust",
-    "name": "Ferrite Dust",
-    "category": "Metal",
-    "type": "Metallic Mineral Extract",
-    "value": 14,
-    "image": "ferrite_dust.png",
-    "wikiPath": "/wiki/Ferrite_Dust"
-  },
-  {
-    "id": "emeril",
-    "name": "Emeril",
+    "id": "aronium",
+    "name": "Aronium",
     "category": "",
-    "type": "Refined Stellar Metal: Green",
-    "value": 348,
-    "image": "emeril.png",
-    "wikiPath": "/wiki/Emeril"
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "aronium.png",
+    "wikiPath": "/wiki/Aronium"
   },
   {
-    "id": "solar_mirror",
-    "name": "Solar Mirror",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 6150,
-    "image": "solar_mirror.png",
-    "wikiPath": "/wiki/Solar_Mirror"
+    "id": "atlantideum",
+    "name": "Atlantideum",
+    "category": "Special",
+    "type": "Disharmonic Metal",
+    "value": 138,
+    "image": "atlantideum.png",
+    "wikiPath": "/wiki/Atlantideum"
   },
   {
-    "id": "indium",
-    "name": "Indium",
-    "category": "",
-    "type": "Refined Stellar Metal: Blue",
-    "value": 464,
-    "image": "indium.png",
-    "wikiPath": "/wiki/Indium"
+    "id": "basalt",
+    "name": "Basalt",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "basalt.png",
+    "wikiPath": "/wiki/Basalt"
+  },
+  {
+    "id": "cactus_flesh",
+    "name": "Cactus Flesh",
+    "category": "Flora",
+    "type": "Harvested Agricultural Substance",
+    "value": 28,
+    "image": "cactus_flesh.png",
+    "wikiPath": "/wiki/Cactus_Flesh"
   },
   {
     "id": "cadmium",
     "name": "Cadmium",
-    "category": "",
+    "category": "Stellar",
     "type": "Refined Stellar Metal: Red",
-    "value": 234,
+    "value": 83,
     "image": "cadmium.png",
     "wikiPath": "/wiki/Cadmium"
   },
@@ -182,74 +155,173 @@
   {
     "id": "carbon_nanotubes",
     "name": "Carbon Nanotubes",
-    "category": "Component",
+    "category": "",
     "type": "Crafted Technology Component",
     "value": 500,
     "image": "carbon_nanotubes.png",
     "wikiPath": "/wiki/Carbon_Nanotubes"
   },
   {
-    "id": "hermetic_seal",
-    "name": "Hermetic Seal",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 800,
-    "image": "hermetic_seal.png",
-    "wikiPath": "/wiki/Hermetic_Seal"
+    "id": "chlorine",
+    "name": "Chlorine",
+    "category": "Earth",
+    "type": "Processed Aquatic Mineral",
+    "value": 205,
+    "image": "chlorine.png",
+    "wikiPath": "/wiki/Chlorine"
+  },
+  {
+    "id": "chromatic_metal",
+    "name": "Chromatic Metal",
+    "category": "Special",
+    "type": "Highly Refined Stellar Metal",
+    "value": 88,
+    "image": "chromatic_metal.png",
+    "wikiPath": "/wiki/Chromatic_Metal"
+  },
+  {
+    "id": "circuit_board",
+    "name": "Circuit Board",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 916250,
+    "image": "circuit_board.png",
+    "wikiPath": "/wiki/Circuit_Board"
+  },
+  {
+    "id": "cobalt",
+    "name": "Cobalt",
+    "category": "Earth",
+    "type": "Subterranean Mineral",
+    "value": 76,
+    "image": "cobalt.png",
+    "wikiPath": "/wiki/Cobalt"
+  },
+  {
+    "id": "comet_dust",
+    "name": "Comet Dust",
+    "category": "Special",
+    "type": "Condensate Powder",
+    "value": 190,
+    "image": "comet_dust.png",
+    "wikiPath": "/wiki/Comet_Dust"
+  },
+  {
+    "id": "condensed_carbon",
+    "name": "Condensed Carbon",
+    "category": "Fuel",
+    "type": "Refined Organic Element",
+    "value": 24,
+    "image": "condensed_carbon.png",
+    "wikiPath": "/wiki/Condensed_Carbon"
+  },
+  {
+    "id": "consciousness_bridge",
+    "name": "Consciousness Bridge",
+    "category": "",
+    "type": "Reactivated Neural Ladder",
+    "value": 1616,
+    "image": "consciousness_bridge.png",
+    "wikiPath": "/wiki/Consciousness_Bridge"
   },
   {
     "id": "copper",
     "name": "Copper",
-    "category": "",
+    "category": "Stellar",
     "type": "Refined Stellar Metal: Yellow",
-    "value": 121,
+    "value": 41,
     "image": "copper.png",
     "wikiPath": "/wiki/Copper"
   },
   {
-    "id": "amino_chamber",
-    "name": "Amino Chamber",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 12300,
-    "image": "amino_chamber.png",
-    "wikiPath": "/wiki/Amino_Chamber"
+    "id": "corrupted_ichor",
+    "name": "Corrupted Ichor",
+    "category": "Special",
+    "type": "Corrosive Biofluid",
+    "value": 1616,
+    "image": "corrupted_ichor.png",
+    "wikiPath": "/wiki/Corrupted_Ichor"
   },
   {
-    "id": "sodium",
-    "name": "Sodium",
-    "category": "Catalyst",
-    "type": "Unrefined Catalytic Element",
-    "value": 41,
-    "image": "sodium.png",
-    "wikiPath": "/wiki/Sodium"
+    "id": "creature_pellets",
+    "name": "Creature Pellets",
+    "category": "",
+    "type": "Compressed Nutrients",
+    "value": 20,
+    "image": "creature_pellets.png",
+    "wikiPath": "/wiki/Creature_Pellets"
   },
   {
-    "id": "magnetised_ferrite",
-    "name": "Magnetised Ferrite",
-    "category": "Metal",
-    "type": "Charged Metallic Element",
-    "value": 82,
-    "image": "magnetised_ferrite.png",
-    "wikiPath": "/wiki/Magnetised_Ferrite"
+    "id": "cryo_pump",
+    "name": "Cryo-pump",
+    "category": "",
+    "type": "Manufactured Gas Product",
+    "value": 1500000,
+    "image": "cryo-pump.png",
+    "wikiPath": "/wiki/Cryo-Pump"
   },
   {
-    "id": "hydraulic_wiring",
-    "name": "Hydraulic Wiring",
-    "category": "Component",
-    "type": "Crafted Technology Component",
-    "value": 3600,
-    "image": "hydraulic_wiring.png",
-    "wikiPath": "/wiki/Hydraulic_Wiring"
+    "id": "cryogenic_chamber",
+    "name": "Cryogenic Chamber",
+    "category": "",
+    "type": "Advanced Crafted Product",
+    "value": 3800000,
+    "image": "cryogenic_chamber.png",
+    "wikiPath": "/wiki/Cryogenic_Chamber"
   },
   {
-    "id": "salt",
-    "name": "Salt",
+    "id": "crystal_sulphide",
+    "name": "Crystal Sulphide",
+    "category": "",
+    "type": "Compressed Mineral",
+    "value": 7800,
+    "image": "crystal_sulphide.png",
+    "wikiPath": "/wiki/Crystal_Sulphide"
+  },
+  {
+    "id": "crystallised_helium",
+    "name": "Crystallised Helium",
     "category": "Earth",
-    "type": "Aquatic Mineral Extract",
-    "value": 299,
-    "image": "salt.png",
-    "wikiPath": "/wiki/Salt"
+    "type": "Localised Earth Element",
+    "value": 82,
+    "image": "crystallised_helium.png",
+    "wikiPath": "/wiki/Crystallised_Helium"
+  },
+  {
+    "id": "cursed_dust",
+    "name": "Cursed Dust",
+    "category": "Special",
+    "type": "Ashes of Despair",
+    "value": 959,
+    "image": "cursed_dust.png",
+    "wikiPath": "/wiki/Cursed_Dust"
+  },
+  {
+    "id": "cyto_phosphate",
+    "name": "Cyto-phosphate",
+    "category": "Earth",
+    "type": "Organic Compound",
+    "value": 201,
+    "image": "cyto-phosphate.png",
+    "wikiPath": "/wiki/Cyto-Phosphate"
+  },
+  {
+    "id": "deep_space_lure",
+    "name": "Deep-space Lure",
+    "category": "",
+    "type": "Anomaly Attraction Device",
+    "value": 3200,
+    "image": "deep_space_lure.png",
+    "wikiPath": "/wiki/Deep-space_Lure"
+  },
+  {
+    "id": "deuterium",
+    "name": "Deuterium",
+    "category": "Earth",
+    "type": "High Energy Substance",
+    "value": 34,
+    "image": "deuterium.png",
+    "wikiPath": "/wiki/Deuterium"
   },
   {
     "id": "di_hydrogen",
@@ -263,119 +335,65 @@
   {
     "id": "di_hydrogen_jelly",
     "name": "Di-hydrogen Jelly",
-    "category": "Component",
+    "category": "",
     "type": "Portable Life Support Power",
     "value": 200,
     "image": "di-hydrogen_jelly.png",
     "wikiPath": "/wiki/Di-hydrogen_Jelly"
   },
   {
-    "id": "creature_pellets",
-    "name": "Creature Pellets",
-    "category": "Consumable",
-    "type": "Compressed Nutrients",
-    "value": 20,
-    "image": "creature_pellets.png",
-    "wikiPath": "/wiki/Creature_Pellets"
-  },
-  {
-    "id": "mordite",
-    "name": "Mordite",
-    "category": "Earth",
-    "type": "Harvested Substance",
-    "value": 40,
-    "image": "mordite.png",
-    "wikiPath": "/wiki/Mordite"
-  },
-  {
-    "id": "ammonia",
-    "name": "Ammonia",
-    "category": "Earth",
-    "type": "Localised Earth Element",
-    "value": 62,
-    "image": "ammonia.png",
-    "wikiPath": "/wiki/Ammonia"
-  },
-  {
-    "id": "phosphorus",
-    "name": "Phosphorus",
-    "category": "Earth",
-    "type": "Localised Earth Element",
-    "value": 62,
-    "image": "phosphorus.png",
-    "wikiPath": "/wiki/Phosphorus"
-  },
-  {
-    "id": "tritium",
-    "name": "Tritium",
-    "category": "Exotic",
-    "type": "Neutron-Rich Fuel Element",
-    "value": 6,
-    "image": "tritium.png",
-    "wikiPath": "/wiki/Tritium"
-  },
-  {
     "id": "dioxite",
     "name": "Dioxite",
     "category": "Earth",
-    "type": "Localized Earth Element",
+    "type": "Localised Earth Element",
     "value": 62,
     "image": "dioxite.png",
     "wikiPath": "/wiki/Dioxite"
   },
   {
-    "id": "chlorine",
-    "name": "Chlorine",
-    "category": "Earth",
-    "type": "Processed Aquatic Mineral",
-    "value": 602,
-    "image": "chlorine.png",
-    "wikiPath": "/wiki/Chlorine"
+    "id": "dirty_bronze",
+    "name": "Dirty Bronze",
+    "category": "",
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "dirty_bronze.png",
+    "wikiPath": "/wiki/Dirty_Bronze"
   },
   {
-    "id": "uranium",
-    "name": "Uranium",
-    "category": "Earth",
-    "type": "Localised Earth Element",
-    "value": 62,
-    "image": "uranium.png",
-    "wikiPath": "/wiki/Uranium"
+    "id": "echinocactus",
+    "name": "Echinocactus",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "echinocactus.png",
+    "wikiPath": "/wiki/Echinocactus"
   },
   {
-    "id": "ion_battery",
-    "name": "Ion Battery",
-    "category": "Consumable",
-    "type": "Portable Energy Storage",
-    "value": 200,
-    "image": "ion_battery.png",
-    "wikiPath": "/wiki/Ion_Battery"
+    "id": "emeril",
+    "name": "Emeril",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Green",
+    "value": 114,
+    "image": "emeril.png",
+    "wikiPath": "/wiki/Emeril"
   },
   {
-    "id": "paraffinium",
-    "name": "Paraffinium",
-    "category": "Earth",
-    "type": "Localised Earth Element",
-    "value": 62,
-    "image": "paraffinium.png",
-    "wikiPath": "/wiki/Paraffinium"
+    "id": "enriched_carbon",
+    "name": "Enriched Carbon",
+    "category": "",
+    "type": "Enhanced Gas Product",
+    "value": 50000,
+    "image": "enriched_carbon.png",
+    "wikiPath": "/wiki/Enriched_Carbon"
   },
   {
-    "id": "pure_ferrite",
-    "name": "Pure Ferrite",
-    "category": "Metal",
-    "type": "Processed Metallic Minerals",
-    "value": 28,
-    "image": "pure_ferrite.png",
-    "wikiPath": "/wiki/Pure_Ferrite"
-  },
-  {
-    "id": "poly_fibre",
-    "name": "Poly Fibre",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 130000,
-    "image": "poly_fibre.png",
-    "wikiPath": "/wiki/Poly_Fibre"
+    "id": "explosive_drones",
+    "name": "Explosive Drones",
+    "category": "",
+    "type": "Consumable Frigate Upgrade",
+    "value": 75000,
+    "image": "explosive_drones.png",
+    "wikiPath": "/wiki/Explosive_Drones"
   },
   {
     "id": "faecium",
@@ -387,139 +405,58 @@
     "wikiPath": "/wiki/Faecium"
   },
   {
-    "id": "crystal_sulphide",
-    "name": "Crystal Sulphide",
-    "category": "Tradeable",
-    "type": "Compressed Mineral",
-    "value": 7410,
-    "image": "crystal_sulphide.png",
-    "wikiPath": "/wiki/Crystal_Sulphide"
+    "id": "ferrite_dust",
+    "name": "Ferrite Dust",
+    "category": "Metal",
+    "type": "Metallic Mineral Extract",
+    "value": 14,
+    "image": "ferrite_dust.png",
+    "wikiPath": "/wiki/Ferrite_Dust"
   },
   {
-    "id": "silver",
-    "name": "Silver",
-    "category": "Exotic",
-    "type": "Valuable Asteroid Mineral",
-    "value": 186,
-    "image": "silver.png",
-    "wikiPath": "/wiki/Silver"
+    "id": "flesh_rope",
+    "name": "Flesh Rope",
+    "category": "",
+    "type": "Intestinal Fragment",
+    "value": 16016,
+    "image": "flesh_rope.png",
+    "wikiPath": "/wiki/Flesh_Rope"
   },
   {
-    "id": "save_point",
-    "name": "Save Point",
-    "category": "Portable",
-    "type": "Constructed Technology",
-    "value": 2,
-    "image": "save_point.png",
-    "wikiPath": "/wiki/Save_Point"
-  },
-  {
-    "id": "living_pearl",
-    "name": "Living Pearl",
-    "category": "Tradeable",
-    "type": "Semi-Conscious Gemstone",
-    "value": 4797.5,
-    "image": "living_pearl.png",
-    "wikiPath": "/wiki/Living_Pearl"
-  },
-  {
-    "id": "starship_launch_fuel",
-    "name": "Starship Launch Fuel",
-    "category": "Consumable",
-    "type": "Stabilised Di-hydrogen Fuel",
-    "value": 450,
-    "image": "starship_launch_fuel.png",
-    "wikiPath": "/wiki/Starship_Launch_Fuel"
-  },
-  {
-    "id": "unstable_plasma",
-    "name": "Unstable Plasma",
-    "category": "Consumable",
-    "type": "Plasma Launcher Recharge",
-    "value": 5750,
-    "image": "unstable_plasma.png",
-    "wikiPath": "/wiki/Unstable_Plasma"
-  },
-  {
-    "id": "mineral_compressor",
-    "name": "Mineral Compressor",
-    "category": "Consumable",
-    "type": "Consumable Frigate Upgrade",
-    "value": 75000,
-    "image": "mineral_compressor.png",
-    "wikiPath": "/wiki/Mineral_Compressor"
-  },
-  {
-    "id": "holographic_analyser",
-    "name": "Holographic Analyser",
-    "category": "Consumable",
-    "type": "Consumable Frigate Upgrade",
-    "value": 75000,
-    "image": "holographic_analyser.png",
-    "wikiPath": "/wiki/Holographic_Analyser"
-  },
-  {
-    "id": "mind_control_device",
-    "name": "Mind Control Device",
-    "category": "Consumable",
-    "type": "Consumable Frigate Upgrade",
-    "value": 75000,
-    "image": "mind_control_device.png",
-    "wikiPath": "/wiki/Mind_Control_Device"
-  },
-  {
-    "id": "fuel_oxidiser",
-    "name": "Fuel Oxidiser",
-    "category": "Consumable",
-    "type": "Consumable Frigate Upgrade",
-    "value": 75000,
-    "image": "fuel_oxidiser.png",
-    "wikiPath": "/wiki/Fuel_Oxidiser"
-  },
-  {
-    "id": "explosive_drones",
-    "name": "Explosive Drones",
-    "category": "Consumable",
-    "type": "Consumable Frigate Upgrade",
-    "value": 75000,
-    "image": "explosive_drones.png",
-    "wikiPath": "/wiki/Explosive_Drones"
-  },
-  {
-    "id": "fungal_mould",
-    "name": "Fungal Mould",
-    "category": "Flora",
-    "type": "Harvested Agricultural Substance",
+    "id": "fragmented_qualia",
+    "name": "Fragmented Qualia",
+    "category": "Special",
+    "type": "Soul Fragment",
     "value": 16,
-    "image": "fungal_mould.png",
-    "wikiPath": "/wiki/Fungal_Mould"
+    "image": "fragmented_qualia.png",
+    "wikiPath": "/wiki/Fragmented_Qualia"
   },
   {
-    "id": "acid",
-    "name": "Acid",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 188000,
-    "image": "acid.png",
-    "wikiPath": "/wiki/Acid"
+    "id": "frigate_fuel_100_tonnes",
+    "name": "Frigate Fuel (100 Tonnes)",
+    "category": "",
+    "type": "Stabilised Di-hydrogen Fuel",
+    "value": 40000,
+    "image": "frigate_fuel_100_tonnes.png",
+    "wikiPath": "/wiki/Frigate_Fuel_(100_Tonnes)"
   },
   {
-    "id": "liquid_explosive",
-    "name": "Liquid Explosive",
-    "category": "Component",
-    "type": "Advanced Agricultural Product",
-    "value": 800500,
-    "image": "liquid_explosive.png",
-    "wikiPath": "/wiki/Liquid_Explosive"
+    "id": "frigate_fuel_200_tonnes",
+    "name": "Frigate Fuel (200 Tonnes)",
+    "category": "",
+    "type": "Stabilised Di-hydrogen Fuel",
+    "value": 80000,
+    "image": "frigate_fuel_200_tonnes.png",
+    "wikiPath": "/wiki/Frigate_Fuel_(200_Tonnes)"
   },
   {
-    "id": "unstable_gel",
-    "name": "Unstable Gel",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 50000,
-    "image": "unstable_gel.png",
-    "wikiPath": "/wiki/Unstable_Gel"
+    "id": "frigate_fuel_50_tonnes",
+    "name": "Frigate Fuel (50 Tonnes)",
+    "category": "",
+    "type": "Stabilised Di-hydrogen Fuel",
+    "value": 20000,
+    "image": "frigate_fuel_50_tonnes.png",
+    "wikiPath": "/wiki/Frigate_Fuel_(50_Tonnes)"
   },
   {
     "id": "frost_crystal",
@@ -531,112 +468,58 @@
     "wikiPath": "/wiki/Frost_Crystal"
   },
   {
-    "id": "glass",
-    "name": "Glass",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 200,
-    "image": "glass.png",
-    "wikiPath": "/wiki/Glass"
+    "id": "frostwort",
+    "name": "Frostwort",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "frostwort.png",
+    "wikiPath": "/wiki/Frostwort"
   },
   {
-    "id": "cyto_phosphate",
-    "name": "Cyto-Phosphate",
-    "category": "Earth",
-    "type": "Organic Compound",
-    "value": 201,
-    "image": "cyto-phosphate.png",
-    "wikiPath": "/wiki/Cyto-Phosphate"
+    "id": "fuel_oxidiser",
+    "name": "Fuel Oxidiser",
+    "category": "",
+    "type": "Consumable Frigate Upgrade",
+    "value": 75000,
+    "image": "fuel_oxidiser.png",
+    "wikiPath": "/wiki/Fuel_Oxidiser"
   },
   {
-    "id": "silicate_powder",
-    "name": "Silicate Powder",
-    "category": "Metal",
-    "type": "Abundant Mineral",
-    "value": 2,
-    "image": "silicate_powder.png",
-    "wikiPath": "/wiki/Silicate_Powder"
+    "id": "fungal_cluster",
+    "name": "Fungal Cluster",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "fungal_cluster.png",
+    "wikiPath": "/wiki/Fungal_Cluster"
   },
   {
-    "id": "living_glass",
-    "name": "Living Glass",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 566000,
-    "image": "living_glass.png",
-    "wikiPath": "/wiki/Living_Glass"
-  },
-  {
-    "id": "lubricant",
-    "name": "Lubricant",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 110000,
-    "image": "lubricant.png",
-    "wikiPath": "/wiki/Lubricant"
-  },
-  {
-    "id": "solanium",
-    "name": "Solanium",
+    "id": "fungal_mould",
+    "name": "Fungal Mould",
     "category": "Flora",
     "type": "Harvested Agricultural Substance",
-    "value": 70,
-    "image": "solanium.png",
-    "wikiPath": "/wiki/Solanium"
-  },
-  {
-    "id": "heat_capacitor",
-    "name": "Heat Capacitor",
-    "category": "Component",
-    "type": "Advanced Agricultural Product",
-    "value": 180000,
-    "image": "heat_capacitor.png",
-    "wikiPath": "/wiki/Heat_Capacitor"
-  },
-  {
-    "id": "circuit_board",
-    "name": "Circuit Board",
-    "category": "Tradeable",
-    "type": "Advanced Agricultural Product",
-    "value": 916250,
-    "image": "circuit_board.png",
-    "wikiPath": "/wiki/Circuit_Board"
-  },
-  {
-    "id": "portable_reactor",
-    "name": "Portable Reactor",
-    "category": "Tradeable",
-    "type": "Advanced Crafted Product",
-    "value": 4200000,
-    "image": "portable_reactor.png",
-    "wikiPath": "/wiki/Portable_Reactor"
+    "value": 16,
+    "image": "fungal_mould.png",
+    "wikiPath": "/wiki/Fungal_Mould"
   },
   {
     "id": "fusion_accelerant",
     "name": "Fusion Accelerant",
-    "category": "Tradeable",
+    "category": "",
     "type": "Manufactured Gas Product",
     "value": 1500000,
     "image": "fusion_accelerant.png",
     "wikiPath": "/wiki/Fusion_Accelerant"
   },
   {
-    "id": "cryogenic_chamber",
-    "name": "Cryogenic Chamber",
-    "category": "Tradeable",
-    "type": "Advanced Crafted Product",
-    "value": 3800000,
-    "image": "cryogenic_chamber.png",
-    "wikiPath": "/wiki/Cryogenic_Chamber"
-  },
-  {
-    "id": "cryo_pump",
-    "name": "Cryo-Pump",
-    "category": "Tradeable",
-    "type": "Manufactured Gas Product",
-    "value": 1500000,
-    "image": "cryo-pump.png",
-    "wikiPath": "/wiki/Cryo-Pump"
+    "id": "fusion_ignitor",
+    "name": "Fusion Ignitor",
+    "category": "",
+    "type": "Highly Refined Technology",
+    "value": 15600000,
+    "image": "fusion_ignitor.png",
+    "wikiPath": "/wiki/Fusion_Ignitor"
   },
   {
     "id": "gamma_root",
@@ -648,382 +531,112 @@
     "wikiPath": "/wiki/Gamma_Root"
   },
   {
-    "id": "cactus_flesh",
-    "name": "Cactus Flesh",
-    "category": "Flora",
-    "type": "Harvested Agricultural Substance",
-    "value": 28,
-    "image": "cactus_flesh.png",
-    "wikiPath": "/wiki/Cactus_Flesh"
-  },
-  {
-    "id": "star_bulb",
-    "name": "Star Bulb",
-    "category": "Flora",
-    "type": "Harvested Agricultural Substance",
-    "value": 32,
-    "image": "star_bulb.png",
-    "wikiPath": "/wiki/Star_Bulb"
-  },
-  {
-    "id": "kelp_sac",
-    "name": "Kelp Sac",
-    "category": "Flora",
-    "type": "Harvested Agricultural Substance",
-    "value": 41,
-    "image": "kelp_sac.png",
-    "wikiPath": "/wiki/Kelp_Sac"
-  },
-  {
-    "id": "activated_copper",
-    "name": "Activated Copper",
+    "id": "gamma_weed",
+    "name": "Gamma Weed",
     "category": "",
-    "type": "Refined Stellar Metal: Yellow",
-    "value": 245,
-    "image": "activated_copper.png",
-    "wikiPath": "/wiki/Activated_Copper"
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "gamma_weed.png",
+    "wikiPath": "/wiki/Gamma_Weed"
   },
   {
-    "id": "activated_cadmium",
-    "name": "Activated Cadmium",
-    "category": "",
-    "type": "Refined Stellar Metal: Red",
-    "value": 450,
-    "image": "activated_cadmium.png",
-    "wikiPath": "/wiki/Activated_Cadmium"
-  },
-  {
-    "id": "activated_emeril",
-    "name": "Activated Emeril",
-    "category": "",
-    "type": "Refined Stellar Metal: Green",
-    "value": 696,
-    "image": "activated_emeril.png",
-    "wikiPath": "/wiki/Activated_Emeril"
-  },
-  {
-    "id": "activated_indium",
-    "name": "Activated Indium",
-    "category": "",
-    "type": "Refined Stellar Metal: Blue",
-    "value": 949,
-    "image": "activated_indium.png",
-    "wikiPath": "/wiki/Activated_Indium"
-  },
-  {
-    "id": "pugneum",
-    "name": "Pugneum",
+    "id": "gelatinous_fibres",
+    "name": "Gelatinous Fibres",
     "category": "Special",
-    "type": "Anomalous Material",
-    "value": 138,
-    "image": "pugneum.png",
-    "wikiPath": "/wiki/Pugneum"
-  },
-  {
-    "id": "hypnotic_eye",
-    "name": "Hypnotic Eye",
-    "category": "Tradeable",
-    "type": "Horrific Sample",
-    "value": 57000,
-    "image": "hypnotic_eye.png",
-    "wikiPath": "/wiki/Hypnotic_Eye"
-  },
-  {
-    "id": "nitrogen",
-    "name": "Nitrogen",
-    "category": "Earth",
-    "type": "Compressed Atmospheric Gas",
-    "value": 20,
-    "image": "nitrogen.png",
-    "wikiPath": "/wiki/Nitrogen"
-  },
-  {
-    "id": "radon",
-    "name": "Radon",
-    "category": "Earth",
-    "type": "Compressed Atmospheric Gas",
-    "value": 20,
-    "image": "radon.png",
-    "wikiPath": "/wiki/Radon"
-  },
-  {
-    "id": "sulphurine",
-    "name": "Sulphurine",
-    "category": "Earth",
-    "type": "Compressed Atmospheric Gas",
-    "value": 20,
-    "image": "sulphurine.png",
-    "wikiPath": "/wiki/Sulphurine"
-  },
-  {
-    "id": "enriched_carbon",
-    "name": "Enriched Carbon",
-    "category": "Tradeable",
-    "type": "Enhanced Gas Product",
-    "value": 50000,
-    "image": "enriched_carbon.png",
-    "wikiPath": "/wiki/Enriched_Carbon"
-  },
-  {
-    "id": "nitrogen_salt",
-    "name": "Nitrogen Salt",
-    "category": "Tradeable",
-    "type": "Enhanced Gas Product",
-    "value": 50000,
-    "image": "nitrogen_salt.png",
-    "wikiPath": "/wiki/Nitrogen_Salt"
-  },
-  {
-    "id": "cobalt",
-    "name": "Cobalt",
-    "category": "Earth",
-    "type": "Subterranean Mineral",
-    "value": 198,
-    "image": "cobalt.png",
-    "wikiPath": "/wiki/Cobalt"
-  },
-  {
-    "id": "thermic_condensate",
-    "name": "Thermic Condensate",
-    "category": "Tradeable",
-    "type": "Enhanced Gas Product",
-    "value": 50000,
-    "image": "thermic_condensate.png",
-    "wikiPath": "/wiki/Thermic_Condensate"
-  },
-  {
-    "id": "marrow_bulb",
-    "name": "Marrow Bulb",
-    "category": "Flora",
-    "type": "Harvested Agricultural Substance",
-    "value": 41,
-    "image": "marrow_bulb.png",
-    "wikiPath": "/wiki/Marrow_Bulb"
-  },
-  {
-    "id": "aronium",
-    "name": "Aronium",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "aronium.png",
-    "wikiPath": "/wiki/Aronium"
-  },
-  {
-    "id": "grantine",
-    "name": "Grantine",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "grantine.png",
-    "wikiPath": "/wiki/Grantine"
-  },
-  {
-    "id": "herox",
-    "name": "Herox",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "herox.png",
-    "wikiPath": "/wiki/Herox"
-  },
-  {
-    "id": "magno_gold",
-    "name": "Magno-Gold",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "magno-gold.png",
-    "wikiPath": "/wiki/Magno-Gold"
-  },
-  {
-    "id": "deuterium",
-    "name": "Deuterium",
-    "category": "Earth",
-    "type": "High Energy Substance",
-    "value": 34,
-    "image": "deuterium.png",
-    "wikiPath": "/wiki/Deuterium"
-  },
-  {
-    "id": "lemmium",
-    "name": "Lemmium",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "lemmium.png",
-    "wikiPath": "/wiki/Lemmium"
-  },
-  {
-    "id": "residual_goop",
-    "name": "Residual Goop",
-    "category": "Special",
-    "type": "Junk",
-    "value": 20,
-    "image": "residual_goop.png",
-    "wikiPath": "/wiki/Residual_Goop"
-  },
-  {
-    "id": "walker_brain",
-    "name": "Walker Brain",
-    "category": "Component",
-    "type": "Contraband",
-    "value": 35000,
-    "image": "walker_brain.png",
-    "wikiPath": "/wiki/Walker_Brain"
-  },
-  {
-    "id": "quad_servo",
-    "name": "Quad Servo",
-    "category": "Component",
-    "type": "Contraband",
-    "value": 20000,
-    "image": "quad_servo.png",
-    "wikiPath": "/wiki/Quad_Servo"
-  },
-  {
-    "id": "plutonium",
-    "name": "Plutonium",
-    "category": "",
-    "type": "Isotope",
-    "value": 41,
-    "image": "plutonium.png",
-    "wikiPath": "/wiki/Plutonium"
-  },
-  {
-    "id": "starshield_battery",
-    "name": "Starshield Battery",
-    "category": "Consumable",
-    "type": "Portable Energy Storage",
-    "value": 500,
-    "image": "starshield_battery.png",
-    "wikiPath": "/wiki/Starshield_Battery"
-  },
-  {
-    "id": "dirty_bronze",
-    "name": "Dirty Bronze",
-    "category": "Tradeable",
-    "type": "Alloy Metal",
-    "value": 25000,
-    "image": "dirty_bronze.png",
-    "wikiPath": "/wiki/Dirty_Bronze"
-  },
-  {
-    "id": "pyrite",
-    "name": "Pyrite",
-    "category": "Earth",
-    "type": "Localised Earth Element",
-    "value": 62,
-    "image": "pyrite.png",
-    "wikiPath": "/wiki/Pyrite"
-  },
-  {
-    "id": "nanite_cluster",
-    "name": "Nanite Cluster",
-    "category": "Special",
-    "type": "Technological Currency",
-    "value": null,
-    "image": "nanite_cluster.png",
-    "wikiPath": "/wiki/Nanite_Cluster"
+    "type": "Biometallic Strands",
+    "value": 235,
+    "image": "gelatinous_fibres.png",
+    "wikiPath": "/wiki/Gelatinous_Fibres"
   },
   {
     "id": "geodesite",
     "name": "Geodesite",
-    "category": "Tradeable",
+    "category": "",
     "type": "Enriched Alloy Metal",
     "value": 150000,
     "image": "geodesite.png",
     "wikiPath": "/wiki/Geodesite"
   },
   {
-    "id": "iridesite",
-    "name": "Iridesite",
-    "category": "Tradeable",
-    "type": "Enriched Alloy Metal",
-    "value": 150000,
-    "image": "iridesite.png",
-    "wikiPath": "/wiki/Iridesite"
-  },
-  {
-    "id": "thamium9",
-    "name": "Thamium9",
+    "id": "glass",
+    "name": "Glass",
     "category": "",
-    "type": "Isotope",
-    "value": 21,
-    "image": "thamium9.png",
-    "wikiPath": "/wiki/Thamium9"
+    "type": "Advanced Agricultural Product",
+    "value": 200,
+    "image": "glass.png",
+    "wikiPath": "/wiki/Glass"
   },
   {
-    "id": "oxygen_capsule",
-    "name": "Oxygen Capsule",
-    "category": "Consumable",
-    "type": "Portable Life Support Power",
-    "value": 350,
-    "image": "oxygen_capsule.png",
-    "wikiPath": "/wiki/Oxygen_Capsule"
+    "id": "gold",
+    "name": "Gold",
+    "category": "Exotic",
+    "type": "Valuable Asteroid Mineral",
+    "value": 353,
+    "image": "gold.png",
+    "wikiPath": "/wiki/Gold"
   },
   {
-    "id": "rusted_metal",
-    "name": "Rusted Metal",
-    "category": "Special",
-    "type": "Junk",
-    "value": 20,
-    "image": "rusted_metal.png",
-    "wikiPath": "/wiki/Rusted_Metal"
+    "id": "grantine",
+    "name": "Grantine",
+    "category": "",
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "grantine.png",
+    "wikiPath": "/wiki/Grantine"
   },
   {
-    "id": "ammonium_salt",
-    "name": "Ammonium Salt",
-    "category": "Trade Commodity",
-    "type": "Enhanced Gas Product",
-    "value": null,
-    "image": "ammonium_salt.png",
-    "wikiPath": "/wiki/Ammonium_Salt"
+    "id": "gravitino_host",
+    "name": "Gravitino Host",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "gravitino_host.png",
+    "wikiPath": "/wiki/Gravitino_Host"
   },
   {
-    "id": "magmox",
-    "name": "Magmox",
-    "category": "Component",
-    "type": "Neutral Metal Alloy",
-    "value": 30030,
-    "image": "magmox.png",
-    "wikiPath": "/wiki/Magmox"
+    "id": "gutrot_flower",
+    "name": "Gutrot Flower",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "gutrot_flower.png",
+    "wikiPath": "/wiki/Gutrot_Flower"
   },
   {
-    "id": "power_canister",
-    "name": "Power Canister",
-    "category": "Consumable",
-    "type": "Energy Recharge Cell",
-    "value": 343.8,
-    "image": "power_canister.png",
-    "wikiPath": "/wiki/Power_Canister"
+    "id": "hadal_core",
+    "name": "Hadal Core",
+    "category": "",
+    "type": "Horrific Sample",
+    "value": 97500,
+    "image": "hadal_core.png",
+    "wikiPath": "/wiki/Hadal_Core"
   },
   {
-    "id": "power_gel",
-    "name": "Power Gel",
-    "category": "Consumable",
-    "type": "Energy Recharge Cell",
-    "value": 171.9,
-    "image": "power_gel.png",
-    "wikiPath": "/wiki/Power_Gel"
+    "id": "heat_capacitor",
+    "name": "Heat Capacitor",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 180000,
+    "image": "heat_capacitor.png",
+    "wikiPath": "/wiki/Heat_Capacitor"
   },
   {
-    "id": "power_reservoir",
-    "name": "Power Reservoir",
-    "category": "Consumable",
-    "type": "Energy Recharge Cell",
-    "value": 515.6,
-    "image": "power_reservoir.png",
-    "wikiPath": "/wiki/Power_Reservoir"
+    "id": "hermetic_seal",
+    "name": "Hermetic Seal",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 800,
+    "image": "hermetic_seal.png",
+    "wikiPath": "/wiki/Hermetic_Seal"
   },
   {
-    "id": "suspension_fluid",
-    "name": "Suspension Fluid",
-    "category": "Component",
-    "type": "",
-    "value": 1100,
-    "image": "suspension_fluid.png",
-    "wikiPath": "/wiki/Suspension_Fluid"
+    "id": "herox",
+    "name": "Herox",
+    "category": "",
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "herox.png",
+    "wikiPath": "/wiki/Herox"
   },
   {
     "id": "hexite",
@@ -1035,67 +648,202 @@
     "wikiPath": "/wiki/Hexite"
   },
   {
-    "id": "electron_vapour",
-    "name": "Electron Vapour",
-    "category": "Component",
-    "type": "Technology component",
-    "value": 4950,
-    "image": "electron_vapour.png",
-    "wikiPath": "/wiki/Electron_Vapour"
-  },
-  {
-    "id": "quantum_processor",
-    "name": "Quantum Processor",
-    "category": "Tradeable",
-    "type": "Advanced Crafted Product",
-    "value": 4400000,
-    "image": "quantum_processor.png",
-    "wikiPath": "/wiki/Quantum_Processor"
-  },
-  {
-    "id": "superconductor",
-    "name": "Superconductor",
-    "category": "Tradeable",
-    "type": "Manufactured Gas Product",
-    "value": 1500000,
-    "image": "superconductor.png",
-    "wikiPath": "/wiki/Superconductor"
-  },
-  {
-    "id": "fusion_ignitor",
-    "name": "Fusion Ignitor",
-    "category": "Tradeable",
-    "type": "Highly Refined Technology",
-    "value": 15600000,
-    "image": "fusion_ignitor.png",
-    "wikiPath": "/wiki/Fusion_Ignitor"
-  },
-  {
-    "id": "organic_catalyst",
-    "name": "Organic Catalyst",
-    "category": "Tradeable",
-    "type": "Manufactured Gas Product",
-    "value": 320000,
-    "image": "organic_catalyst.png",
-    "wikiPath": "/wiki/Organic_Catalyst"
-  },
-  {
-    "id": "stasis_device",
-    "name": "Stasis Device",
-    "category": "Tradeable",
-    "type": "Highly Refined Technology",
-    "value": 15600000,
-    "image": "stasis_device.png",
-    "wikiPath": "/wiki/Stasis_Device"
+    "id": "holographic_analyser",
+    "name": "Holographic Analyser",
+    "category": "",
+    "type": "Consumable Frigate Upgrade",
+    "value": 75000,
+    "image": "holographic_analyser.png",
+    "wikiPath": "/wiki/Holographic_Analyser"
   },
   {
     "id": "hot_ice",
     "name": "Hot Ice",
-    "category": "Tradeable",
+    "category": "",
     "type": "Manufactured Gas Product",
     "value": 320000,
     "image": "hot_ice.png",
     "wikiPath": "/wiki/Hot_Ice"
+  },
+  {
+    "id": "hyaline_brain",
+    "name": "Hyaline Brain",
+    "category": "",
+    "type": "Sentience Vessel",
+    "value": 35000,
+    "image": "hyaline_brain.png",
+    "wikiPath": "/wiki/Hyaline_Brain"
+  },
+  {
+    "id": "hydraulic_wiring",
+    "name": "Hydraulic Wiring",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 3600,
+    "image": "hydraulic_wiring.png",
+    "wikiPath": "/wiki/Hydraulic_Wiring"
+  },
+  {
+    "id": "hypnotic_eye",
+    "name": "Hypnotic Eye",
+    "category": "",
+    "type": "Horrific Sample",
+    "value": 60000,
+    "image": "hypnotic_eye.png",
+    "wikiPath": "/wiki/Hypnotic_Eye"
+  },
+  {
+    "id": "impossible_membrane",
+    "name": "Impossible Membrane",
+    "category": "",
+    "type": "Auto-Regenerating Lifeform",
+    "value": 1616,
+    "image": "impossible_membrane.png",
+    "wikiPath": "/wiki/Impossible_Membrane"
+  },
+  {
+    "id": "indium",
+    "name": "Indium",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Blue",
+    "value": 132,
+    "image": "indium.png",
+    "wikiPath": "/wiki/Indium"
+  },
+  {
+    "id": "inverted_mirror",
+    "name": "Inverted Mirror",
+    "category": "",
+    "type": "Burning Glassy Remnant",
+    "value": 17000,
+    "image": "inverted_mirror.png",
+    "wikiPath": "/wiki/Inverted_Mirror"
+  },
+  {
+    "id": "ion_battery",
+    "name": "Ion Battery",
+    "category": "",
+    "type": "Portable Energy Storage",
+    "value": 200,
+    "image": "ion_battery.png",
+    "wikiPath": "/wiki/Ion_Battery"
+  },
+  {
+    "id": "ionised_cobalt",
+    "name": "Ionised Cobalt",
+    "category": "Earth",
+    "type": "Processed Subterranean Mineral",
+    "value": 162,
+    "image": "ionised_cobalt.png",
+    "wikiPath": "/wiki/Ionised_Cobalt"
+  },
+  {
+    "id": "iridesite",
+    "name": "Iridesite",
+    "category": "",
+    "type": "Enriched Alloy Metal",
+    "value": 150000,
+    "image": "iridesite.png",
+    "wikiPath": "/wiki/Iridesite"
+  },
+  {
+    "id": "isotopic_dust",
+    "name": "Isotopic Dust",
+    "category": "Special",
+    "type": "Industrial Salvage",
+    "value": 240,
+    "image": "isotopic_dust.png",
+    "wikiPath": "/wiki/Isotopic_Dust"
+  },
+  {
+    "id": "kelp_sac",
+    "name": "Kelp Sac",
+    "category": "Flora",
+    "type": "Harvested Agricultural Substance",
+    "value": 41,
+    "image": "kelp_sac.png",
+    "wikiPath": "/wiki/Kelp_Sac"
+  },
+  {
+    "id": "korvax_casing",
+    "name": "Korvax Casing",
+    "category": "",
+    "type": "High value curiosity",
+    "value": 22000,
+    "image": "korvax_casing.png",
+    "wikiPath": "/wiki/Korvax_Casing"
+  },
+  {
+    "id": "larval_core",
+    "name": "Larval Core",
+    "category": "",
+    "type": "Monstrosity",
+    "value": 65000,
+    "image": "larval_core.png",
+    "wikiPath": "/wiki/Larval_Core"
+  },
+  {
+    "id": "lemmium",
+    "name": "Lemmium",
+    "category": "",
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "lemmium.png",
+    "wikiPath": "/wiki/Lemmium"
+  },
+  {
+    "id": "life_support_gel",
+    "name": "Life Support Gel",
+    "category": "",
+    "type": "Portable Life Support Power",
+    "value": 200,
+    "image": "life_support_gel.png",
+    "wikiPath": "/wiki/Life_Support_Gel"
+  },
+  {
+    "id": "liquid_explosive",
+    "name": "Liquid Explosive",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 800500,
+    "image": "liquid_explosive.png",
+    "wikiPath": "/wiki/Liquid_Explosive"
+  },
+  {
+    "id": "liquid_sun",
+    "name": "Liquid Sun",
+    "category": "Special",
+    "type": "Transmuted Metal",
+    "value": 16,
+    "image": "liquid_sun.png",
+    "wikiPath": "/wiki/Liquid_Sun"
+  },
+  {
+    "id": "lithium",
+    "name": "Lithium",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 72,
+    "image": "lithium.png",
+    "wikiPath": "/wiki/Lithium"
+  },
+  {
+    "id": "living_glass",
+    "name": "Living Glass",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 566000,
+    "image": "living_glass.png",
+    "wikiPath": "/wiki/Living_Glass"
+  },
+  {
+    "id": "living_pearl",
+    "name": "Living Pearl",
+    "category": "",
+    "type": "Semi-Conscious Gemstone",
+    "value": 5050,
+    "image": "living_pearl.png",
+    "wikiPath": "/wiki/Living_Pearl"
   },
   {
     "id": "living_slime",
@@ -1107,13 +855,346 @@
     "wikiPath": "/wiki/Living_Slime"
   },
   {
-    "id": "viscous_fluids",
-    "name": "Viscous Fluids",
+    "id": "living_water",
+    "name": "Living Water",
+    "category": "",
+    "type": "Glassy Indeterminance",
+    "value": 1616,
+    "image": "living_water.png",
+    "wikiPath": "/wiki/Living_Water"
+  },
+  {
+    "id": "lubricant",
+    "name": "Lubricant",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 110000,
+    "image": "lubricant.png",
+    "wikiPath": "/wiki/Lubricant"
+  },
+  {
+    "id": "magnetic_resonator",
+    "name": "Magnetic Resonator",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 6150,
+    "image": "magnetic_resonator.png",
+    "wikiPath": "/wiki/Magnetic_Resonator"
+  },
+  {
+    "id": "magnetised_ferrite",
+    "name": "Magnetised Ferrite",
+    "category": "Metal",
+    "type": "Charged Metallic Element",
+    "value": 82,
+    "image": "magnetised_ferrite.png",
+    "wikiPath": "/wiki/Magnetised_Ferrite"
+  },
+  {
+    "id": "magno_gold",
+    "name": "Magno-gold",
+    "category": "",
+    "type": "Alloy Metal",
+    "value": 25000,
+    "image": "magno-gold.png",
+    "wikiPath": "/wiki/Magno-Gold"
+  },
+  {
+    "id": "marrow_bulb",
+    "name": "Marrow Bulb",
+    "category": "Flora",
+    "type": "Harvested Agricultural Substance",
+    "value": 41,
+    "image": "marrow_bulb.png",
+    "wikiPath": "/wiki/Marrow_Bulb"
+  },
+  {
+    "id": "metal_plating",
+    "name": "Metal Plating",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 800,
+    "image": "metal_plating.png",
+    "wikiPath": "/wiki/Metal_Plating"
+  },
+  {
+    "id": "methane",
+    "name": "Methane",
+    "category": "Earth",
+    "type": "Compressed Atmospheric Gas",
+    "value": 35,
+    "image": "methane.png",
+    "wikiPath": "/wiki/Methane"
+  },
+  {
+    "id": "microprocessor",
+    "name": "Microprocessor",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 2000,
+    "image": "microprocessor.png",
+    "wikiPath": "/wiki/Microprocessor"
+  },
+  {
+    "id": "mind_control_device",
+    "name": "Mind Control Device",
+    "category": "",
+    "type": "Consumable Frigate Upgrade",
+    "value": 75000,
+    "image": "mind_control_device.png",
+    "wikiPath": "/wiki/Mind_Control_Device"
+  },
+  {
+    "id": "mineral_compressor",
+    "name": "Mineral Compressor",
+    "category": "",
+    "type": "Consumable Frigate Upgrade",
+    "value": 75000,
+    "image": "mineral_compressor.png",
+    "wikiPath": "/wiki/Mineral_Compressor"
+  },
+  {
+    "id": "mordite",
+    "name": "Mordite",
+    "category": "Earth",
+    "type": "Harvested Substance",
+    "value": 40,
+    "image": "mordite.png",
+    "wikiPath": "/wiki/Mordite"
+  },
+  {
+    "id": "mordite_root",
+    "name": "Mordite Root",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "mordite_root.png",
+    "wikiPath": "/wiki/Mordite_Root"
+  },
+  {
+    "id": "nanite_cluster",
+    "name": "Nanite Cluster",
+    "category": "Special",
+    "type": "Technological Currency",
+    "value": 20,
+    "image": "nanite_cluster.png",
+    "wikiPath": "/wiki/Nanite_Cluster"
+  },
+  {
+    "id": "nipnip",
+    "name": "Nipnip",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "nipnip.png",
+    "wikiPath": "/wiki/Nipnip"
+  },
+  {
+    "id": "nipnip_buds",
+    "name": "Nipnip Buds",
+    "category": "",
+    "type": "Medicinal Substance",
+    "value": 17776,
+    "image": "nipnip_buds.png",
+    "wikiPath": "/wiki/Nipnip_Buds"
+  },
+  {
+    "id": "nitrogen",
+    "name": "Nitrogen",
+    "category": "Earth",
+    "type": "Compressed Atmospheric Gas",
+    "value": 20,
+    "image": "nitrogen.png",
+    "wikiPath": "/wiki/Nitrogen"
+  },
+  {
+    "id": "nitrogen_salt",
+    "name": "Nitrogen Salt",
+    "category": "",
+    "type": "Enhanced Gas Product",
+    "value": 50000,
+    "image": "nitrogen_salt.png",
+    "wikiPath": "/wiki/Nitrogen_Salt"
+  },
+  {
+    "id": "organic_catalyst",
+    "name": "Organic Catalyst",
+    "category": "",
+    "type": "Manufactured Gas Product",
+    "value": 320000,
+    "image": "organic_catalyst.png",
+    "wikiPath": "/wiki/Organic_Catalyst"
+  },
+  {
+    "id": "oxygen",
+    "name": "Oxygen",
+    "category": "Fuel",
+    "type": "Concentrated Liquid Fuel",
+    "value": 34,
+    "image": "oxygen.png",
+    "wikiPath": "/wiki/Oxygen"
+  },
+  {
+    "id": "paraffinium",
+    "name": "Paraffinium",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "paraffinium.png",
+    "wikiPath": "/wiki/Paraffinium"
+  },
+  {
+    "id": "phosphorus",
+    "name": "Phosphorus",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "phosphorus.png",
+    "wikiPath": "/wiki/Phosphorus"
+  },
+  {
+    "id": "platinum",
+    "name": "Platinum",
+    "category": "Exotic",
+    "type": "Valuable Asteroid Mineral",
+    "value": 505,
+    "image": "platinum.png",
+    "wikiPath": "/wiki/Platinum"
+  },
+  {
+    "id": "polished_stone",
+    "name": "Polished Stone",
+    "category": "Earth",
+    "type": "Recycled Minerals",
+    "value": 82,
+    "image": "polished_stone.png",
+    "wikiPath": "/wiki/Polished_Stone"
+  },
+  {
+    "id": "poly_fibre",
+    "name": "Poly Fibre",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 130000,
+    "image": "poly_fibre.png",
+    "wikiPath": "/wiki/Poly_Fibre"
+  },
+  {
+    "id": "portable_reactor",
+    "name": "Portable Reactor",
+    "category": "",
+    "type": "Advanced Crafted Product",
+    "value": 4200000,
+    "image": "portable_reactor.png",
+    "wikiPath": "/wiki/Portable_Reactor"
+  },
+  {
+    "id": "projectile_ammunition",
+    "name": "Projectile Ammunition",
+    "category": "",
+    "type": "Universal Ammo Module",
+    "value": 1,
+    "image": "projectile_ammunition.png",
+    "wikiPath": "/wiki/Projectile_Ammunition"
+  },
+  {
+    "id": "pugneum",
+    "name": "Pugneum",
+    "category": "Special",
+    "type": "Anomalous Material",
+    "value": 138,
+    "image": "pugneum.png",
+    "wikiPath": "/wiki/Pugneum"
+  },
+  {
+    "id": "pulsating_core",
+    "name": "Pulsating Core",
+    "category": "",
+    "type": "Superheated Life Fragment",
+    "value": 1616,
+    "image": "pulsating_core.png",
+    "wikiPath": "/wiki/Pulsating_Core"
+  },
+  {
+    "id": "pure_ferrite",
+    "name": "Pure Ferrite",
+    "category": "Metal",
+    "type": "Processed Metallic Minerals",
+    "value": 28,
+    "image": "pure_ferrite.png",
+    "wikiPath": "/wiki/Pure_Ferrite"
+  },
+  {
+    "id": "pyrite",
+    "name": "Pyrite",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "pyrite.png",
+    "wikiPath": "/wiki/Pyrite"
+  },
+  {
+    "id": "quad_servo",
+    "name": "Quad Servo",
+    "category": "",
+    "type": "Anomalous Material",
+    "value": 20000,
+    "image": "quad_servo.png",
+    "wikiPath": "/wiki/Quad_Servo"
+  },
+  {
+    "id": "quantum_computer",
+    "name": "Quantum Computer",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 4200,
+    "image": "quantum_computer.png",
+    "wikiPath": "/wiki/Quantum_Computer"
+  },
+  {
+    "id": "quantum_processor",
+    "name": "Quantum Processor",
+    "category": "",
+    "type": "Advanced Crafted Product",
+    "value": 4400000,
+    "image": "quantum_processor.png",
+    "wikiPath": "/wiki/Quantum_Processor"
+  },
+  {
+    "id": "quartzite",
+    "name": "Quartzite",
+    "category": "Stellar",
+    "type": "Refined Stellar Metal: Purple",
+    "value": 132,
+    "image": "quartzite.png",
+    "wikiPath": "/wiki/Quartzite"
+  },
+  {
+    "id": "radiant_shard",
+    "name": "Radiant Shard",
+    "category": "",
+    "type": "Glassy Reality Intrusion",
+    "value": 1900,
+    "image": "radiant_shard.png",
+    "wikiPath": "/wiki/Radiant_Shard"
+  },
+  {
+    "id": "radon",
+    "name": "Radon",
+    "category": "Earth",
+    "type": "Compressed Atmospheric Gas",
+    "value": 20,
+    "image": "radon.png",
+    "wikiPath": "/wiki/Radon"
+  },
+  {
+    "id": "residual_goop",
+    "name": "Residual Goop",
     "category": "Special",
     "type": "Junk",
     "value": 20,
-    "image": "viscous_fluids.png",
-    "wikiPath": "/wiki/Viscous_Fluids"
+    "image": "residual_goop.png",
+    "wikiPath": "/wiki/Residual_Goop"
   },
   {
     "id": "runaway_mould",
@@ -1125,48 +1206,300 @@
     "wikiPath": "/wiki/Runaway_Mould"
   },
   {
+    "id": "rusted_metal",
+    "name": "Rusted Metal",
+    "category": "Special",
+    "type": "Junk",
+    "value": 20,
+    "image": "rusted_metal.png",
+    "wikiPath": "/wiki/Rusted_Metal"
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "category": "Earth",
+    "type": "Aquatic Mineral Extract",
+    "value": 101,
+    "image": "salt.png",
+    "wikiPath": "/wiki/Salt"
+  },
+  {
     "id": "salvaged_data",
     "name": "Salvaged Data",
-    "category": "Constructed Technology",
+    "category": "",
     "type": "Salvaged Technology",
     "value": 52000,
     "image": "salvaged_data.png",
     "wikiPath": "/wiki/Salvaged_Data"
   },
   {
-    "id": "hadal_core",
-    "name": "Hadal Core",
-    "category": "Tradeable",
-    "type": "Horrific Sample",
-    "value": 92625,
-    "image": "hadal_core.png",
-    "wikiPath": "/wiki/Hadal_Core"
+    "id": "save_point",
+    "name": "Save Point",
+    "category": "",
+    "type": "Construction module",
+    "value": 2,
+    "image": "save_point.png",
+    "wikiPath": "/wiki/Save_Point"
+  },
+  {
+    "id": "seeds_of_glass",
+    "name": "Seeds of Glass",
+    "category": "",
+    "type": "Frozen Archive",
+    "value": 1616,
+    "image": "seeds_of_glass.png",
+    "wikiPath": "/wiki/Seeds_of_Glass"
   },
   {
     "id": "semiconductor",
     "name": "Semiconductor",
-    "category": "Tradeable",
+    "category": "",
     "type": "Manufactured Gas Product",
     "value": 320000,
     "image": "semiconductor.png",
     "wikiPath": "/wiki/Semiconductor"
   },
   {
+    "id": "silicate_powder",
+    "name": "Silicate Powder",
+    "category": "Metal",
+    "type": "Abundant Mineral",
+    "value": 2,
+    "image": "silicate_powder.png",
+    "wikiPath": "/wiki/Silicate_Powder"
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "category": "Exotic",
+    "type": "Valuable Asteroid Mineral",
+    "value": 186,
+    "image": "silver.png",
+    "wikiPath": "/wiki/Silver"
+  },
+  {
+    "id": "sodium",
+    "name": "Sodium",
+    "category": "Catalyst",
+    "type": "Unrefined Catalytic Element",
+    "value": 41,
+    "image": "sodium.png",
+    "wikiPath": "/wiki/Sodium"
+  },
+  {
+    "id": "sodium_nitrate",
+    "name": "Sodium Nitrate",
+    "category": "Catalyst",
+    "type": "Refined Catalytic Element",
+    "value": 82,
+    "image": "sodium_nitrate.png",
+    "wikiPath": "/wiki/Sodium_Nitrate"
+  },
+  {
+    "id": "solanium",
+    "name": "Solanium",
+    "category": "Flora",
+    "type": "Harvested Agricultural Substance",
+    "value": 70,
+    "image": "solanium.png",
+    "wikiPath": "/wiki/Solanium"
+  },
+  {
+    "id": "solar_mirror",
+    "name": "Solar Mirror",
+    "category": "",
+    "type": "Crafted Technology Component",
+    "value": 6150,
+    "image": "solar_mirror.png",
+    "wikiPath": "/wiki/Solar_Mirror"
+  },
+  {
+    "id": "solar_vine",
+    "name": "Solar Vine",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "solar_vine.png",
+    "wikiPath": "/wiki/Solar_Vine"
+  },
+  {
+    "id": "star_bramble",
+    "name": "Star Bramble",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "star_bramble.png",
+    "wikiPath": "/wiki/Star_Bramble"
+  },
+  {
+    "id": "star_bulb",
+    "name": "Star Bulb",
+    "category": "Flora",
+    "type": "Harvested Agricultural Substance",
+    "value": 32,
+    "image": "star_bulb.png",
+    "wikiPath": "/wiki/Star_Bulb"
+  },
+  {
+    "id": "starshield_battery",
+    "name": "Starshield Battery",
+    "category": "",
+    "type": "Portable Energy Storage",
+    "value": 500,
+    "image": "starshield_battery.png",
+    "wikiPath": "/wiki/Starshield_Battery"
+  },
+  {
+    "id": "starship_launch_fuel",
+    "name": "Starship Launch Fuel",
+    "category": "",
+    "type": "Stabilised Di-hydrogen Fuel",
+    "value": 450,
+    "image": "starship_launch_fuel.png",
+    "wikiPath": "/wiki/Starship_Launch_Fuel"
+  },
+  {
+    "id": "stasis_device",
+    "name": "Stasis Device",
+    "category": "",
+    "type": "Highly Refined Technology",
+    "value": 15600000,
+    "image": "stasis_device.png",
+    "wikiPath": "/wiki/Stasis_Device"
+  },
+  {
+    "id": "storm_crystal",
+    "name": "Storm Crystal",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 206000,
+    "image": "storm_crystal.png",
+    "wikiPath": "/wiki/Storm_Crystal"
+  },
+  {
+    "id": "sulphurine",
+    "name": "Sulphurine",
+    "category": "Earth",
+    "type": "Compressed Atmospheric Gas",
+    "value": 20,
+    "image": "sulphurine.png",
+    "wikiPath": "/wiki/Sulphurine"
+  },
+  {
+    "id": "superconductor",
+    "name": "Superconductor",
+    "category": "",
+    "type": "Manufactured Gas Product",
+    "value": 1500000,
+    "image": "superconductor.png",
+    "wikiPath": "/wiki/Superconductor"
+  },
+  {
+    "id": "tainted_metal",
+    "name": "Tainted Metal",
+    "category": "Special",
+    "type": "Salvaged Scrap",
+    "value": 380,
+    "image": "tainted_metal.png",
+    "wikiPath": "/wiki/Tainted_Metal"
+  },
+  {
+    "id": "thermic_condensate",
+    "name": "Thermic Condensate",
+    "category": "",
+    "type": "Enhanced Gas Product",
+    "value": 50000,
+    "image": "thermic_condensate.png",
+    "wikiPath": "/wiki/Thermic_Condensate"
+  },
+  {
+    "id": "tritium",
+    "name": "Tritium",
+    "category": "Exotic",
+    "type": "Neutron-Rich Fuel Element",
+    "value": 6,
+    "image": "tritium.png",
+    "wikiPath": "/wiki/Tritium"
+  },
+  {
+    "id": "unstable_gel",
+    "name": "Unstable Gel",
+    "category": "",
+    "type": "Advanced Agricultural Product",
+    "value": 50000,
+    "image": "unstable_gel.png",
+    "wikiPath": "/wiki/Unstable_Gel"
+  },
+  {
+    "id": "unstable_plasma",
+    "name": "Unstable Plasma",
+    "category": "",
+    "type": "Plasma Launcher Recharge",
+    "value": 5750,
+    "image": "unstable_plasma.png",
+    "wikiPath": "/wiki/Unstable_Plasma"
+  },
+  {
+    "id": "uranium",
+    "name": "Uranium",
+    "category": "Earth",
+    "type": "Localised Earth Element",
+    "value": 62,
+    "image": "uranium.png",
+    "wikiPath": "/wiki/Uranium"
+  },
+  {
+    "id": "venom_urchin",
+    "name": "Venom Urchin",
+    "category": "",
+    "type": "Plantable Seed",
+    "value": 3,
+    "image": "venom_urchin.png",
+    "wikiPath": "/wiki/Venom_Urchin"
+  },
+  {
+    "id": "vile_spawn",
+    "name": "Vile Spawn",
+    "category": "",
+    "type": "Hungering Embryo",
+    "value": 16,
+    "image": "vile_spawn.png",
+    "wikiPath": "/wiki/Vile_Spawn"
+  },
+  {
+    "id": "viscous_fluids",
+    "name": "Viscous Fluids",
+    "category": "Special",
+    "type": "Junk",
+    "value": 20,
+    "image": "viscous_fluids.png",
+    "wikiPath": "/wiki/Viscous_Fluids"
+  },
+  {
+    "id": "walker_brain",
+    "name": "Walker Brain",
+    "category": "",
+    "type": "Anomalous Material",
+    "value": 35000,
+    "image": "walker_brain.png",
+    "wikiPath": "/wiki/Walker_Brain"
+  },
+  {
     "id": "warp_cell",
     "name": "Warp Cell",
     "category": "",
-    "type": "",
+    "type": "Hyperdrive Charging Unit",
     "value": 46750,
     "image": "warp_cell.png",
     "wikiPath": null
   },
   {
-    "id": "larval_core",
-    "name": "Larval Core",
+    "id": "warp_hypercore",
+    "name": "Warp Hypercore",
     "category": "",
-    "type": "",
-    "value": null,
-    "image": "larval_core.png",
-    "wikiPath": null
+    "type": "Hyperdrive Charging Unit",
+    "value": 46750,
+    "image": "warp_hypercore.png",
+    "wikiPath": "/wiki/Warp_Hypercore"
   }
 ]

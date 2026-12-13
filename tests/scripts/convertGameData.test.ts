@@ -1,0 +1,146 @@
+import { describe, expect, it } from "vitest";
+import { convertGameData, Scope, SourceItem, SourceRecipe } from "../../scripts/lib/convertGameData";
+
+function sourceItems(entries: [string, SourceItem][]) {
+  return new Map(entries.map(([file, item]) => [item.Id, { file, item }]));
+}
+
+const ITEMS = sourceItems([
+  [
+    "Raw Materials",
+    {
+      Id: "FUEL1",
+      Name: "Carbon",
+      Group: "Unrefined Organic Element",
+      BaseValueUnits: 12,
+      CurrencyType: "Credits",
+      Icon: "FUEL1.png",
+    },
+  ],
+  [
+    "Raw Materials",
+    { Id: "LAND1", Name: "Ferrite Dust", BaseValueUnits: 14, CurrencyType: "Credits", Icon: "LAND1.png" },
+  ],
+  [
+    "Raw Materials",
+    { Id: "LAND2", Name: "Pure Ferrite", BaseValueUnits: 28, CurrencyType: "Credits", Icon: "LAND2.png" },
+  ],
+  [
+    "Products",
+    {
+      Id: "AMMO",
+      Name: "Projectile Ammunition",
+      BaseValueUnits: 1,
+      CurrencyType: "Credits",
+      Icon: "AMMO.png",
+      DefaultCraftAmount: 25,
+      CraftAmountMultiplier: 50,
+      RequiredItems: [{ Id: "LAND1", Quantity: 2 }],
+    },
+  ],
+  ["Products", { Id: "LONELY", Name: "Lonely Thing", BaseValueUnits: 5, CurrencyType: "Credits", Icon: "LONELY.png" }],
+  [
+    "Food",
+    {
+      Id: "BAIT_BASIC",
+      Name: "Creature Pellets",
+      CurrencyType: "Credits",
+      BaseValueUnits: 0,
+      Icon: "BAIT.png",
+      CraftAmountMultiplier: 5,
+      RequiredItems: [{ Id: "FUEL1", Quantity: 60 }],
+    },
+  ],
+  ["Buildings", { Id: "WALL", Name: "Wall", Icon: "WALL.png", RequiredItems: [{ Id: "LAND1", Quantity: 10 }] }],
+  [
+    "Curiosities",
+    {
+      Id: "FIENDCORE",
+      Name: "Larval Core",
+      Group: "Monstrosity",
+      BaseValueUnits: 65000,
+      CurrencyType: "Credits",
+      Icon: "FIENDCORE.png",
+    },
+  ],
+  [
+    "Others",
+    { Id: "TECHFRAG", Name: "Nanite Cluster", BaseValueUnits: 20, CurrencyType: "Nanites", Icon: "TECHFRAG.png" },
+  ],
+]);
+
+const RECIPES: SourceRecipe[] = [
+  { Id: "R1", Category: "Refining", Result: { Id: "LAND2", Amount: 1 }, Ingredients: [{ Id: "LAND1", Amount: 1 }] },
+  {
+    Id: "R2",
+    Category: "Refining",
+    Result: { Id: "TECHFRAG", Amount: 50 },
+    Ingredients: [{ Id: "FIENDCORE", Amount: 1 }],
+  },
+  {
+    Id: "R3",
+    Category: "Cooking",
+    Cooking: true,
+    Result: { Id: "FUEL1", Amount: 1 },
+    Ingredients: [{ Id: "LAND1", Amount: 1 }],
+  },
+];
+
+const SCOPE: Scope = { includeFiles: ["Products", "Raw Materials"], includeIds: ["BAIT_BASIC"], excludeIds: [] };
+
+const convert = (scope = SCOPE) => convertGameData(ITEMS, RECIPES, scope, [], () => false);
+
+describe("convertGameData", () => {
+  it("scales crafting by the default craft amount and the multiplier", () => {
+    const { recipes } = convert();
+    expect(recipes).toContainEqual({
+      type: "crafting",
+      inputs: [{ item: "ferrite_dust", quantity: 50 }],
+      output: { item: "projectile_ammunition", quantity: 1250 },
+    });
+    expect(recipes).toContainEqual({
+      type: "crafting",
+      inputs: [{ item: "carbon", quantity: 60 }],
+      output: { item: "creature_pellets", quantity: 5 },
+    });
+  });
+
+  it("takes every refiner recipe with its items, and no cooking recipes", () => {
+    const { recipes, items } = convert();
+    expect(recipes.filter((r) => r.type === "refining")).toHaveLength(2);
+    expect(items.map((i) => i.id)).toContain("larval_core");
+  });
+
+  it("leaves out items outside the scope, and items in no recipe", () => {
+    const { items, warnings } = convert();
+    const ids = items.map((i) => i.id);
+    expect(ids).not.toContain("wall");
+    expect(ids).not.toContain("lonely_thing");
+    expect(warnings.join()).toContain("Lonely Thing (LONELY)");
+  });
+
+  it("drops excluded items and the recipes that use them", () => {
+    const { items, recipes } = convert({ ...SCOPE, excludeIds: ["FIENDCORE"] });
+    expect(items.map((i) => i.id)).not.toContain("larval_core");
+    expect(recipes.some((r) => r.output.item === "nanite_cluster")).toBe(false);
+  });
+
+  it("takes values in units only", () => {
+    const byId = new Map(convert().items.map((i) => [i.id, i]));
+    expect(byId.get("larval_core")?.value).toBe(65000);
+    expect(byId.get("nanite_cluster")?.value).toBeNull();
+  });
+
+  it("keeps existing icons and asks for missing ones", () => {
+    const { icons, items } = convertGameData(
+      ITEMS,
+      RECIPES,
+      SCOPE,
+      [{ id: "carbon", image: "carbon_old.png", wikiPath: "/wiki/Carbon" }],
+      (image) => image === "carbon_old.png"
+    );
+    expect(items.find((i) => i.id === "carbon")?.image).toBe("carbon_old.png");
+    expect(icons).toContainEqual({ item: "larval_core", icon: "FIENDCORE.png", image: "larval_core.png" });
+    expect(icons.some((i) => i.item === "carbon")).toBe(false);
+  });
+});

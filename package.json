@@ -8,8 +8,8 @@
     "lint:code": "prettier -c src/ scripts/ tests/ vite.config.ts",
     "lint:ts": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
     "lint:eslint": "eslint .",
-    "data:import": "tsx scripts/import-scraped.ts",
-    "data:scrape": "cd scripts/updaters && node index.mjs",
+    "data:update": "tsx scripts/update-game-data.ts",
+    "data:check": "tsx scripts/check-wiki-values.ts",
     "prepare": "husky install"
   },
   "dependencies": {
@@ -23,8 +23,6 @@
     "@typescript-eslint/parser": "^7.18.0",
     "eslint": "^8.32.0",
     "husky": "^8.0.3",
-    "node-fetch": "^2",
-    "node-html-parser": "^5.2.0",
     "prettier": "^2.8.3",
     "tsx": "^4.23.16",
     "typescript": "~5.5",

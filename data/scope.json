@@ -1,0 +1,35 @@
+{
+  "$comment": "Decides which game items and recipes `npm run data:update` puts on the map. Ids are the game's own item ids (e.g. STELLAR2), as in the source JSON files.",
+  "source": {
+    "repo": "vectorcmdr/NMSE",
+    "jsonPath": "Resources/json",
+    "imagePath": "Resources/images"
+  },
+  "itemFiles": [
+    "Products",
+    "Raw Materials",
+    "Curiosities",
+    "Others",
+    "Trade",
+    "Food",
+    "Fish",
+    "Constructed Technology",
+    "Technology",
+    "Technology Module",
+    "Upgrades",
+    "Buildings",
+    "Corvette",
+    "Exocraft"
+  ],
+  "includeFiles": ["Products", "Raw Materials"],
+  "includeIds": [
+    "BAIT_BASIC",
+    "BUILDSAVE",
+    "FRIG_BOOST_TRA",
+    "FRIG_BOOST_EXP",
+    "FRIG_BOOST_MIN",
+    "FRIG_BOOST_COM",
+    "FRIG_BOOST_SPD"
+  ],
+  "excludeIds": []
+}
