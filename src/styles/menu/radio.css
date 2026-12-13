@@ -1,21 +1,33 @@
 .type-radio {
   display: flex;
   align-items: center;
+  gap: 8px;
 }
+
 .type-radio label {
-  font-size: 0.9em;
-  line-height: 1em;
-  color: gray;
+  margin-right: auto;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
+
 .type-radio span {
-  margin-left: 1em;
-  border: gray 1px solid;
-  padding: 0.25em 0.5em;
-  border-radius: 0.5em;
-  line-height: 1.1em;
+  min-width: 88px;
+  padding: 8px 14px;
+  border: 1px solid var(--box-border);
+  border-radius: 999px;
+  text-align: center;
+  color: var(--muted);
   cursor: pointer;
+  user-select: none;
+  transition:
+    border-color 100ms,
+    color 100ms;
 }
+
 .type-radio span.checked {
-  border-color: orange;
-  color: orange;
+  border-color: var(--orange-0);
+  color: var(--orange-0);
+  background-color: rgba(248, 188, 99, 0.08);
 }

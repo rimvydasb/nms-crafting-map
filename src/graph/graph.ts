@@ -1,11 +1,12 @@
-import { D3Renderer } from "./D3Renderer";
+import { D3Renderer, isPinned } from "./D3Renderer";
 import { Config } from "../model/config";
 import { SearchAction } from "../model/search";
 import { MenuProps } from "../UI/menu/menuProps";
+import { ItemPanelProps } from "../UI/itemPanel";
 import { RecipeGraph } from "../domain/RecipeGraph";
-import { SelectionQuery, selectSubgraph } from "../domain/selection";
+import { preferredMode, SelectionQuery, selectSubgraph } from "../domain/selection";
 import { createRecipeGraph } from "../data/loadGameData";
-import { ViewModelBuilder } from "./viewModel";
+import { ViewModelBuilder, ViewNode } from "./viewModel";
 
 const INITIAL_QUERY: SelectionQuery = { search: "", mode: "recipe" };
 
@@ -15,15 +16,24 @@ export class Graph {
   private readonly recipeGraph: RecipeGraph;
   private readonly viewModel: ViewModelBuilder;
   private query: SelectionQuery = INITIAL_QUERY;
+  /** The element picked on the map, shown in the item panel. */
+  private selected?: ViewNode;
 
   constructor(
     private readonly domRefresh: () => void,
-    config: Config,
+    private readonly config: Config,
   ) {
     this.renderer = new D3Renderer(config);
     document.body.append(this.renderer.htmlEl);
 
-    this.renderer.config$((action, ...args) => this.triggerAction(action, ...args));
+    this.renderer.on({
+      onSelect: (node) => this.select(node),
+      onPinned: (node) => {
+        if (node === this.selected) {
+          this.domRefresh();
+        }
+      },
+    });
 
     this.recipeGraph = createRecipeGraph();
     this.viewModel = new ViewModelBuilder(this.recipeGraph);
@@ -41,19 +51,48 @@ export class Graph {
     };
   }
 
+  get itemPanelProps(): ItemPanelProps {
+    const node = this.selected;
+    if (!node) {
+      return { item: null, pinned: false, onPin: () => {} };
+    }
+    return { item: node.item, pinned: isPinned(node), onPin: (pinned) => this.setPinned(node, pinned) };
+  }
+
   private triggerAction(action: SearchAction, ...args: unknown[]) {
     switch (action) {
       case "SEARCH":
         this.query = { ...this.query, search: String(args[0] ?? "") };
+        this.selected = undefined;
         break;
       case "TOGGLE_DIRECTION":
         this.query = { ...this.query, mode: this.query.mode === "recipe" ? "usage" : "recipe" };
         break;
       case "RESET_SEARCH":
         this.query = INITIAL_QUERY;
+        this.selected = undefined;
         break;
     }
     this.render();
+  }
+
+  /** Focuses the element and shows its recipes or usages, whichever it has (the current mode if both). */
+  private select(node: ViewNode) {
+    this.selected = node;
+    this.query = { search: node.item.name, mode: preferredMode(this.recipeGraph, node.item.id, this.query.mode) };
+    this.render();
+  }
+
+  private setPinned(node: ViewNode, pinned: boolean) {
+    if (pinned) {
+      node.fx = node.x ?? this.config.width / 2;
+      node.fy = node.y ?? this.config.height / 2;
+    } else {
+      node.fx = null;
+      node.fy = null;
+    }
+    this.renderer.updatePins();
+    this.domRefresh();
   }
 
   private renderMap() {

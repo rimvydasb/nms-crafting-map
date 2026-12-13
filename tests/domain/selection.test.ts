@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { RecipeGraph } from "../../src/domain/RecipeGraph";
-import { selectSubgraph } from "../../src/domain/selection";
+import { preferredMode, selectSubgraph } from "../../src/domain/selection";
 import { fixtureData } from "../fixture";
 
 const graph = RecipeGraph.fromData(fixtureData());
@@ -37,5 +37,20 @@ describe("selectSubgraph", () => {
     const s = selectSubgraph(graph, { search: "xyz", mode: "recipe" });
     expect(s.itemIds).toEqual([]);
     expect(s.recipes).toEqual([]);
+  });
+});
+
+describe("preferredMode", () => {
+  it("shows recipes for an item that nothing uses", () => {
+    expect(preferredMode(graph, "antimatter", "usage")).toBe("recipe");
+  });
+
+  it("shows usages for an item that nothing makes", () => {
+    expect(preferredMode(graph, "copper", "recipe")).toBe("usage");
+  });
+
+  it("keeps the current mode for an item that has both", () => {
+    expect(preferredMode(graph, "chromatic_metal", "usage")).toBe("usage");
+    expect(preferredMode(graph, "chromatic_metal", "recipe")).toBe("recipe");
   });
 });

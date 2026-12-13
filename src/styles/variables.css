@@ -5,4 +5,15 @@
   --orange-0: #f8bc63;
   --orange-1: #9d7840;
   --white: #ffffff;
+  --muted: rgba(255, 255, 255, 0.55);
+
+  /* Floating panels (item panel, menu) */
+  --panel-edge: 16px;
+  --panel-gap: 12px;
+  --panel-width: min(340px, calc(100vw - 2 * var(--panel-edge) - var(--control-size) - var(--panel-gap)));
+  --panel-radius: 14px;
+  --panel-padding: 16px 20px;
+  --panel-border: 1px solid rgba(248, 188, 99, 0.25);
+  --panel-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --control-size: 44px;
 }

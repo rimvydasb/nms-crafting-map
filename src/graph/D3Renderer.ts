@@ -7,7 +7,6 @@ import { bindMouseOverLink } from "./hover";
 import { GEl, PathEl, SVGEl } from "../model/d3";
 import { create, Selection } from "d3";
 import { D3StarsRenderer } from "./D3StarsRenderer";
-import { ActionHandler } from "../model/search";
 
 export class D3Renderer {
   private viewPortEl!: GEl;
@@ -19,7 +18,7 @@ export class D3Renderer {
   private readonly config: Config;
   private readonly simulation: D3Simulation;
   private readonly stars: D3StarsRenderer;
-  private configCb$: ActionHandler = () => {};
+  private handlers: RendererHandlers = { onSelect: () => {}, onPinned: () => {} };
 
   constructor(config: Config) {
     this.config = config;
@@ -51,11 +50,23 @@ export class D3Renderer {
     this.nodesEl?.on(".", null);
     this.nodesEl?.remove();
     this.nodesEl = buildNodes(this.config, this.viewPortEl, nodes);
-    bindDragAndDrop(this.nodesEl, () => {
-      this.simulation.restart();
-      this.stars.removeStars();
-    });
-    bindSelectNode(this.nodesEl, this.configCb$);
+    bindDragAndDrop(
+      this.nodesEl,
+      () => this.restartSimulation(),
+      (d) => this.handlers.onPinned(d),
+    );
+    bindSelectNode(this.nodesEl, (d) => this.handlers.onSelect(d));
+  }
+
+  /** Call after fx/fy of nodes changed outside of a drag: updates the pinned look and moves the nodes. */
+  updatePins() {
+    this.nodesEl?.classed("fixed", isPinned);
+    this.restartSimulation();
+  }
+
+  private restartSimulation() {
+    this.simulation.restart();
+    this.stars.removeStars();
   }
 
   private updateLinks(links: ViewLink[]) {
@@ -73,9 +84,20 @@ export class D3Renderer {
     this.nodesEl?.attr("transform", (d) => `translate(${d.x},${d.y})`);
   }
 
-  config$(cb: ActionHandler) {
-    this.configCb$ = cb;
+  on(handlers: RendererHandlers) {
+    this.handlers = handlers;
   }
+}
+
+export type RendererHandlers = {
+  /** An element was clicked or tapped. */
+  onSelect: (node: ViewNode) => void;
+  /** An element was pinned by dragging it. */
+  onPinned: (node: ViewNode) => void;
+};
+
+export function isPinned(node: ViewNode): boolean {
+  return node.fx != null || node.fy != null;
 }
 
 function buildSvg({ width, height }: Config): SVGEl {
@@ -152,7 +174,7 @@ function buildNodes({ iconSize }: Config, svg: GEl, data: ViewNode[] = []) {
     .data(data, (d) => (d as ViewNode).item.id)
     .join("g")
     .classed("node", true)
-    .classed("fixed", (d) => !!d.fx || !!d.fy) as GEl<ViewNode>;
+    .classed("fixed", isPinned) as GEl<ViewNode>;
 
   node.append("circle").attr("r", (d) => nodeRadius(d.item.value, iconSize));
   node

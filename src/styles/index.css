@@ -1,7 +1,8 @@
-@import url("https://nmscd.github.io/No-Mans-Sky-Universal-Font/assets/font/NMSGeoSans_Kerned/Web-TT/NMSGeoSans_Kerned.css");
+@import url("https://font.nmscd.com/assets/font/NMSGeoSans_Kerned/Web-TT/NMSGeoSans_Kerned.css");
 @import "variables.css";
 @import "menu/menu.css";
 @import "tooltip.css";
+@import "itemPanel.css";
 
 * {
   box-sizing: border-box;
@@ -13,7 +14,26 @@ body {
   margin: 0;
   padding: 0;
   background-color: var(--bg);
-  font: 12px NMSGeoSans sans-serif;
+  font:
+    12px NMSGeoSans,
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* Shared look of the floating panels. */
+.panel {
+  background-color: var(--box-bg);
+  border: var(--panel-border);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+  backdrop-filter: blur(6px);
+  color: var(--white);
+  font-size: 16px;
+  line-height: 1.3;
 }
 
 #nms-graph .linkHovers,
@@ -40,7 +60,7 @@ body {
 }
 
 #nms-graph .node {
-  cursor: move;
+  cursor: pointer;
 }
 
 #nms-graph defs #stop0 {

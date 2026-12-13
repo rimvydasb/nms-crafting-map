@@ -17,7 +17,7 @@ export function Menu(props: MenuProps) {
           <QuestionSVG />
         </button>
       </div>
-      <div className="nav-center">
+      <div className="nav-center panel">
         <input
           type="text"
           placeholder="Type to filter..."
@@ -35,12 +35,12 @@ export function Menu(props: MenuProps) {
           </span>
         </div>
       </div>
-      <div id="help-info" className={showInfo ? "nav-center" : "nav-center hidden"}>
-        <p>Click & drag on empty space to move around</p>
-        <p>Use scroll wheel to zoom in/out</p>
-        <p>RightClick on element to filter by it!</p>
-        <p>Click & drag to lock element!</p>
-        <p>Click on locked element to make it float again</p>
+      <div id="help-info" className={showInfo ? "nav-center panel" : "nav-center panel hidden"}>
+        <p>Drag empty space to move around</p>
+        <p>Scroll or pinch to zoom in/out</p>
+        <p>Click or tap an element to see its recipes or usages</p>
+        <p>Drag an element or tick "Pin Element" to lock it</p>
+        <p>Untick "Pin Element" to make it float again</p>
       </div>
     </nav>
   );

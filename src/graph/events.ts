@@ -1,7 +1,6 @@
 import { GEl, SVGEl } from "../model/d3";
 import { D3ZoomEvent, drag, select, zoom } from "d3";
 import { ViewNode } from "./viewModel";
-import { ActionHandler } from "../model/search";
 import { clamp } from "../utils";
 
 const height = window.innerHeight;
@@ -15,54 +14,33 @@ export function bindZoomAndPan(svg: SVGEl, viewPort: GEl) {
   svg.call(zoom().on("zoom", handleZoom) as never);
 }
 
-export function bindDragAndDrop(nodes: GEl<ViewNode>, changeCb: () => void) {
+/**
+ * Dragging an element pins it where it is dropped.
+ * `onMove` runs on every move, `onPinned` once when a drag that moved the element ends.
+ */
+export function bindDragAndDrop(nodes: GEl<ViewNode>, onMove: () => void, onPinned: (d: ViewNode) => void) {
+  let moved = false;
   nodes.call(
     drag<SVGGElement, ViewNode>()
-      .on("start", function () {
-        select(this).classed("fixed", true);
+      .on("start", () => {
+        moved = false;
       })
       .on("drag", function (event: MouseEvent, d: ViewNode) {
+        moved = true;
         d.fx = clamp(event.x, 0, width);
         d.fy = clamp(event.y, 0, height);
-        changeCb();
+        select(this).classed("fixed", true);
+        onMove();
+      })
+      .on("end", (_, d: ViewNode) => {
+        if (moved) {
+          onPinned(d);
+        }
       }),
   );
-  nodes.on("click", function (event: MouseEvent, d: ViewNode) {
-    delete d.fx;
-    delete d.fy;
-    select(this).classed("fixed", false);
-    changeCb();
-  });
 }
 
-let lastClick = {
-  name: "",
-  clickCount: 0,
-};
-
-export function bindSelectNode(nodes: GEl<ViewNode>, configChange: ActionHandler) {
-  function targetSingleNode({ item: { name } }: ViewNode) {
-    if (lastClick.name === name && lastClick.clickCount === 1) {
-      lastClick = {
-        name: "",
-        clickCount: 0,
-      };
-      configChange("RESET_SEARCH");
-    } else if (lastClick.name === name) {
-      lastClick.clickCount++;
-      lastClick.name = name;
-      configChange("TOGGLE_DIRECTION");
-    } else {
-      lastClick = {
-        name,
-        clickCount: 0,
-      };
-      configChange("SEARCH", name);
-    }
-  }
-
-  nodes.on("contextmenu", (event, d) => {
-    event.preventDefault();
-    targetSingleNode(d);
-  });
+/** A plain click or tap selects the element. A drag does not: d3-drag suppresses the click after a move. */
+export function bindSelectNode(nodes: GEl<ViewNode>, onSelect: (d: ViewNode) => void) {
+  nodes.on("click", (_, d: ViewNode) => onSelect(d));
 }

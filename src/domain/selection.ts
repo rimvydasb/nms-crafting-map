@@ -46,3 +46,17 @@ export function selectSubgraph(graph: RecipeGraph, { search, mode }: SelectionQu
     recipes: [...recipes],
   };
 }
+
+/**
+ * Mode to show when an item is picked on the map: recipes when nothing uses the item,
+ * usages when nothing makes it, otherwise the mode that was already selected.
+ */
+export function preferredMode(graph: RecipeGraph, id: ItemId, current: SelectionMode): SelectionMode {
+  if (!graph.recipesUsing(id).length) {
+    return "recipe";
+  }
+  if (!graph.recipesProducing(id).length) {
+    return "usage";
+  }
+  return current;
+}
