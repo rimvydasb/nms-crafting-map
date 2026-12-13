@@ -37,7 +37,7 @@ export function fixtureData(): GameDataSource {
           ["copper", 1],
           ["carbon", 1],
         ],
-        ["chromatic_metal", 1]
+        ["chromatic_metal", 1],
       ),
       recipe("refining", [["carbon", 2]], ["condensed_carbon", 1]),
       recipe("refining", [["condensed_carbon", 1]], ["carbon", 2]),
@@ -47,7 +47,7 @@ export function fixtureData(): GameDataSource {
           ["chromatic_metal", 25],
           ["condensed_carbon", 20],
         ],
-        ["antimatter", 1]
+        ["antimatter", 1],
       ),
       recipe(
         "refining",
@@ -55,7 +55,7 @@ export function fixtureData(): GameDataSource {
           ["sodium", 1],
           ["sodium_nitrate", 1],
         ],
-        ["sodium_nitrate", 2]
+        ["sodium_nitrate", 2],
       ),
     ],
   };

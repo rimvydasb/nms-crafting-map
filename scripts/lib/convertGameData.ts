@@ -58,7 +58,7 @@ export function convertGameData(
   sourceRecipes: readonly SourceRecipe[],
   scope: Scope,
   previousItems: readonly PreviousItem[],
-  imageExists: (image: string) => boolean
+  imageExists: (image: string) => boolean,
 ): Conversion {
   const warnings: string[] = [];
   const excluded = new Set(scope.excludeIds);

@@ -11,7 +11,10 @@ export class D3StarsRenderer {
   private links!: ViewLink[];
   private numberOfStars = 0;
 
-  constructor(private readonly config: StarsAnimationConfig, simulation: D3Simulation) {
+  constructor(
+    private readonly config: StarsAnimationConfig,
+    simulation: D3Simulation,
+  ) {
     if (!config.animate) {
       return;
     }
@@ -47,12 +50,15 @@ export class D3StarsRenderer {
         this.numberOfStars++;
         const idx = randomNum(0, this.links.length - 1);
         this.renderStars([this.links.at(idx) as ViewLink]);
-        setTimeout(() => {
-          this.numberOfStars--;
-        }, randomNum(1000, 5000));
+        setTimeout(
+          () => {
+            this.numberOfStars--;
+          },
+          randomNum(1000, 5000),
+        );
       },
       500,
-      2000
+      2000,
     );
   }
 

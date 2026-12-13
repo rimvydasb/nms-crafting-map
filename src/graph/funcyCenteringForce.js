@@ -13,12 +13,12 @@ export default function (x, y) {
       sy = 0;
 
     for (i = 0; i < n; ++i) {
-      (node = nodes[i]), (sx += node.x), (sy += node.y);
+      ((node = nodes[i]), (sx += node.x), (sy += node.y));
     }
     sx = sx / n - x;
     sy = sy / n - y;
     for (i = 0; i < n; ++i) {
-      (node = nodes[i]), (node.x -= sx * strength(node)), (node.y -= sy * strength(node));
+      ((node = nodes[i]), (node.x -= sx * strength(node)), (node.y -= sy * strength(node)));
     }
   }
 

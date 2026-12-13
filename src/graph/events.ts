@@ -25,7 +25,7 @@ export function bindDragAndDrop(nodes: GEl<ViewNode>, changeCb: () => void) {
         d.fx = clamp(event.x, 0, width);
         d.fy = clamp(event.y, 0, height);
         changeCb();
-      })
+      }),
   );
   nodes.on("click", function (event: MouseEvent, d: ViewNode) {
     delete d.fx;

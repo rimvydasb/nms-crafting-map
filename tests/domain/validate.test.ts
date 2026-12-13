@@ -74,7 +74,7 @@ describe("validateGameData", () => {
             ["carbon", 1],
             ["carbon", 1],
           ],
-          ["copper", 1]
+          ["copper", 1],
         ),
         { ...recipe("refining", [["carbon", 1]], ["copper", 1]), type: "smelting" as "refining" },
       ],
@@ -98,7 +98,7 @@ describe("validateGameData", () => {
             ["carbon", 1],
             ["copper", 1],
           ],
-          ["chromatic_metal", 1]
+          ["chromatic_metal", 1],
         ),
       ],
     });

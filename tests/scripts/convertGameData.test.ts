@@ -137,7 +137,7 @@ describe("convertGameData", () => {
       RECIPES,
       SCOPE,
       [{ id: "carbon", image: "carbon_old.png", wikiPath: "/wiki/Carbon" }],
-      (image) => image === "carbon_old.png"
+      (image) => image === "carbon_old.png",
     );
     expect(items.find((i) => i.id === "carbon")?.image).toBe("carbon_old.png");
     expect(icons).toContainEqual({ item: "larval_core", icon: "FIENDCORE.png", image: "larval_core.png" });

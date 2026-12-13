@@ -1,5 +1,5 @@
-import { ITEM_ID_PATTERN, recipeId } from "./ids";
-import { GameDataSource, Ingredient, RECIPE_TYPES } from "./types";
+import { ITEM_ID_PATTERN, recipeId } from "./ids.ts";
+import { GameDataSource, Ingredient, RECIPE_TYPES } from "./types.ts";
 
 export type ValidationIssue = {
   /** Where the problem is, e.g. "recipes[12].inputs[1].item". */

@@ -1,4 +1,4 @@
-import { ItemId, RecipeSource } from "./types";
+import { ItemId, RecipeSource } from "./types.ts";
 
 export const ITEM_ID_PATTERN = /^[a-z0-9]+(_[a-z0-9]+)*$/;
 

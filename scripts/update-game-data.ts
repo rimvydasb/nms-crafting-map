@@ -65,7 +65,7 @@ function report(before: GameDataSource, after: GameDataSource): string[] {
 
   const describe = (r: GameDataSource["recipes"][number]) =>
     `${r.type}: ${r.inputs.map((i) => `${i.quantity} ${name(i.item)}`).join(" + ")} -> ${r.output.quantity} ${name(
-      r.output.item
+      r.output.item,
     )}`;
   const oldRecipes = new Map(before.recipes.map((r) => [recipeId(r), r]));
   const newRecipes = new Map(after.recipes.map((r) => [recipeId(r), r]));
@@ -78,20 +78,20 @@ function report(before: GameDataSource, after: GameDataSource): string[] {
   };
   section(
     "Items added",
-    added.map((i: Item) => `${i.name} [${i.type}] ${i.value ?? "no value"}`)
+    added.map((i: Item) => `${i.name} [${i.type}] ${i.value ?? "no value"}`),
   );
   section(
     "Items removed",
-    removed.map((i) => i.name)
+    removed.map((i) => i.name),
   );
   section(
     "Values changed",
-    revalued.map((i) => `${i.name}: ${oldItems.get(i.id)?.value ?? "none"} -> ${i.value ?? "none"}`)
+    revalued.map((i) => `${i.name}: ${oldItems.get(i.id)?.value ?? "none"} -> ${i.value ?? "none"}`),
   );
   section("Recipes added", addedRecipes.map(describe));
   section("Recipes removed", removedRecipes.map(describe));
   lines.push(
-    `\nTotal: ${before.items.length} -> ${after.items.length} items, ${before.recipes.length} -> ${after.recipes.length} recipes`
+    `\nTotal: ${before.items.length} -> ${after.items.length} items, ${before.recipes.length} -> ${after.recipes.length} recipes`,
   );
   return lines;
 }
@@ -109,12 +109,12 @@ async function main() {
     list.forEach((item) => sourceItems.has(item.Id) || sourceItems.set(item.Id, { file, item }));
   }
   const sourceRecipes: SourceRecipe[] = JSON.parse(
-    (await sourceFile(repo, commit.sha, `${jsonPath}/Recipes.json`)).toString()
+    (await sourceFile(repo, commit.sha, `${jsonPath}/Recipes.json`)).toString(),
   );
 
   const before = readDataFiles(GENERATED_FILES);
   const result = convertGameData(sourceItems, sourceRecipes, scope, before.items, (image) =>
-    fs.existsSync(path.join(ASSETS_DIR, image))
+    fs.existsSync(path.join(ASSETS_DIR, image)),
   );
   const after: GameDataSource = { items: result.items, recipes: result.recipes };
 
@@ -141,7 +141,8 @@ async function main() {
   fs.writeFileSync(GENERATED_FILES.recipes, JSON.stringify(after.recipes, null, 2) + "\n");
   fs.writeFileSync(
     SOURCE_FILE,
-    JSON.stringify({ repo, commit: commit.sha, commitDate: commit.date, commitMessage: commit.message }, null, 2) + "\n"
+    JSON.stringify({ repo, commit: commit.sha, commitDate: commit.date, commitMessage: commit.message }, null, 2) +
+      "\n",
   );
   console.log(`\nWrote data/ and ${result.icons.length} new icons. Review the diff, then run npm test.`);
 }

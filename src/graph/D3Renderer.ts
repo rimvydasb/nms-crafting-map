@@ -188,6 +188,6 @@ function plotLinkD({ iconSize }: Config, d: ViewLink) {
     { x: d.source.x ?? NaN, y: d.source.y ?? NaN },
     nodeRadius(d.source.item.value, iconSize),
     { x: d.target.x ?? NaN, y: d.target.y ?? NaN },
-    nodeRadius(d.target.item.value, iconSize)
+    nodeRadius(d.target.item.value, iconSize),
   );
 }

@@ -16,7 +16,10 @@ export class Graph {
   private readonly viewModel: ViewModelBuilder;
   private query: SelectionQuery = INITIAL_QUERY;
 
-  constructor(private readonly domRefresh: () => void, config: Config) {
+  constructor(
+    private readonly domRefresh: () => void,
+    config: Config,
+  ) {
     this.renderer = new D3Renderer(config);
     document.body.append(this.renderer.htmlEl);
 

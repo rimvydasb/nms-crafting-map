@@ -1,7 +1,7 @@
 import path from "path";
 import type { Plugin } from "vite";
-import { formatIssues, validateGameData, ValidationIssue } from "../src/domain/validate";
-import { DATA_FILES, findMissingImages, readSourceData } from "./lib/sourceData";
+import { formatIssues, validateGameData, ValidationIssue } from "../src/domain/validate.ts";
+import { DATA_FILES, findMissingImages, readSourceData } from "./lib/sourceData.ts";
 
 const VIRTUAL_ID = "virtual:game-data";
 const RESOLVED_ID = "\0" + VIRTUAL_ID;

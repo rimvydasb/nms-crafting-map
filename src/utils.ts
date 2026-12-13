@@ -17,10 +17,13 @@ export function randomNum(min = 0, max = 100) {
 export function setRandomInterval(cb: () => void, min: number, max: number) {
   let timeout: number;
   const tick = () => {
-    timeout = setTimeout(() => {
-      cb();
-      tick();
-    }, randomNum(min, max));
+    timeout = setTimeout(
+      () => {
+        cb();
+        tick();
+      },
+      randomNum(min, max),
+    );
   };
 
   tick();

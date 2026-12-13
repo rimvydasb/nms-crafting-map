@@ -23,7 +23,7 @@ describe("recipeId", () => {
         ["gold", 1],
         ["copper", 2],
       ],
-      ["chromatic_metal", 1]
+      ["chromatic_metal", 1],
     );
     const b = recipe(
       "refining",
@@ -31,7 +31,7 @@ describe("recipeId", () => {
         ["copper", 2],
         ["gold", 1],
       ],
-      ["chromatic_metal", 1]
+      ["chromatic_metal", 1],
     );
     expect(recipeId(a)).toBe(recipeId(b));
     expect(recipeId(a)).toBe("refining:copper*2+gold*1=>chromatic_metal*1");

@@ -10,7 +10,7 @@ describe("RecipeGraph", () => {
   it("throws on invalid data", () => {
     const data = fixtureData();
     expect(() =>
-      RecipeGraph.fromData({ ...data, recipes: [recipe("refining", [["nope", 1]], ["copper", 1])] })
+      RecipeGraph.fromData({ ...data, recipes: [recipe("refining", [["nope", 1]], ["copper", 1])] }),
     ).toThrow(/unknown item "nope"/);
   });
 

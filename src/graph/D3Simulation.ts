@@ -22,8 +22,8 @@ export class D3Simulation {
     this.simulation.force(
       "center",
       funcyCenteringForce(this.config.width / 2, this.config.height / 2).strength((d: ViewNode) =>
-        d.focused ? 1 : 0.3
-      )
+        d.focused ? 1 : 0.3,
+      ),
     );
     this.restart();
   }

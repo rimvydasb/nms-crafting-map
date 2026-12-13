@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { GameDataSource, Item, RecipeSource } from "../../src/domain/types";
+import { GameDataSource, Item, RecipeSource } from "../../src/domain/types.ts";
 
 type DataFiles = { readonly items: string; readonly recipes: string };
 
