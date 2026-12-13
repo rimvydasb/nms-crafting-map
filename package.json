@@ -9,8 +9,7 @@
     "lint:ts": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
     "lint:eslint": "eslint .",
     "data:update": "tsx scripts/update-game-data.ts",
-    "data:check": "tsx scripts/check-wiki-values.ts",
-    "prepare": "husky"
+    "data:check": "tsx scripts/check-wiki-values.ts"
   },
   "dependencies": {
     "d3": "^7.9.2",
@@ -21,7 +20,6 @@
     "@types/d3": "^7.4.3",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "husky": "^9.1.7",
     "prettier": "^3.10.2",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3",
