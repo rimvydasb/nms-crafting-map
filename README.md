@@ -17,8 +17,8 @@ Requires Node.js and npm. Dev server and build use [Vite](https://vite.dev).
 ```sh
 npm install
 npm run dev      # dev server at http://localhost:5173, reloads on code and data/ changes
-npm run build    # production build into _site/ (deployed to GitHub Pages)
-npm run serve    # build, then serve _site/ at http://localhost:4173
+npm run build    # production build into dist/ (deployed to GitHub Pages)
+npm run serve    # build, then serve dist/ at http://localhost:4173
 npm test         # prettier, type check, eslint, unit tests
 ```
 
@@ -59,7 +59,7 @@ src/
   UI/                        Preact menu and tooltip
   styles/                    CSS
 tests/                     vitest unit tests, plus a test that validates the real data/
-_site/                     build output (not committed)
+dist/                     build output (not committed)
 ```
 
 Invalid data (unknown items, duplicate ids or recipes, bad quantities, missing icons) fails `npm run build`

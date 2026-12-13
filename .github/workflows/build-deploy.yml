@@ -2,34 +2,47 @@ name: Build and Deploy
 
 on:
   push:
-    branches: [ "master" ]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
-# Allow one concurrent deployment
+# One deployment at a time; never cancel one that is in progress.
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
-      - name: Build & Test App
-        uses: actions/setup-node@v6
+        uses: actions/checkout@v7
+      - name: Set up Node
+        uses: actions/setup-node@v7
         with:
           node-version: "lts/*"
           cache: "npm"
-      - name: install, build and test
+      - name: Install, test and build
         run: |
           npm ci
           npm test
           npm run build
-      - name: Deploy to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
-          folder: _site # The folder the action should deploy.
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
