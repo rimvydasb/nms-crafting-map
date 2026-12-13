@@ -1,0 +1,522 @@
+{
+  "copper": {
+    "methods": ["mined", "extracted"],
+    "systems": ["yellow"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Deposits in the crust of planets orbiting yellow stars. Scan for terrain deposits; a Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "cadmium": {
+    "methods": ["mined", "extracted"],
+    "systems": ["red"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Deposits in the crust of planets orbiting red stars. Scan for terrain deposits; a Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "emeril": {
+    "methods": ["mined", "extracted"],
+    "systems": ["green"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Deposits in the crust of planets orbiting green stars. Scan for terrain deposits; a Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "indium": {
+    "methods": ["mined", "extracted"],
+    "systems": ["blue"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Deposits in the crust of planets orbiting blue stars. Scan for terrain deposits; a Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "quartzite": {
+    "methods": ["mined", "extracted"],
+    "systems": ["purple"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Deposits in the crust of planets orbiting purple stars. Scan for terrain deposits; a Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "activated_copper": {
+    "methods": ["mined", "extracted"],
+    "systems": ["yellow"],
+    "locations": ["surface"],
+    "note": "Formed under extreme conditions: look on the harshest planets ({extreme heat, cold, toxicity, radiation or storms}) of yellow-star systems. Worth far more than the plain metal."
+  },
+  "activated_cadmium": {
+    "methods": ["mined", "extracted"],
+    "systems": ["red"],
+    "locations": ["surface"],
+    "note": "Formed under extreme conditions: look on the harshest planets ({extreme heat, cold, toxicity, radiation or storms}) of red-star systems. Worth far more than the plain metal."
+  },
+  "activated_emeril": {
+    "methods": ["mined", "extracted"],
+    "systems": ["green"],
+    "locations": ["surface"],
+    "note": "Formed under extreme conditions: look on the harshest planets ({extreme heat, cold, toxicity, radiation or storms}) of green-star systems. Worth far more than the plain metal."
+  },
+  "activated_indium": {
+    "methods": ["mined", "extracted"],
+    "systems": ["blue"],
+    "locations": ["surface"],
+    "note": "Formed under extreme conditions: look on the harshest planets ({extreme heat, cold, toxicity, radiation or storms}) of blue-star systems. Worth far more than the plain metal."
+  },
+  "activated_quartzite": {
+    "methods": ["mined", "extracted"],
+    "systems": ["purple"],
+    "locations": ["surface"],
+    "note": "Formed under extreme conditions: look on the harshest planets ({extreme heat, cold, toxicity, radiation or storms}) of purple-star systems. Worth far more than the plain metal."
+  },
+  "ammonia": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["toxic"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "basalt": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["volcanic"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "dioxite": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["frozen"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "paraffinium": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["lush"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "phosphorus": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["scorched"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "pyrite": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["desert"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "uranium": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["radioactive"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "lithium": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["ocean"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "crystallised_helium": {
+    "methods": ["mined", "extracted"],
+    "worlds": ["gas-giant"],
+    "locations": ["surface"],
+    "note": "Large surface deposits, or common minerals marked by the Analysis Visor. A Mineral Extractor can be placed on a deposit hotspot."
+  },
+  "nitrogen": {
+    "methods": ["extracted"],
+    "worlds": ["lush", "toxic"],
+    "locations": ["atmosphere"],
+    "note": "Atmosphere Harvester (base) on Lush or Toxic planets; also refined."
+  },
+  "radon": {
+    "methods": ["extracted"],
+    "worlds": ["radioactive", "frozen"],
+    "locations": ["atmosphere"],
+    "note": "Atmosphere Harvester (base) on Radioactive or Frozen planets; also refined."
+  },
+  "sulphurine": {
+    "methods": ["extracted"],
+    "worlds": ["scorched", "desert"],
+    "locations": ["atmosphere"],
+    "note": "Atmosphere Harvester (base) on Scorched or Desert planets; also refined."
+  },
+  "methane": {
+    "methods": ["extracted"],
+    "worlds": ["gas-giant"],
+    "locations": ["atmosphere"],
+    "note": "Harvested with equipment deployed on gas giants."
+  },
+  "carbon": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Mining Laser on any tree, plant or other vegetation."
+  },
+  "condensed_carbon": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Red carbon crystals on planet surfaces; large crystals may need the Advanced Mining Laser."
+  },
+  "oxygen": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Pick the red, leafy oxygen plants on any planet with flora. The Analysis Visor reveals other oxygen sources."
+  },
+  "sodium": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Pick the yellow, sodium-rich plants on any planet with flora."
+  },
+  "sodium_nitrate": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Occasionally found in crystalline form on planet surfaces; mostly refined from Sodium."
+  },
+  "di_hydrogen": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Large blue crystals found on every kind of world."
+  },
+  "deuterium": {
+    "note": "Very rarely occurs naturally. Refine it from Di-hydrogen or Tritium."
+  },
+  "ferrite_dust": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Mining Laser on any rock formation."
+  },
+  "pure_ferrite": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Occasionally in large surface deposits (may need the Advanced Mining Laser); usually refined from Ferrite Dust."
+  },
+  "silicate_powder": {
+    "methods": ["dug"],
+    "worlds": ["any"],
+    "locations": ["underground"],
+    "note": "Dig a tunnel anywhere with the Terrain Manipulator."
+  },
+  "cobalt": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["caves"],
+    "note": "Plentiful in caves and caverns on rocky planets."
+  },
+  "ionised_cobalt": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["caves"],
+    "note": "Large cave deposits; also refined from Cobalt."
+  },
+  "salt": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Underwater mineral deposits on any planet with water; plentiful on Ocean planets."
+  },
+  "chlorine": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Salt-infused underwater minerals in oceans; also refined from Salt."
+  },
+  "cyto_phosphate": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Mining Laser on underwater flora."
+  },
+  "kelp_sac": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Pick from underwater Candle Kelp. It cannot be farmed."
+  },
+  "gold": {
+    "methods": ["ship-mined", "mined"],
+    "locations": ["asteroids", "underground"],
+    "note": "Mostly from asteroids, using starship weapons. Occasionally in underground planetary deposits."
+  },
+  "silver": {
+    "methods": ["ship-mined", "mined"],
+    "locations": ["asteroids", "underground"],
+    "note": "Mostly from asteroids, using starship weapons. Occasionally in underground planetary deposits."
+  },
+  "platinum": {
+    "methods": ["ship-mined", "mined"],
+    "locations": ["asteroids", "underground"],
+    "note": "Mostly from asteroids, using starship weapons. Occasionally in underground planetary deposits."
+  },
+  "tritium": {
+    "methods": ["ship-mined"],
+    "locations": ["asteroids"],
+    "note": "Shoot asteroids with starship weapons. Scan in space to find tritium-rich asteroids."
+  },
+  "comet_dust": {
+    "methods": ["ship-mined"],
+    "locations": ["asteroids"],
+    "note": "Blast comet fragments inside deep-space asteroid belts."
+  },
+  "cactus_flesh": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["desert"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Echinocactus plants. Plant Echinocactus seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "frost_crystal": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["frozen"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Frostwort plants. Plant Frostwort seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "fungal_mould": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["toxic"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Fungal Cluster plants. Plant Fungal Cluster seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "gamma_root": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["radioactive"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Gamma Weed plants. Plant Gamma Weed seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "solanium": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["scorched"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Solar Vine plants. Plant Solar Vine seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "star_bulb": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["lush"],
+    "locations": ["surface", "farm"],
+    "note": "Pick from wild Star Bramble plants. Plant Star Bramble seeds to farm it anywhere, e.g. in a Hydroponics Tray."
+  },
+  "marrow_bulb": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["caves"],
+    "note": "Pick from the glowing Cave Marrow plant underground. It cannot be farmed."
+  },
+  "faecium": {
+    "methods": ["creature", "picked", "farmed"],
+    "worlds": ["any"],
+    "locations": ["surface", "farm"],
+    "note": "Feed creatures and collect their droppings, or pick from the Gutrot Flower (wild or farmed)."
+  },
+  "mordite": {
+    "methods": ["looted", "picked", "farmed"],
+    "worlds": ["any"],
+    "locations": ["surface", "farm"],
+    "note": "Dropped by creatures when they die, or picked from a Mordite Root (wild or farmed)."
+  },
+  "hexite": {
+    "methods": ["creature"],
+    "locations": ["surface"],
+    "note": "Collected from creature droppings; only some species produce it.",
+    "unverified": true
+  },
+  "nipnip_buds": {
+    "methods": ["picked", "farmed"],
+    "locations": ["farm"],
+    "note": "Picked from the NipNip plant; grow it from NipNip seeds."
+  },
+  "fragmented_qualia": {
+    "methods": ["creature"],
+    "note": "Generated by using the Animus Beam on a living target."
+  },
+  "living_pearl": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Pick from enormous glowing clams deep underwater."
+  },
+  "hadal_core": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Harvested from hazardous flora; scan for hazardous plants. Usually deep underwater.",
+    "unverified": true
+  },
+  "hypnotic_eye": {
+    "methods": ["picked"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Harvested from hazardous flora; scan for hazardous plants. Usually deep underwater.",
+    "unverified": true
+  },
+  "crystal_sulphide": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["underwater"],
+    "note": "Glassy mineral deposits near deep-sea hydrothermal vents.",
+    "unverified": true
+  },
+  "storm_crystal": {
+    "methods": ["picked"],
+    "worlds": ["stormy"],
+    "locations": ["surface"],
+    "note": "Only on extreme weather planets. Crystals glow and become easy to spot during storms."
+  },
+  "polished_stone": {
+    "methods": ["mined"],
+    "worlds": ["ruined"],
+    "locations": ["surface"],
+    "note": "Mining Laser on the structural remnants on ruined worlds."
+  },
+  "cursed_dust": {
+    "methods": ["mined"],
+    "worlds": ["titan-worm"],
+    "locations": ["surface"],
+    "note": "Terrain deposits on planets blighted by titan worm activity."
+  },
+  "vile_spawn": {
+    "methods": ["salvaged"],
+    "worlds": ["titan-worm"],
+    "locations": ["surface"],
+    "note": "Extract from Hungering Tendril embryo sacs using a Visceral Synthesiser.",
+    "unverified": true
+  },
+  "flesh_rope": {
+    "methods": ["looted", "bought"],
+    "worlds": ["titan-worm"],
+    "locations": ["surface"],
+    "note": "Remains of a slain Hungering Tendril. Rarely traded on the Galactic Exchange.",
+    "unverified": true
+  },
+  "liquid_sun": {
+    "methods": ["mined"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Use a Solar Ray (multi-tool) on metallic terrain deposits."
+  },
+  "salvaged_data": {
+    "methods": ["dug"],
+    "worlds": ["any"],
+    "locations": ["underground"],
+    "note": "Dig up buried technology modules with the Terrain Manipulator; scan to find them."
+  },
+  "larval_core": {
+    "methods": ["picked", "looted"],
+    "worlds": ["any"],
+    "locations": ["abandoned-building"],
+    "note": "Harvest Whispering Eggs, found near abandoned buildings; this wakes Biological Horrors, which can also drop it.",
+    "unverified": true
+  },
+  "pugneum": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Leaks from destroyed Sentinels."
+  },
+  "walker_brain": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Dropped by destroyed Sentinel Walkers.",
+    "unverified": true
+  },
+  "quad_servo": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Salvaged from destroyed Sentinel Quads (patrol units).",
+    "unverified": true
+  },
+  "atlantideum": {
+    "methods": ["looted", "mined"],
+    "systems": ["dissonant"],
+    "locations": ["surface"],
+    "note": "Spills from corrupted Sentinels as they fall; also found at corrupted crystals.",
+    "unverified": true
+  },
+  "radiant_shard": {
+    "methods": ["mined"],
+    "systems": ["dissonant"],
+    "locations": ["surface"],
+    "note": "Chipped from corrupted crystal formations.",
+    "unverified": true
+  },
+  "inverted_mirror": {
+    "methods": ["looted"],
+    "systems": ["dissonant"],
+    "locations": ["surface"],
+    "note": "From the remains of destroyed Dissonance Resonators (corrupted machines)."
+  },
+  "corrupted_ichor": {
+    "methods": ["looted"],
+    "systems": ["dissonant"],
+    "note": "Left behind when corrupted swarmer shells are completely destroyed.",
+    "unverified": true
+  },
+  "hyaline_brain": {
+    "methods": ["looted"],
+    "systems": ["dissonant"],
+    "locations": ["space"],
+    "note": "From destroyed Sentinel Interceptor ships.",
+    "unverified": true
+  },
+  "tainted_metal": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter"],
+    "note": "Found in the wreck of a derelict freighter. A space station Scrap Dealer buys it."
+  },
+  "isotopic_dust": {
+    "methods": ["salvaged"],
+    "locations": ["space-hulk"],
+    "note": "Salvaged from the wreck of an abandoned space hulk."
+  },
+  "gelatinous_fibres": {
+    "methods": ["salvaged"],
+    "locations": ["space"],
+    "note": "Harvested from a deep-space biohazard site."
+  },
+  "living_slime": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter", "space-station"],
+    "note": "Junk from containers and storage in wrecks and stations. Refine it into Nanites or sell it.",
+    "unverified": true
+  },
+  "residual_goop": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter", "space-station"],
+    "note": "Junk from containers and storage in wrecks and stations. Refine it into Nanites or sell it.",
+    "unverified": true
+  },
+  "runaway_mould": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter", "space-station"],
+    "note": "Junk from containers and storage in wrecks and stations. Refine it into Nanites or sell it.",
+    "unverified": true
+  },
+  "rusted_metal": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter", "space-station"],
+    "note": "Junk from containers and storage in wrecks and stations. Refine it into Nanites or sell it.",
+    "unverified": true
+  },
+  "viscous_fluids": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter", "space-station"],
+    "note": "Junk from containers and storage in wrecks and stations. Refine it into Nanites or sell it.",
+    "unverified": true
+  },
+  "nanite_cluster": {
+    "methods": ["looted", "salvaged", "rewarded"],
+    "worlds": ["any"],
+    "note": "Destroyed Sentinels, damaged machinery and buried technology, missions; also refined from junk and curiosities."
+  },
+  "korvax_casing": {
+    "methods": ["rewarded", "bought"],
+    "note": "Rare high-value curiosity. Source not stated by the game.",
+    "unverified": true
+  },
+  "living_water": {
+    "note": "The game says only that it is 'of unknown origin'. Source not confirmed.",
+    "unverified": true
+  }
+}

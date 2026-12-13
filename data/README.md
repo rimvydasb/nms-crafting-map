@@ -11,6 +11,7 @@ comes from, what the last update changed, and how to update it again after a new
 | `source.json`                              | The source version that `items.json` and `recipes.json` were made from     | `npm run data:update`                            |
 | `scope.json`                               | Which game items and recipes go on the map                                 | You, or the agent                                |
 | `manual/items.json`, `manual/recipes.json` | Items and recipes that the game data does not have                         | You, or the agent                                |
+| `acquisition.json`                         | Where and how each item is found: star systems, worlds, method, note       | You, or the agent                                |
 | `archive/`                                 | Old CSV files from before the move to JSON, for reference only             | Nobody                                           |
 
 The data is extracted from the game files, not from the wiki. The [NMSE](https://github.com/vectorcmdr/NMSE)
@@ -139,6 +140,23 @@ Ask Claude Code to "update the game data". It follows
    ```sh
    npm run data:check
    ```
+
+## Where items are found (`acquisition.json`)
+
+The item panel shows, for the selected item, how to get it besides crafting and refining. The entries are keyed
+by item id and use the fixed vocabularies in `src/domain/acquisition.ts`:
+
+- `methods`: `mined`, `picked`, `farmed`, `dug`, `ship-mined`, `extracted`, `creature`, `looted`, `salvaged`,
+  `bought`, `rewarded`. "Crafted" and "Refined" are not listed: the panel takes them from the recipes.
+- `systems`: star colours (`yellow`, `red`, `green`, `blue`, `purple`) or `dissonant`. Leave it out for any system.
+- `worlds`: planet types, e.g. `lush`, `frozen`, `ocean`, `gas-giant`, `stormy`, `ruined`, `any`.
+- `locations`: e.g. `surface`, `caves`, `underwater`, `atmosphere`, `asteroids`, `derelict-freighter`.
+- `note`: free text, where to look.
+- `unverified: true`: the game's own item description does not confirm the entry. The panel says so.
+
+The entries are based on the item descriptions in the game files (the `Description` field in NMSE's JSON).
+Every item that no recipe makes must have an entry: `npm test` checks this. When an update removes an item,
+`npm run data:update` refuses to write until its entry is deleted here too.
 
 ## Scope rules (`scope.json`)
 

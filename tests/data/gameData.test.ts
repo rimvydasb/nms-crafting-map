@@ -21,4 +21,10 @@ describe("data/", () => {
     expect(graph.items.length).toBeGreaterThan(0);
     graph.recipes.forEach((r) => expect(() => graph.resolve(r)).not.toThrow());
   });
+
+  it("says where to find every item that no recipe makes", () => {
+    const graph = RecipeGraph.fromData(data);
+    const missing = graph.items.filter((i) => !graph.recipesProducing(i.id).length && !graph.acquisition(i.id));
+    expect(missing.map((i) => i.id)).toEqual([]);
+  });
 });

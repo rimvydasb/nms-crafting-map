@@ -1,3 +1,5 @@
+import type { AcquisitionData } from "./acquisition.ts";
+
 /**
  * Domain model of the crafting data. Pure data: no D3, no DOM, no simulation state.
  * Everything here is read-only so that the presentation layer can never modify it by accident.
@@ -42,6 +44,8 @@ export type Recipe = RecipeSource & {
 export type GameDataSource = {
   readonly items: readonly Item[];
   readonly recipes: readonly RecipeSource[];
+  /** Where items can be found or collected, keyed by item id (data/acquisition.json). */
+  readonly acquisition?: AcquisitionData;
 };
 
 /** A recipe with its item ids resolved to items, for display. */

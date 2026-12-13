@@ -49,6 +49,10 @@ Change the scope only in `data/scope.json` (`includeFiles`, `includeIds`, `exclu
 files by hand. Put a hand-made item or recipe that the game data does not have in `data/manual/`, and say why in
 your report.
 
+Keep `data/acquisition.json` (where each item is found) in step: delete the entries of removed items, and add an
+entry for each new item that no recipe makes, based on its `Description` in the source JSON. Mark an entry
+`"unverified": true` when the description does not confirm it. See "Where items are found" in data/README.md.
+
 ## 4. Write and verify
 
 1. `npm run data:update -- --ref <sha>`. It writes data/ and fetches icons for new items into public/assets/.

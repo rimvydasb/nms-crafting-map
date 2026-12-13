@@ -3,10 +3,18 @@
   top: var(--panel-edge);
   right: var(--panel-edge);
   width: var(--panel-width);
+  max-height: calc(100vh - 2 * var(--panel-edge));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: var(--panel-padding);
+}
+
+#item-panel .item-header {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: var(--panel-padding);
 }
 
 #item-panel img {
@@ -60,4 +68,115 @@
   margin: 0;
   accent-color: var(--orange-0);
   cursor: pointer;
+}
+
+/* Where to get it */
+
+#item-panel .item-sources {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: var(--panel-border);
+  font-size: 14px;
+}
+
+#item-panel h3 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-1);
+}
+
+#item-panel .source-methods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#item-panel .chip {
+  padding: 3px 10px;
+  border: 1px solid rgba(248, 188, 99, 0.45);
+  border-radius: 999px;
+  color: var(--orange-0);
+  background: rgba(248, 188, 99, 0.08);
+  cursor: help;
+}
+
+#item-panel .chip.method-refining,
+#item-panel .chip.method-crafting {
+  border-color: var(--box-border);
+  color: var(--muted);
+  background: none;
+}
+
+#item-panel dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 0;
+}
+
+#item-panel dt {
+  color: var(--muted);
+}
+
+#item-panel dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+}
+
+#item-panel .system {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#item-panel .star {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 6px currentColor;
+  background: currentColor;
+}
+
+#item-panel .star-yellow {
+  color: #f6d548;
+}
+#item-panel .star-red {
+  color: #ef5a43;
+}
+#item-panel .star-green {
+  color: #58d36f;
+}
+#item-panel .star-blue {
+  color: #5a9cf5;
+}
+#item-panel .star-purple {
+  color: #b07cf5;
+}
+#item-panel .star-dissonant {
+  color: #d04fd8;
+  background: none;
+  border: 2px solid currentColor;
+}
+
+#item-panel .source-note {
+  margin: 0;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+#item-panel .source-unverified {
+  margin: 0;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--muted);
 }

@@ -1,3 +1,4 @@
+import { validateAcquisition } from "./acquisition.ts";
 import { ITEM_ID_PATTERN, recipeId } from "./ids.ts";
 import { GameDataSource, Ingredient, RECIPE_TYPES } from "./types.ts";
 
@@ -92,6 +93,10 @@ export function validateGameData(data: GameDataSource): ValidationIssue[] {
       }
     }
   });
+
+  if (data.acquisition !== undefined) {
+    issues.push(...validateAcquisition(data.acquisition, itemIds));
+  }
 
   return issues;
 }

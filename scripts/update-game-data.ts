@@ -11,7 +11,15 @@ import { recipeId } from "../src/domain/ids";
 import { GameDataSource, Item } from "../src/domain/types";
 import { formatIssues, validateGameData } from "../src/domain/validate";
 import { convertGameData, Scope, SourceItem, SourceRecipe } from "./lib/convertGameData";
-import { ASSETS_DIR, GENERATED_FILES, MANUAL_FILES, mergeData, readDataFiles, SOURCE_FILE } from "./lib/sourceData";
+import {
+  ASSETS_DIR,
+  GENERATED_FILES,
+  MANUAL_FILES,
+  mergeData,
+  readDataFiles,
+  readSourceData,
+  SOURCE_FILE,
+} from "./lib/sourceData";
 
 type ScopeFile = Scope & {
   readonly source: { readonly repo: string; readonly jsonPath: string; readonly imagePath: string };
@@ -124,7 +132,9 @@ async function main() {
     [...new Set(result.warnings)].forEach((w) => console.log(`  ${w}`));
   }
 
-  const issues = validateGameData(mergeData(after, readDataFiles(MANUAL_FILES)));
+  // data/acquisition.json is checked too: an item the update removes must also lose its acquisition entry.
+  const { acquisition } = readSourceData();
+  const issues = validateGameData({ ...mergeData(after, readDataFiles(MANUAL_FILES)), acquisition });
   if (issues.length) {
     console.error(`\nThe result is not valid, nothing written (${issues.length} problems):\n${formatIssues(issues)}`);
     process.exit(1);
