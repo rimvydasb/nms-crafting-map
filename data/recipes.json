@@ -1,0 +1,6261 @@
+[
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 25
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "antimatter",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 40
+      },
+      {
+        "item": "carbon_nanotubes",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "microprocessor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "microprocessor",
+        "quantity": 1
+      },
+      {
+        "item": "antimatter",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "quantum_computer",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "gold",
+        "quantity": 40
+      },
+      {
+        "item": "silver",
+        "quantity": 30
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "solar_mirror",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "metal_plating",
+        "quantity": 1
+      },
+      {
+        "item": "chlorine",
+        "quantity": 20
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "amino_chamber",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 250
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "enriched_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 30
+      }
+    ],
+    "output": {
+      "item": "hermetic_seal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 250
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "nitrogen_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 250
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "thermic_condensate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "antimatter_housing",
+        "quantity": 1
+      },
+      {
+        "item": "antimatter",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "warp_cell",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "metal_plating",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "metal_plating",
+        "quantity": 2
+      },
+      {
+        "item": "di_hydrogen_jelly",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "save_point",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 40
+      },
+      {
+        "item": "metal_plating",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "starship_launch_fuel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 50
+      },
+      {
+        "item": "metal_plating",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 50
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 50
+      },
+      {
+        "item": "dioxite",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 50
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 40
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "magnetic_resonator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 50
+      },
+      {
+        "item": "phosphorus",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "walker_brain",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "explosive_drones",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "quad_servo",
+        "quantity": 2
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "fuel_oxidiser",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "holographic_analyser",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "mind_control_device",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "hydraulic_wiring",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "mineral_compressor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "tritium",
+        "quantity": 50
+      },
+      {
+        "item": "gold",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "starshield_battery",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "antimatter_housing",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen_jelly",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "life_support_gel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 25
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "oxygen_capsule",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 5
+      },
+      {
+        "item": "cobalt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "ion_battery",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 250
+      },
+      {
+        "item": "carbon",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "ammonium_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "carbon_nanotubes",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 60
+      }
+    ],
+    "output": {
+      "item": "creature_pellets",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 30
+      },
+      {
+        "item": "thamium9",
+        "quantity": 300
+      },
+      {
+        "item": "plutonium",
+        "quantity": 300
+      }
+    ],
+    "output": {
+      "item": "magmox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "plutonium",
+        "quantity": 75
+      },
+      {
+        "item": "carbon",
+        "quantity": 150
+      }
+    ],
+    "output": {
+      "item": "power_canister",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "plutonium",
+        "quantity": 50
+      },
+      {
+        "item": "carbon",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "power_gel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "plutonium",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 200
+      }
+    ],
+    "output": {
+      "item": "power_reservoir",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "suspension_fluid",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon_nanotubes",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 20
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "hydraulic_wiring",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "di_hydrogen_jelly",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "mordite",
+        "quantity": 25
+      },
+      {
+        "item": "fungal_mould",
+        "quantity": 600
+      }
+    ],
+    "output": {
+      "item": "acid",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 50
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 50
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "cactus_flesh",
+        "quantity": 100
+      },
+      {
+        "item": "star_bulb",
+        "quantity": 200
+      }
+    ],
+    "output": {
+      "item": "poly_fibre",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "heat_capacitor",
+        "quantity": 1
+      },
+      {
+        "item": "poly_fibre",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "circuit_board",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 50
+      },
+      {
+        "item": "gamma_root",
+        "quantity": 400
+      }
+    ],
+    "output": {
+      "item": "lubricant",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "acid",
+        "quantity": 1
+      },
+      {
+        "item": "unstable_gel",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "liquid_explosive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "liquid_explosive",
+        "quantity": 1
+      },
+      {
+        "item": "fusion_accelerant",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "portable_reactor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "cactus_flesh",
+        "quantity": 200
+      }
+    ],
+    "output": {
+      "item": "unstable_gel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "frost_crystal",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "glass",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "frost_crystal",
+        "quantity": 100
+      },
+      {
+        "item": "solanium",
+        "quantity": 200
+      }
+    ],
+    "output": {
+      "item": "heat_capacitor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "lubricant",
+        "quantity": 1
+      },
+      {
+        "item": "glass",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "living_glass",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "living_glass",
+        "quantity": 1
+      },
+      {
+        "item": "cryo_pump",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cryogenic_chamber",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "circuit_board",
+        "quantity": 1
+      },
+      {
+        "item": "superconductor",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "quantum_processor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "portable_reactor",
+        "quantity": 1
+      },
+      {
+        "item": "quantum_processor",
+        "quantity": 1
+      },
+      {
+        "item": "geodesite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "fusion_ignitor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "organic_catalyst",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen_salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "fusion_accelerant",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "quantum_processor",
+        "quantity": 1
+      },
+      {
+        "item": "cryogenic_chamber",
+        "quantity": 1
+      },
+      {
+        "item": "iridesite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "stasis_device",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "hot_ice",
+        "quantity": 1
+      },
+      {
+        "item": "thermic_condensate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cryo_pump",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "enriched_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen_salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "hot_ice",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "thermic_condensate",
+        "quantity": 1
+      },
+      {
+        "item": "enriched_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "organic_catalyst",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "enriched_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "semiconductor",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "superconductor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "thermic_condensate",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen_salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "semiconductor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "aronium",
+        "quantity": 1
+      },
+      {
+        "item": "magno_gold",
+        "quantity": 1
+      },
+      {
+        "item": "grantine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "iridesite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "dirty_bronze",
+        "quantity": 1
+      },
+      {
+        "item": "herox",
+        "quantity": 1
+      },
+      {
+        "item": "lemmium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "geodesite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "suspension_fluid",
+        "quantity": 1
+      },
+      {
+        "item": "plutonium",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "electron_vapour",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "salvaged_data",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 15
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "living_pearl",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 100
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "hypnotic_eye",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "living_slime",
+      "quantity": 50
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "hadal_core",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 50
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "crystal_sulphide",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 50
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "larval_core",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 50
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cyto_phosphate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "hexite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "frost_crystal",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "glass",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gold",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pyrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "platinum",
+        "quantity": 35
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "mordite",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 30
+      }
+    ],
+    "output": {
+      "item": "di_hydrogen_jelly",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen_jelly",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "di_hydrogen",
+      "quantity": 50
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cobalt",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cobalt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pure_ferrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pure_ferrite",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pure_ferrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cadmium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "indium",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "emeril",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "copper",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_cadmium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_indium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_emeril",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_copper",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "salt",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "chlorine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "salt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "radon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "nitrogen",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "sulphurine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "residual_goop",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "viscous_fluids",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "runaway_mould",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "rusted_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ferrite_dust",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "living_slime",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "runaway_mould",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "viscous_fluids",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "living_slime",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "tritium",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "di_hydrogen",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "fungal_mould",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gamma_root",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cactus_flesh",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "solanium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "star_bulb",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "mordite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "aronium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "silver",
+      "quantity": 250
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dirty_bronze",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "silver",
+      "quantity": 250
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "herox",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "silver",
+      "quantity": 250
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "lemmium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 125
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "magno_gold",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 125
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "grantine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 125
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "geodesite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "platinum",
+      "quantity": 250
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "iridesite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "platinum",
+      "quantity": 250
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cyto_phosphate",
+        "quantity": 50
+      },
+      {
+        "item": "salt",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "glass",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "hexite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "residual_goop",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "silver",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "platinum",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 1
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "solanium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 1
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ammonia",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "mordite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 1
+      },
+      {
+        "item": "tritium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "deuterium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "rusted_metal",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "rusted_metal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 5
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 6
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "dioxite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "dioxite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "mordite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "mordite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 2
+      },
+      {
+        "item": "mordite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      },
+      {
+        "item": "mordite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium",
+        "quantity": 2
+      },
+      {
+        "item": "mordite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "marrow_bulb",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      },
+      {
+        "item": "mordite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "marrow_bulb",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 2
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pure_ferrite",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pure_ferrite",
+        "quantity": 2
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 3
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cadmium",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cadmium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "indium",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "indium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "emeril",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "emeril",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "copper",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "copper",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 1
+      },
+      {
+        "item": "star_bulb",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "star_bulb",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 1
+      },
+      {
+        "item": "cactus_flesh",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cactus_flesh",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 1
+      },
+      {
+        "item": "fungal_mould",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "fungal_mould",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 1
+      },
+      {
+        "item": "gamma_root",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gamma_root",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 1
+      },
+      {
+        "item": "frost_crystal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "frost_crystal",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 1
+      },
+      {
+        "item": "solanium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "solanium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "salt",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 5
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "chlorine",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 6
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cobalt",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 5
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 6
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "mordite",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pyrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "platinum",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "radon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nitrogen",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sulphurine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "radon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "nitrogen",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sulphurine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "carbon",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "sodium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "cobalt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "marrow_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ionised_cobalt",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "chlorine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chlorine",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "faecium",
+        "quantity": 1
+      },
+      {
+        "item": "mordite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "condensed_carbon",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "indium",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cadmium",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "emeril",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "copper",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cadmium",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "emeril",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "copper",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "indium",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_cadmium",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_indium",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 8
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_emeril",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 6
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_copper",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_cadmium",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 4
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_indium",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 8
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_emeril",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 6
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "activated_copper",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "star_bulb",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cactus_flesh",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "fungal_mould",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gamma_root",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "frost_crystal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 2
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "solanium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ammonia",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "dioxite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pyrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "phosphorus",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 2
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ammonia",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "dioxite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pyrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "phosphorus",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 2
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "fungal_mould",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ammonia",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "frost_crystal",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "dioxite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gamma_root",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cactus_flesh",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pyrite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "solanium",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "phosphorus",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "star_bulb",
+        "quantity": 2
+      },
+      {
+        "item": "salt",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "radon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 2
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paraffinium",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 1
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "uranium",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sodium_nitrate",
+      "quantity": 3
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "fungal_mould",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 1
+      },
+      {
+        "item": "radon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "frost_crystal",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 1
+      },
+      {
+        "item": "radon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gamma_root",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 1
+      },
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cactus_flesh",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 1
+      },
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "solanium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "star_bulb",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cobalt",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "marrow_bulb",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "salt",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "kelp_sac",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 1
+      },
+      {
+        "item": "nitrogen",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "faecium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 15
+      },
+      {
+        "item": "gold",
+        "quantity": 15
+      },
+      {
+        "item": "platinum",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "nanite_cluster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "silver",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 5
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 8
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 1
+      },
+      {
+        "item": "platinum",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "magnetised_ferrite",
+      "quantity": 12
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "fungal_mould",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "frost_crystal",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "cactus_flesh",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "solanium",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "gamma_root",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "star_bulb",
+        "quantity": 1
+      },
+      {
+        "item": "kelp_sac",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "oxygen",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "copper",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 5
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "cadmium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "emeril",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 20
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silver",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 1
+      },
+      {
+        "item": "indium",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "chromatic_metal",
+      "quantity": 30
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      },
+      {
+        "item": "emeril",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "gold",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 1
+      },
+      {
+        "item": "oxygen",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 250
+      }
+    ],
+    "output": {
+      "item": "platinum",
+      "quantity": 10
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 25
+      },
+      {
+        "item": "sodium",
+        "quantity": 10
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 250
+      }
+    ],
+    "output": {
+      "item": "warp_cell",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 50
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 5
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 250
+      }
+    ],
+    "output": {
+      "item": "warp_cell",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "condensed_carbon",
+        "quantity": 25
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 5
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 250
+      }
+    ],
+    "output": {
+      "item": "warp_cell",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 10
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 20
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 10
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 20
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 10
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 20
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 10
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 10
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "life_support_gel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 10
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 20
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "starship_launch_fuel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 10
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 20
+      },
+      {
+        "item": "sodium",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "starship_launch_fuel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 10
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 10
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "starship_launch_fuel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ferrite_dust",
+        "quantity": 10
+      },
+      {
+        "item": "silver",
+        "quantity": 10
+      },
+      {
+        "item": "sodium",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "ion_battery",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "paraffinium",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "aronium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "pyrite",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "dirty_bronze",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "ammonia",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "ferrite_dust",
+        "quantity": 120
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 30
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "magno_gold",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "tritium",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "silver",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "gold",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "cobalt",
+        "quantity": 60
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 30
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 30
+      },
+      {
+        "item": "platinum",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "grantine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "thermic_condensate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "enriched_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "nitrogen_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "thermic_condensate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "enriched_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "salt",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "nitrogen_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "thermic_condensate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "enriched_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 100
+      },
+      {
+        "item": "carbon",
+        "quantity": 20
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "nitrogen_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "sulphurine",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "thermic_condensate",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "radon",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "enriched_carbon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "nitrogen",
+        "quantity": 100
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 10
+      },
+      {
+        "item": "chlorine",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "nitrogen_salt",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "refining",
+    "inputs": [
+      {
+        "item": "silicate_powder",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "glass",
+      "quantity": 1
+    }
+  }
+]

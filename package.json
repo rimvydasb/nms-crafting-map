@@ -1,0 +1,37 @@
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite build && vite preview",
+    "test": "npm run lint:code && npm run lint:ts && npm run lint:eslint && npm run test:unit",
+    "test:unit": "vitest run",
+    "lint:code": "prettier -c src/ scripts/ tests/ vite.config.ts",
+    "lint:ts": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
+    "lint:eslint": "eslint .",
+    "data:import": "tsx scripts/import-scraped.ts",
+    "data:scrape": "cd scripts/updaters && node index.mjs",
+    "prepare": "husky install"
+  },
+  "dependencies": {
+    "d3": "^7.8.1",
+    "preact": "^10.11.3"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.0",
+    "@types/node": "^22.20.8",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.32.0",
+    "husky": "^8.0.3",
+    "node-fetch": "^2",
+    "node-html-parser": "^5.2.0",
+    "prettier": "^2.8.3",
+    "tsx": "^4.23.16",
+    "typescript": "~5.5",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  },
+  "prettier": {
+    "printWidth": 120
+  }
+}

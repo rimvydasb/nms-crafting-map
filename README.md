@@ -1,0 +1,69 @@
+# No Man's Sky - Crafting Map
+
+Painless visual representation for every possible crafting and recipe combination for any item with usage in the game (searchable)
+
+[![Supported by the No Man's Sky Community Developers & Designers](https://raw.githubusercontent.com/NMSCD/About/master/badge/green-ftb.svg)](https://github.com/NMSCD)
+
+Live page: [nmscd.com/crafting-map](https://nmscd.com/crafting-map/)
+
+originally created by [@akupiec](https://github.com/akupiec)
+
+
+
+## Development
+
+Requires Node.js and npm. Dev server and build use [Vite](https://vite.dev).
+
+```sh
+npm install
+npm run dev      # dev server at http://localhost:5173, reloads on code and data/ changes
+npm run build    # production build into _site/ (deployed to GitHub Pages)
+npm run serve    # build, then serve _site/ at http://localhost:4173
+npm test         # prettier, type check, eslint, unit tests
+```
+
+### Project structure
+
+```
+index.html                 page entry (Vite)
+vite.config.ts             Vite + vitest config
+data/                      source of truth for items and recipes, bundled into the app by Vite
+  items.json, recipes.json   from the wiki scraper; overwritten by `npm run data:import`
+  manual/                    hand-added items and recipes; never touched by the scraper
+  archive/                   old CSV files, for reference only
+public/assets/             item icons, served as-is
+scripts/
+  vite-plugin-game-data.ts   merges + validates data/ for `import gameData from "virtual:game-data"`
+  import-scraped.ts          converts scraper output into data/items.json + data/recipes.json
+  updaters/                  wiki scraper (legacy, `npm run data:scrape`)
+src/
+  domain/                    data layer: types, validation, RecipeGraph, search. No D3, no DOM.
+  data/                      creates the RecipeGraph from the bundled data
+  graph/                     presentation layer: view model, geometry and D3 rendering
+  UI/                        Preact menu and tooltip
+  styles/                    CSS
+tests/                     vitest unit tests, plus a test that validates the real data/
+_site/                     build output (not committed)
+```
+
+Invalid data (unknown items, duplicate ids or recipes, bad quantities, missing icons) fails `npm run build`
+and shows an error overlay in `npm run dev`.
+
+### Adding an item or recipe
+
+1. Add the icon to `public/assets/` (e.g. `my_item.png`).
+2. Add the item to `data/manual/items.json`:
+   ```json
+   { "id": "my_item", "name": "My Item", "category": "Special", "type": "Component",
+     "value": 1000, "image": "my_item.png", "wikiPath": "/wiki/My_Item" }
+   ```
+   `id` is lower_snake_case and must never change once used. `value` and `wikiPath` may be `null`.
+3. Add recipes to `data/manual/recipes.json`, with any number of inputs:
+   ```json
+   { "type": "crafting",
+     "inputs": [{ "item": "chromatic_metal", "quantity": 25 }, { "item": "carbon", "quantity": 10 }],
+     "output": { "item": "my_item", "quantity": 1 } }
+   ```
+4. Run `npm test` (or watch `npm run dev`, which reloads with the new data).
+
+All arrows on the map are curved and point from ingredient to product. When two items are made from each other, the map shows two arrows bending to opposite sides.

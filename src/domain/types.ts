@@ -1,0 +1,58 @@
+/**
+ * Domain model of the crafting data. Pure data: no D3, no DOM, no simulation state.
+ * Everything here is read-only so that the presentation layer can never modify it by accident.
+ */
+
+/** Stable identifier of an item, e.g. "chromatic_metal". Never derived from the position in a file. */
+export type ItemId = string;
+
+export type RecipeType = "crafting" | "refining";
+export const RECIPE_TYPES: readonly RecipeType[] = ["crafting", "refining"];
+
+export type Item = {
+  readonly id: ItemId;
+  readonly name: string;
+  readonly category: string;
+  readonly type: string;
+  /** Unit value in units ($). null when unknown. */
+  readonly value: number | null;
+  /** Icon file name, relative to the site's assets/ folder. */
+  readonly image: string;
+  /** Path on the No Man's Sky wiki, e.g. "/wiki/Chromatic_Metal". null when unknown. */
+  readonly wikiPath: string | null;
+};
+
+export type Ingredient = {
+  readonly item: ItemId;
+  readonly quantity: number;
+};
+
+/** A recipe as it is stored in the data files. The id is derived from the content, see recipeId(). */
+export type RecipeSource = {
+  readonly type: RecipeType;
+  readonly inputs: readonly Ingredient[];
+  readonly output: Ingredient;
+};
+
+export type Recipe = RecipeSource & {
+  readonly id: string;
+};
+
+/** The data set as stored in the data files. */
+export type GameDataSource = {
+  readonly items: readonly Item[];
+  readonly recipes: readonly RecipeSource[];
+};
+
+/** A recipe with its item ids resolved to items, for display. */
+export type ResolvedIngredient = {
+  readonly item: Item;
+  readonly quantity: number;
+};
+
+export type ResolvedRecipe = {
+  readonly id: string;
+  readonly type: RecipeType;
+  readonly inputs: readonly ResolvedIngredient[];
+  readonly output: ResolvedIngredient;
+};

@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "outDir": "./dst",
+    "allowJs": true,
+    "module": "ES2022",
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "jsxImportSource": "preact",
+    "moduleResolution": "node",
+    "types": []
+  },
+  "include": ["./src/**/*"]
+}

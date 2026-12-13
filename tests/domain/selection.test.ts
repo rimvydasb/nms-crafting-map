@@ -1,0 +1,41 @@
+import { describe, expect, it } from "vitest";
+import { RecipeGraph } from "../../src/domain/RecipeGraph";
+import { selectSubgraph } from "../../src/domain/selection";
+import { fixtureData } from "../fixture";
+
+const graph = RecipeGraph.fromData(fixtureData());
+
+describe("selectSubgraph", () => {
+  it("selects everything when there is no search", () => {
+    const s = selectSubgraph(graph, { search: " ", mode: "recipe" });
+    expect(s.itemIds).toHaveLength(graph.items.length);
+    expect(s.recipes).toHaveLength(graph.recipes.length);
+    expect(s.matchedItemIds.size).toBe(0);
+  });
+
+  it("recipe mode: recipes that make the item, and their ingredients", () => {
+    const s = selectSubgraph(graph, { search: "chromatic", mode: "recipe" });
+    expect([...s.matchedItemIds]).toEqual(["chromatic_metal"]);
+    expect(s.recipes.map((r) => r.output.item)).toEqual(["chromatic_metal", "chromatic_metal"]);
+    expect([...s.itemIds].sort()).toEqual(["carbon", "chromatic_metal", "copper"]);
+  });
+
+  it("usage mode: recipes that use the item, and what they make", () => {
+    const s = selectSubgraph(graph, { search: "chromatic", mode: "usage" });
+    expect(s.recipes.map((r) => r.id)).toEqual(["crafting:chromatic_metal*25+condensed_carbon*20=>antimatter*1"]);
+    expect([...s.itemIds].sort()).toEqual(["antimatter", "chromatic_metal", "condensed_carbon"]);
+  });
+
+  it("matches several items and does not repeat recipes", () => {
+    const s = selectSubgraph(graph, { search: "carbon", mode: "usage" });
+    expect([...s.matchedItemIds].sort()).toEqual(["carbon", "condensed_carbon"]);
+    expect(new Set(s.recipes).size).toBe(s.recipes.length);
+    expect(s.recipes).toHaveLength(4);
+  });
+
+  it("returns nothing for a search without matches", () => {
+    const s = selectSubgraph(graph, { search: "xyz", mode: "recipe" });
+    expect(s.itemIds).toEqual([]);
+    expect(s.recipes).toEqual([]);
+  });
+});
