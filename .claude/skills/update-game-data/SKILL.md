@@ -45,7 +45,8 @@ changed values, and warnings. Check each part:
   `{{Craft|...}}` and refining templates). `npm run data:check` compares all values with the wiki. The wiki can lag
   behind the game: where they differ, the game data wins unless you find proof that the extraction is wrong.
 
-Change the scope only in `data/scope.json` (`includeFiles`, `includeIds`, `excludeIds`). Never edit the generated
+Change the scope only in `data/scope.json` (`includeFiles`, `includeIds`, `excludeIds`, `ingredientUses`, `names`).
+A warning "both called" with different recipes means two items lose one: give one of them a name in `names`. Never edit the generated
 files by hand. Put a hand-made item or recipe that the game data does not have in `data/manual/`, and say why in
 your report.
 

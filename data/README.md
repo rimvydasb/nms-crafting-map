@@ -21,7 +21,32 @@ project (an open-source save editor) unpacks the game files with MBINCompiler an
 The wiki ([nomanssky.fandom.com](https://nomanssky.fandom.com)) is only a cross-check. It lags behind the game.
 When the wiki and the game data disagree, the game data wins.
 
-## Last update: 2026-12-13
+## Last change: 2026-12-19, items that only other recipes need
+
+The source did not change (NMSE `47c1d1906b`, game version 7.16, after Forsaken 7.10). The scope grew:
+`ingredientUses` (rule 4 below) adds every item that a crafting recipe of the game needs, with the recipes that
+use it.
+
+|         | Before | After |
+| ------- | ------ | ----- |
+| Items   | 167    | 326   |
+| Recipes | 439    | 573   |
+
+- **25 items that are only found, bought or looted**, for example Convergence Cube, Wiring Loom, Ancient Key,
+  Trident Key, Crystallised Heart, Salvaged Glass, Gravitino Ball, Sac Venom, Geknip, Star Silk, Counterfeit
+  Circuits, Harmonic Brain, Viral Heart, Reactor Core and Condensed Stellar Ice.
+- **134 crafted items that use them**: Exosuit, Multi-Tool, starship, freighter and Exocraft technologies and
+  upgrades (80 of them need Wiring Loom), Atlas Seeds, expedition items, two corvette parts and three base parts.
+- **Left out** (`excludeIds`): the repairs of damaged starship and Multi-Tool slots, and Obsolete Technology. They
+  are not things you make.
+- **Renamed** (`names`): the sunken chest that the game also calls "Trident Key" is "Trident Key Lock"; "Elixir of
+  Bloodpr_0" (the name ends in a portal glyph code) is "Elixir of Blood".
+- Technologies have no value in units, so the map shows none for them.
+- `acquisition.json` has an entry for each new item: where it is found for the 25 found items, and where the
+  blueprint comes from for the crafted ones. Most of them are marked `unverified`: the game text does not say where
+  to look, and they come from community guides.
+
+## Update before that: 2026-12-13
 
 - Game version: **7.16 "Holiday"**, which comes after the Forsaken update (7.10).
 - Source: NMSE commit `47c1d1906b` (2026-12-10, "Build 1.7.4 (7.16 Holiday)").
@@ -167,7 +192,15 @@ The converter (`scripts/lib/convertGameData.ts`) puts these on the map:
    `includeIds` (now Creature Pellets, Save Point and the five frigate upgrades).
 3. The crafting recipe of each item on the map, and the items that recipe needs. This step repeats until it
    adds nothing new.
-4. It leaves out the items in `excludeIds`, the recipes that use them, and every item that is in no recipe.
+4. With `ingredientUses: true`: every game item that some crafting recipe needs, but that steps 1–3 did not put on
+   the map, goes on the map with every crafting recipe that uses it, from any item file. Example: Convergence Cube,
+   which only the Advanced Translator (a technology) needs. The other inputs of those recipes are then on the map
+   already, or are such items too, so this step runs once.
+5. It leaves out the items in `excludeIds`, the recipes that use them, and every item that is in no recipe. Trade
+   goods that no recipe uses are left out this way.
+
+`names` gives an item another name, by game id, for broken game names and for two items with one name. Two items
+with the same name and the same recipe (such as the colour variants of Aeron Drive) become one item.
 
 The crafting amounts come from the game data. An item's `RequiredItems` are for `DefaultCraftAmount` crafts,
 and each craft makes `CraftAmountMultiplier` items. For example, Projectile Ammunition takes 2 Ferrite Dust × 25

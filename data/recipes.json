@@ -3,6 +3,27 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "magnetised_ferrite",
+        "quantity": 40
+      },
+      {
+        "item": "acid",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "self_greasing_servos",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "acid",
         "quantity": 1
       },
@@ -13,6 +34,44 @@
     ],
     "output": {
       "item": "liquid_explosive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "amino_chamber",
+        "quantity": 1
+      },
+      {
+        "item": "hermetic_seal",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "plasma_launcher",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "amino_chamber",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "dyson_pump",
       "quantity": 1
     }
   },
@@ -47,6 +106,82 @@
     ],
     "output": {
       "item": "herox",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ancestral_memories",
+        "quantity": 16
+      },
+      {
+        "item": "gold",
+        "quantity": 40
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 30
+      }
+    ],
+    "output": {
+      "item": "memory_resonator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "liquid_sun",
+        "quantity": 32
+      },
+      {
+        "item": "ancestral_memories",
+        "quantity": 32
+      },
+      {
+        "item": "somnal_dust",
+        "quantity": 32
+      }
+    ],
+    "output": {
+      "item": "whalesong_flute",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ancient_key",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "ancient_lock",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "antimatter_housing",
+        "quantity": 1
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 75
+      },
+      {
+        "item": "crystallised_heart",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "atlantid_reactor",
       "quantity": 1
     }
   },
@@ -92,6 +227,48 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "radiant_brain",
+        "quantity": 1
+      },
+      {
+        "item": "antimatter",
+        "quantity": 1
+      },
+      {
+        "item": "life_support_gel",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "hardframe_body",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "antimatter",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "minotaur_ai_pilot",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "antimatter",
         "quantity": 1
       },
@@ -102,6 +279,65 @@
     ],
     "output": {
       "item": "warp_hypercore",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "antimatter",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "teleport_receiver",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "antimatter",
+        "quantity": 5
+      },
+      {
+        "item": "magnetic_resonator",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "matter_beam",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "antimatter",
+        "quantity": 5
+      },
+      {
+        "item": "solar_mirror",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "launch_auto_charger",
       "quantity": 1
     }
   },
@@ -123,6 +359,69 @@
     ],
     "output": {
       "item": "iridesite",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "crystallised_heart",
+        "quantity": 1
+      },
+      {
+        "item": "atlantideum",
+        "quantity": 160
+      },
+      {
+        "item": "quartzite",
+        "quantity": 250
+      }
+    ],
+    "output": {
+      "item": "resonance_matrix",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 30
+      },
+      {
+        "item": "atlantideum",
+        "quantity": 75
+      },
+      {
+        "item": "glass",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "royal_echo",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "basalt",
+        "quantity": 70
+      },
+      {
+        "item": "ion_battery",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "voltaic_amplifier",
       "quantity": 1
     }
   },
@@ -177,6 +476,78 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "photic_jade",
+        "quantity": 1
+      },
+      {
+        "item": "cadmium",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "state_phasure",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "metal_plating",
+        "quantity": 3
+      },
+      {
+        "item": "living_pearl",
+        "quantity": 1
+      },
+      {
+        "item": "cadmium",
+        "quantity": 120
+      }
+    ],
+    "output": {
+      "item": "soul_engine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "cadmium",
+        "quantity": 250
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 4
+      }
+    ],
+    "output": {
+      "item": "emeril_drive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "captured_nanode",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "englobed_shade",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "chromatic_metal",
         "quantity": 40
       },
@@ -187,6 +558,27 @@
     ],
     "output": {
       "item": "microprocessor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon_nanotubes",
+        "quantity": 1
+      },
+      {
+        "item": "hermetic_seal",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "advanced_mining_laser",
       "quantity": 1
     }
   },
@@ -215,6 +607,48 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "quad_servo",
+        "quantity": 1
+      },
+      {
+        "item": "carbon_nanotubes",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "construct_limbs",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "copper",
+        "quantity": 160
+      },
+      {
+        "item": "carbon_nanotubes",
+        "quantity": 5
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "air_filtration_unit",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "di_hydrogen_jelly",
         "quantity": 1
       },
@@ -225,6 +659,27 @@
     ],
     "output": {
       "item": "life_support_gel",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "salt",
+        "quantity": 40
+      },
+      {
+        "item": "cyto_phosphate",
+        "quantity": 40
+      },
+      {
+        "item": "carbon",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "hydrothermal_fuel_cell",
       "quantity": 1
     }
   },
@@ -252,6 +707,45 @@
     "output": {
       "item": "creature_pellets",
       "quantity": 5
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 88
+      }
+    ],
+    "output": {
+      "item": "pirate_map_fragment_1_of_3",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 88
+      }
+    ],
+    "output": {
+      "item": "pirate_map_fragment_2_of_3",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "carbon",
+        "quantity": 88
+      }
+    ],
+    "output": {
+      "item": "pirate_map_fragment_3_of_3",
+      "quantity": 1
     }
   },
   {
@@ -300,6 +794,137 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "warp_cell",
+        "quantity": 1
+      },
+      {
+        "item": "tritium_hypercluster",
+        "quantity": 3
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "instability_drive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "captured_nanode",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "seed_of_dreams",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 120
+      },
+      {
+        "item": "gold",
+        "quantity": 60
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "atmospheric_control_unit",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 125
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 75
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "waveform_oscillator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 160
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 70
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "interstellar_scanner",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 200
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 150
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "blaze_javelin",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "chromatic_metal",
         "quantity": 25
       },
@@ -310,6 +935,23 @@
     ],
     "output": {
       "item": "antimatter",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "dark_matter",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "dawn_s_end",
       "quantity": 1
     }
   },
@@ -359,6 +1001,82 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "seed_of_life",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 25
+      }
+    ],
+    "output": {
+      "item": "seed_of_hope",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 250
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "cadmium_drive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 30
+      },
+      {
+        "item": "silver",
+        "quantity": 30
+      },
+      {
+        "item": "glass",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "weaver_echo",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 30
+      },
+      {
+        "item": "star_bulb",
+        "quantity": 100
+      },
+      {
+        "item": "glass",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "sage_echo",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "gold",
         "quantity": 40
       },
@@ -373,6 +1091,90 @@
     ],
     "output": {
       "item": "deep_space_lure",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetic_resonator",
+        "quantity": 3
+      },
+      {
+        "item": "gravitino_ball",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "gravitino_coil",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "chromatic_metal",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "superior_translator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 75
+      },
+      {
+        "item": "gold",
+        "quantity": 50
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "minotaur_radar_array",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "chromatic_metal",
+        "quantity": 80
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 65
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "minotaur_laser",
       "quantity": 1
     }
   },
@@ -407,6 +1209,27 @@
     ],
     "output": {
       "item": "ion_battery",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "silicate_powder",
+        "quantity": 100
+      },
+      {
+        "item": "cobalt",
+        "quantity": 40
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "minotaur_bore",
       "quantity": 1
     }
   },
@@ -478,6 +1301,107 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "unstable_plasma",
+        "quantity": 3
+      },
+      {
+        "item": "condensed_carbon",
+        "quantity": 60
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "liquidator_right_arm",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "reactor_core",
+        "quantity": 1
+      },
+      {
+        "item": "viral_heart",
+        "quantity": 1
+      },
+      {
+        "item": "condensed_stellar_ice",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "deep_space_base_computer",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 3
+      },
+      {
+        "item": "convergence_cube",
+        "quantity": 2
+      },
+      {
+        "item": "platinum",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "advanced_translator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "dawn_s_end",
+        "quantity": 1
+      },
+      {
+        "item": "copper",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "photic_jade",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "counterfeit_circuits",
+        "quantity": 2
+      },
+      {
+        "item": "solar_mirror",
+        "quantity": 2
+      },
+      {
+        "item": "platinum",
+        "quantity": 220
+      }
+    ],
+    "output": {
+      "item": "cargo_scan_deflector",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "living_glass",
         "quantity": 1
       },
@@ -516,6 +1440,133 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "inverted_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "crystallised_heart",
+        "quantity": 1
+      },
+      {
+        "item": "pugneum",
+        "quantity": 170
+      }
+    ],
+    "output": {
+      "item": "anti_gravity_well",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "crystallised_heart",
+        "quantity": 1
+      },
+      {
+        "item": "radiant_shard",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "crimson_core",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "crystallised_heart",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "drained_power_core",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      },
+      {
+        "item": "cyto_phosphate",
+        "quantity": 90
+      },
+      {
+        "item": "hadal_core",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "archive_bypass_implant",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "deuterium",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "incinerator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "deuterium",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pulse_spitter",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 50
+      },
+      {
+        "item": "deuterium",
+        "quantity": 95
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "neutron_shielding",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "metal_plating",
         "quantity": 2
       },
@@ -526,6 +1577,48 @@
     ],
     "output": {
       "item": "save_point",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen_jelly",
+        "quantity": 1
+      },
+      {
+        "item": "tritium",
+        "quantity": 100
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "efficient_thrusters",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "hermetic_seal",
+        "quantity": 2
+      },
+      {
+        "item": "di_hydrogen_jelly",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "paralysis_mortar",
       "quantity": 1
     }
   },
@@ -551,6 +1644,27 @@
     "inputs": [
       {
         "item": "di_hydrogen",
+        "quantity": 160
+      },
+      {
+        "item": "gravitino_ball",
+        "quantity": 3
+      },
+      {
+        "item": "radiant_shard",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "resonance_amplifier",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
         "quantity": 200
       },
       {
@@ -560,6 +1674,23 @@
     ],
     "output": {
       "item": "frigate_fuel_200_tonnes",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "di_hydrogen",
+        "quantity": 30
+      },
+      {
+        "item": "shattered_qualia",
+        "quantity": 10
+      }
+    ],
+    "output": {
+      "item": "elixir_of_glass",
       "quantity": 1
     }
   },
@@ -614,6 +1745,44 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "wiring_loom",
+        "quantity": 2
+      },
+      {
+        "item": "tritium",
+        "quantity": 120
+      },
+      {
+        "item": "di_hydrogen",
+        "quantity": 90
+      }
+    ],
+    "output": {
+      "item": "trade_rocket",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "cyclotron_ballista",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "frost_crystal",
         "quantity": 50
       },
@@ -648,6 +1817,48 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "magnetised_ferrite",
+        "quantity": 50
+      },
+      {
+        "item": "dioxite",
+        "quantity": 50
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "hi_slide_suspension",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "dioxite",
+        "quantity": 80
+      },
+      {
+        "item": "hermetic_seal",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "thermal_buffer",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "dirty_bronze",
         "quantity": 1
       },
@@ -669,6 +1880,23 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "echo_seed",
+        "quantity": 3
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "memories_of_atlantid",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "emeril",
         "quantity": 100
       },
@@ -679,6 +1907,57 @@
     ],
     "output": {
       "item": "venom_urchin",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "state_phasure",
+        "quantity": 1
+      },
+      {
+        "item": "emeril",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "novae_reclaiment",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "emeril",
+        "quantity": 250
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "indium_drive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "englobed_shade",
+        "quantity": 1
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "noospheric_orb",
       "quantity": 1
     }
   },
@@ -925,6 +2204,23 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "pure_ferrite",
+        "quantity": 15
+      },
+      {
+        "item": "geknip",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "holographic_friend",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "portable_reactor",
         "quantity": 1
       },
@@ -939,6 +2235,61 @@
     ],
     "output": {
       "item": "fusion_ignitor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "soul_engine",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 3
+      },
+      {
+        "item": "glass",
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "item": "mind_ark",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "glass",
+        "quantity": 4
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "barrel_ioniser",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "glass",
+        "quantity": 4
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "boltcaster_ricochet_module",
       "quantity": 1
     }
   },
@@ -977,6 +2328,86 @@
     ],
     "output": {
       "item": "pulsating_core",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "modified_quanta",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "heart_of_the_sun",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      },
+      {
+        "item": "gold",
+        "quantity": 100
+      },
+      {
+        "item": "sodium_nitrate",
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "item": "ablative_armour",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "gold",
+        "quantity": 120
+      },
+      {
+        "item": "microprocessor",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "p_field_compressor",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "mordite",
+        "quantity": 15
+      },
+      {
+        "item": "shattered_qualia",
+        "quantity": 25
+      },
+      {
+        "item": "gold",
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "item": "elixir_of_blood",
       "quantity": 1
     }
   },
@@ -1086,6 +2517,99 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "gravitino_ball",
+        "quantity": 2
+      },
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "precision_minotaur_laser",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ionised_cobalt",
+        "quantity": 125
+      },
+      {
+        "item": "larval_core",
+        "quantity": 5
+      },
+      {
+        "item": "gravitino_ball",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "frameshift_catapult",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 120
+      },
+      {
+        "item": "hardframe_engine",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "hardframe_legs",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "radiant_shard",
+        "quantity": 6
+      },
+      {
+        "item": "inverted_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "harmonic_brain",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pilot_interface",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "heart_of_the_sun",
+        "quantity": 1
+      },
+      {
+        "item": "platinum",
+        "quantity": 16
+      }
+    ],
+    "output": {
+      "item": "remembrance",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "heat_capacitor",
         "quantity": 1
       },
@@ -1096,6 +2620,69 @@
     ],
     "output": {
       "item": "circuit_board",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "hermetic_seal",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      },
+      {
+        "item": "tritium",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "nonlinear_optics",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "oxygen",
+        "quantity": 150
+      },
+      {
+        "item": "hermetic_seal",
+        "quantity": 3
+      },
+      {
+        "item": "hydrothermal_fuel_cell",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "pressure_membrane",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 200
+      },
+      {
+        "item": "hermetic_seal",
+        "quantity": 4
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "impact_igniter",
       "quantity": 1
     }
   },
@@ -1141,6 +2728,61 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "hydraulic_wiring",
+        "quantity": 3
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "q_resonator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "rancid_flesh",
+        "quantity": 3
+      },
+      {
+        "item": "hypnotic_eye",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "wormhole_brain",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "novae_reclaiment",
+        "quantity": 1
+      },
+      {
+        "item": "indium",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "modified_quanta",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "indium",
         "quantity": 60
       },
@@ -1151,6 +2793,78 @@
     ],
     "output": {
       "item": "albumen_pearl_orb",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ion_battery",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "combat_scope",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "ion_battery",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "personal_forcefield",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 2
+      },
+      {
+        "item": "ion_battery",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cloaking_device",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "seed_of_power",
+        "quantity": 1
+      },
+      {
+        "item": "ionised_cobalt",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "seed_of_will",
       "quantity": 1
     }
   },
@@ -1209,6 +2923,213 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "sac_venom",
+        "quantity": 5
+      },
+      {
+        "item": "living_slime",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "spewing_vents",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 95
+      },
+      {
+        "item": "magnetic_resonator",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "neutron_cannon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetic_resonator",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "geology_cannon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetic_resonator",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "shell_greaser",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetic_resonator",
+        "quantity": 3
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "survey_device",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetic_resonator",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "fragment_supercharger",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "noospheric_orb",
+        "quantity": 1
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "dark_matter",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "seed_of_will",
+        "quantity": 1
+      },
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "seed_of_life",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 50
+      },
+      {
+        "item": "paraffinium",
+        "quantity": 50
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "drift_suspension",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 50
+      },
+      {
+        "item": "tritium",
+        "quantity": 50
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "grip_boost_suspension",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "magnetised_ferrite",
+        "quantity": 60
+      },
+      {
+        "item": "solar_mirror",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "cyclops_scope",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "oxygen",
         "quantity": 50
       },
@@ -1219,6 +3140,196 @@
     ],
     "output": {
       "item": "unstable_plasma",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 15
+      },
+      {
+        "item": "salvaged_glass",
+        "quantity": 1
+      },
+      {
+        "item": "metal_plating",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "wings_of_aeron",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 20
+      },
+      {
+        "item": "salvaged_glass",
+        "quantity": 1
+      },
+      {
+        "item": "metal_plating",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "aeron_drive",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "warp_hypercore",
+        "quantity": 2
+      },
+      {
+        "item": "metal_plating",
+        "quantity": 5
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "daedalus_engine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      },
+      {
+        "item": "radiant_shard",
+        "quantity": 1
+      },
+      {
+        "item": "microprocessor",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "atlantideum_chamber",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "storm_crystal",
+        "quantity": 3
+      },
+      {
+        "item": "microprocessor",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "environment_control_unit",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "storm_crystal",
+        "quantity": 3
+      },
+      {
+        "item": "microprocessor",
+        "quantity": 2
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "icarus_fuel_system",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "microprocessor",
+        "quantity": 5
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "economy_scanner",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "mind_ark",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "portal_repository",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "vile_cortex",
+        "quantity": 1
+      },
+      {
+        "item": "mordite",
+        "quantity": 30
+      }
+    ],
+    "output": {
+      "item": "grasping_tendrils",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pilot_echo",
+        "quantity": 1
+      },
+      {
+        "item": "mordite",
+        "quantity": 32
+      }
+    ],
+    "output": {
+      "item": "pilot_signature",
       "quantity": 1
     }
   },
@@ -1290,6 +3401,23 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "phosphorus",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "infra_knife_accelerator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "solanium",
         "quantity": 50
       },
@@ -1300,6 +3428,145 @@
     ],
     "output": {
       "item": "solar_vine",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "phosphorus",
+        "quantity": 80
+      },
+      {
+        "item": "uranium",
+        "quantity": 50
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "megawatt_heater",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pirate_map_fragment_1_of_3",
+        "quantity": 1
+      },
+      {
+        "item": "pirate_map_fragment_2_of_3",
+        "quantity": 1
+      },
+      {
+        "item": "pirate_map_fragment_3_of_3",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pirate_map",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "processed_meat",
+        "quantity": 15
+      },
+      {
+        "item": "runaway_mould",
+        "quantity": 40
+      }
+    ],
+    "output": {
+      "item": "pulsing_heart",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 50
+      },
+      {
+        "item": "projectile_ammunition",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "minotaur_cannon",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      },
+      {
+        "item": "silver",
+        "quantity": 50
+      },
+      {
+        "item": "pugneum",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "memory_fragment",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "pugneum",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "scatter_blaster",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "salvaged_glass",
+        "quantity": 1
+      },
+      {
+        "item": "radiant_shard",
+        "quantity": 3
+      },
+      {
+        "item": "pugneum",
+        "quantity": 210
+      }
+    ],
+    "output": {
+      "item": "luminance_engine",
       "quantity": 1
     }
   },
@@ -1324,6 +3591,23 @@
     "type": "crafting",
     "inputs": [
       {
+        "item": "seed_of_dreams",
+        "quantity": 1
+      },
+      {
+        "item": "pure_ferrite",
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "item": "seed_of_power",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
         "item": "uranium",
         "quantity": 50
       },
@@ -1334,6 +3618,248 @@
     ],
     "output": {
       "item": "lemmium",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pulse_spitter_ricochet_module",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "walker_brain",
+        "quantity": 1
+      },
+      {
+        "item": "quantum_computer",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "liquidator_body",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "quantum_computer",
+        "quantity": 3
+      },
+      {
+        "item": "solar_mirror",
+        "quantity": 3
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "item": "optical_drill",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "royal_echo",
+        "quantity": 1
+      },
+      {
+        "item": "sage_echo",
+        "quantity": 1
+      },
+      {
+        "item": "weaver_echo",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "pilot_echo",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "amplified_cartridges",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "mass_accelerator",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "solar_mirror",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "fourier_de_limiter",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "star_silk",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "classic_chair",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "trident_key",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "trident_key_lock",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "tritium",
+        "quantity": 100
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "phase_beam",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      },
+      {
+        "item": "unstable_plasma",
+        "quantity": 4
+      }
+    ],
+    "output": {
+      "item": "large_rocket_tubes",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "uranium",
+        "quantity": 200
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "item": "positron_ejector",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "walker_brain",
+        "quantity": 1
+      },
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "conflict_scanner",
+      "quantity": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "inputs": [
+      {
+        "item": "wiring_loom",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "item": "simple_translator",
       "quantity": 1
     }
   },

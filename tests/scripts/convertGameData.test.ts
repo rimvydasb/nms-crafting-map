@@ -64,6 +64,24 @@ const ITEMS = sourceItems([
     },
   ],
   [
+    "Curiosities",
+    { Id: "CUBE", Name: "Convergence Cube", BaseValueUnits: 13063, CurrencyType: "Credits", Icon: "C.png" },
+  ],
+  [
+    "Technology",
+    {
+      Id: "TRANSLATE",
+      Name: "Advanced Translator",
+      Icon: "T.png",
+      RequiredItems: [
+        { Id: "CUBE", Quantity: 2 },
+        { Id: "LAND1", Quantity: 50 },
+      ],
+    },
+  ],
+  ["Curiosities", { Id: "KEY", Name: "Trident Key", Icon: "K.png" }],
+  ["Technology", { Id: "LOCK", Name: "Trident Key", Icon: "L.png", RequiredItems: [{ Id: "KEY", Quantity: 1 }] }],
+  [
     "Others",
     { Id: "TECHFRAG", Name: "Nanite Cluster", BaseValueUnits: 20, CurrencyType: "Nanites", Icon: "TECHFRAG.png" },
   ],
@@ -142,5 +160,40 @@ describe("convertGameData", () => {
     expect(items.find((i) => i.id === "carbon")?.image).toBe("carbon_old.png");
     expect(icons).toContainEqual({ item: "larval_core", icon: "FIENDCORE.png", image: "larval_core.png" });
     expect(icons.some((i) => i.item === "carbon")).toBe(false);
+  });
+
+  it("with ingredientUses, adds items that only other recipes need, with those recipes", () => {
+    const without = convert();
+    expect(without.items.map((i) => i.id)).not.toContain("convergence_cube");
+
+    const { items, recipes } = convert({ ...SCOPE, ingredientUses: true });
+    const ids = items.map((i) => i.id);
+    expect(ids).toContain("convergence_cube");
+    expect(recipes).toContainEqual({
+      type: "crafting",
+      inputs: [
+        { item: "convergence_cube", quantity: 2 },
+        { item: "ferrite_dust", quantity: 50 },
+      ],
+      output: { item: "advanced_translator", quantity: 1 },
+    });
+    // Wall needs only Ferrite Dust, which was on the map already: its recipe is not a use of a missing item.
+    expect(ids).not.toContain("wall");
+  });
+
+  it("renames items by game id, so two items with one name both stay", () => {
+    const scope = {
+      ...SCOPE,
+      ingredientUses: true,
+      names: { LOCK: { name: "Trident Key Lock", wikiPage: "Trident Key" } },
+    };
+    const { items, recipes, warnings } = convert(scope);
+    expect(warnings.join()).not.toContain("both called");
+    expect(items.find((i) => i.id === "trident_key_lock")?.wikiPath).toBe("/wiki/Trident_Key");
+    expect(recipes).toContainEqual({
+      type: "crafting",
+      inputs: [{ item: "trident_key", quantity: 1 }],
+      output: { item: "trident_key_lock", quantity: 1 },
+    });
   });
 });

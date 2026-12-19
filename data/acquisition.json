@@ -518,5 +518,692 @@
   "living_water": {
     "note": "The game says only that it is 'of unknown origin'. Source not confirmed.",
     "unverified": true
+  },
+  "wiring_loom": {
+    "methods": ["bought", "salvaged", "rewarded"],
+    "locations": ["space-station", "derelict-freighter"],
+    "note": "Not craftable. Bought from the technology merchant on space stations, and found when salvaging technology: crashed starships, derelict freighters and dismantled tech. Also a common mission reward.",
+    "unverified": true
+  },
+  "convergence_cube": {
+    "methods": ["bought", "salvaged"],
+    "locations": ["space-station", "abandoned-building"],
+    "note": "Korvax trade commodity. Best chance in Korvax systems: landed NPC pilots and Korvax traders sometimes sell it, and it turns up in abandoned and wrecked structures.",
+    "unverified": true
+  },
+  "geknip": {
+    "methods": ["bought", "salvaged"],
+    "locations": ["space-station", "abandoned-building"],
+    "note": "Gek trade commodity. Best chance in Gek systems: Gek traders and landed NPC pilots sometimes sell it; also found in abandoned and wrecked structures.",
+    "unverified": true
+  },
+  "ancient_key": {
+    "methods": ["salvaged", "dug", "bought"],
+    "worlds": ["any"],
+    "locations": ["surface", "underground"],
+    "note": "Found in Artifact Fragments (small unlocked containers) at ancient ruins; buried ruins need the Terrain Manipulator. Scan near ruins and look for alien plaques with the Analysis Visor. Three keys open an Ancient Lock on a Large Artifact Crate nearby. Some traders sell it for about 1,000 units.",
+    "unverified": true
+  },
+  "trident_key": {
+    "methods": ["rewarded"],
+    "worlds": ["ocean"],
+    "locations": ["underwater"],
+    "note": "Given to those who study the mysterious sites in the deep ocean: complete the underwater ruins on ocean worlds. Opens sunken chests (Trident Key Lock).",
+    "unverified": true
+  },
+  "counterfeit_circuits": {
+    "methods": ["bought"],
+    "locations": ["space-station"],
+    "note": "Smuggled goods: regular supply only in outlaw (pirate-controlled) systems. Buy at the outlaw station's trade terminal; illegal to buy almost everywhere else, but sells well in regulated space."
+  },
+  "star_silk": {
+    "methods": ["bought"],
+    "locations": ["space-station"],
+    "note": "Trade good woven in orbit around trading planets. Buy at Galactic Trade Terminals, best in systems with a trading economy.",
+    "unverified": true
+  },
+  "crystallised_heart": {
+    "methods": ["looted"],
+    "systems": ["dissonant"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "The core of a crystal-corrupted Sentinel quadruped. Destroy corrupted Sentinel quads on the corrupted planets of dissonant systems.",
+    "unverified": true
+  },
+  "hardframe_engine": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "The combustion chamber of a Sentinel Hardframe unit: destroy Hardframes (high Sentinel alert levels, or Sentinel-heavy planets)."
+  },
+  "radiant_brain": {
+    "methods": ["looted", "rewarded"],
+    "locations": ["surface"],
+    "note": "The brain of a Sentinel Walker, altered by Iteration: Tethys and a Messenger of the Atlas. Comes from the Walker brain storyline (destroy a Sentinel Walker for its brain, then have it altered).",
+    "unverified": true
+  },
+  "salvaged_glass": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface", "space"],
+    "note": "Salvaged from destroyed Sentinel machinery: shoot down Sentinel drones, quads and ships. Shatter it in the inventory for Sentinel components."
+  },
+  "harmonic_brain": {
+    "methods": ["salvaged", "rewarded"],
+    "systems": ["dissonant"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "The brain of a Sentinel interceptor. Take the Hyaline Brain from a crashed Sentinel interceptor on a dissonant system's corrupted planet, then follow the marker to turn it into a Harmonic Brain. Installing it unlocks manual piloting of the interceptor.",
+    "unverified": true
+  },
+  "vile_cortex": {
+    "methods": ["looted", "rewarded"],
+    "note": "The brain stem of a brood mother: a trophy of the Mercenaries Guild quest to purge vile brood infestations. Turn it in to a Guild envoy.",
+    "unverified": true
+  },
+  "tritium_hypercluster": {
+    "methods": ["ship-mined"],
+    "locations": ["asteroids"],
+    "note": "A shard of pure crystallised tritium: shoot large or rare asteroids with the starship weapons. Crack it open in the inventory.",
+    "unverified": true
+  },
+  "gravitino_ball": {
+    "methods": ["picked"],
+    "worlds": ["stormy"],
+    "locations": ["surface"],
+    "note": "Picked from Gravitino Hosts, plants on extreme-weather (stormy) planets. Picking one draws a Sentinel response. Sells well at Galactic Trade Terminals.",
+    "unverified": true
+  },
+  "sac_venom": {
+    "methods": ["picked", "farmed"],
+    "worlds": ["toxic"],
+    "locations": ["surface"],
+    "note": "The poison gland of a terrestrial urchin: harvest Venom Urchins, which grow on toxic planets. Sells well at Galactic Trade Terminals.",
+    "unverified": true
+  },
+  "rancid_flesh": {
+    "methods": ["looted"],
+    "worlds": ["any"],
+    "locations": ["surface", "abandoned-building"],
+    "note": "Harvested from the corpses of biological horrors (the tentacled creatures that guard buried treasure and abandoned sites). Cook it in a Nutrient Processor.",
+    "unverified": true
+  },
+  "processed_meat": {
+    "methods": ["creature"],
+    "note": "Cooked in the Nutrient Processor from raw meat (Raw Meat, Meaty Chunks and similar creature produce). No refiner or crafting recipe."
+  },
+  "condensed_stellar_ice": {
+    "methods": ["ship-mined"],
+    "locations": ["space"],
+    "note": "Break ice comets in deep-space ice fields (Corvette Tractor Beam), collect the Stellar Geodes, then process them at a deep-space outpost. Cosmos-era deep-space content.",
+    "unverified": true
+  },
+  "reactor_core": {
+    "methods": ["salvaged"],
+    "locations": ["space-hulk", "space"],
+    "note": "Industrial salvage from the remains of a collapsing space hulk, processed at a deep-space outpost."
+  },
+  "viral_heart": {
+    "methods": ["salvaged"],
+    "locations": ["space"],
+    "note": "Harvested from a deep-space biohazard: spacewalk around an Infested Outpost, find the Viral Heart marker with the Analysis Visor, and clear the viral mass with the Gravitino Coil. Bio-salvage contracts also send you to one. Processed at a deep-space outpost.",
+    "unverified": true
+  },
+  "shattered_qualia": {
+    "methods": ["looted"],
+    "note": "Released when a boundary horror is destroyed (The Cursed expedition content). Used for the elixirs."
+  },
+  "somnal_dust": {
+    "methods": ["salvaged"],
+    "locations": ["derelict-freighter"],
+    "note": "Leviathan expedition (time loop): collected from the fine layers around hotspots in the loop, and from organic pustules and crates on derelict freighters.",
+    "unverified": true
+  },
+  "ancestral_memories": {
+    "methods": ["creature"],
+    "worlds": ["any"],
+    "locations": ["surface"],
+    "note": "Leviathan expedition (time loop): extracted from creatures caught in the loop. Feed or tame creatures (Creature Pellets help) on loop planets."
+  },
+  "echo_seed": {
+    "methods": ["picked"],
+    "locations": ["surface"],
+    "note": "Echoes / Autophage content: a sentience fused with Atlantideum crystal. Located with Specialist Polo's Resonance Amplifier, at Autophage sites on planets.",
+    "unverified": true
+  },
+  "advanced_mining_laser": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "advanced_translator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "simple_translator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "superior_translator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "blaze_javelin": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "cloaking_device": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "combat_scope": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "geology_cannon": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "incinerator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "neutron_cannon": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "optical_drill": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "paralysis_mortar": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "personal_forcefield": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "plasma_launcher": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "pulse_spitter": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "scatter_blaster": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "voltaic_amplifier": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "trade_rocket": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "pressure_membrane": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "instability_drive": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "conflict_scanner": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "economy_scanner": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "cyclotron_ballista": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "infra_knife_accelerator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "phase_beam": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "positron_ejector": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "teleport_receiver": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "ablative_armour": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "amplified_cartridges": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "barrel_ioniser": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "boltcaster_ricochet_module": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "cadmium_drive": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "emeril_drive": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "indium_drive": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "dyson_pump": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "efficient_thrusters": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "fourier_de_limiter": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "fragment_supercharger": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "impact_igniter": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "large_rocket_tubes": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "launch_auto_charger": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "mass_accelerator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "nonlinear_optics": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "p_field_compressor": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "pulse_spitter_ricochet_module": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "q_resonator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "shell_greaser": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "survey_device": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "waveform_oscillator": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "gravitino_coil": {
+    "note": "Blueprint: research at the Space Anomaly (Nanites). Then install it from the build menu.",
+    "unverified": true
+  },
+  "matter_beam": {
+    "note": "Freighter technology. Blueprint: freighter research at the Space Anomaly (paid in Salvaged Frigate Modules).",
+    "unverified": true
+  },
+  "interstellar_scanner": {
+    "note": "Freighter technology. Blueprint: freighter research at the Space Anomaly (paid in Salvaged Frigate Modules).",
+    "unverified": true
+  },
+  "resonance_matrix": {
+    "note": "Freighter technology. Blueprint: freighter research at the Space Anomaly (paid in Salvaged Frigate Modules).",
+    "unverified": true
+  },
+  "atmospheric_control_unit": {
+    "note": "Freighter technology. Blueprint: freighter research at the Space Anomaly (paid in Salvaged Frigate Modules).",
+    "unverified": true
+  },
+  "air_filtration_unit": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "cyclops_scope": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "drift_suspension": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "environment_control_unit": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "grip_boost_suspension": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "hi_slide_suspension": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "megawatt_heater": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "neutron_shielding": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "thermal_buffer": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "icarus_fuel_system": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "minotaur_ai_pilot": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "minotaur_bore": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "minotaur_cannon": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "minotaur_laser": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "minotaur_radar_array": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "precision_minotaur_laser": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "daedalus_engine": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "self_greasing_servos": {
+    "note": "Exocraft technology. Blueprint: Exocraft research at the Space Anomaly (Nanites). Install it from the Exocraft's inventory.",
+    "unverified": true
+  },
+  "hydrothermal_fuel_cell": {
+    "note": "Fuel for the Nautilon submarine. The blueprint comes with the Nautilon (Nautilon Chamber at a base).",
+    "unverified": true
+  },
+  "hardframe_body": {
+    "note": "Minotaur part from Sentinel Hardframe salvage. Blueprint: Exocraft research at the Space Anomaly; needs a Radiant Brain.",
+    "unverified": true
+  },
+  "hardframe_legs": {
+    "note": "Minotaur part from Sentinel Hardframe salvage. Blueprint: Exocraft research at the Space Anomaly; needs a Hardframe Engine.",
+    "unverified": true
+  },
+  "liquidator_body": {
+    "note": "Minotaur Liquidator part. Blueprint: an expedition or Quicksilver reward.",
+    "unverified": true
+  },
+  "liquidator_right_arm": {
+    "note": "Minotaur Liquidator part. Blueprint: an expedition or Quicksilver reward.",
+    "unverified": true
+  },
+  "frameshift_catapult": {
+    "note": "Illegally modified warp drive. Blueprint: outlaw systems (outlaw station traders) or an expedition reward.",
+    "unverified": true
+  },
+  "cargo_scan_deflector": {
+    "note": "Anti-probe jammer for smuggling. Blueprint: outlaw station technology traders in pirate-controlled systems.",
+    "unverified": true
+  },
+  "archive_bypass_implant": {
+    "note": "Exosuit implant against textual cognitohazards. Blueprint: story / expedition reward.",
+    "unverified": true
+  },
+  "pulsing_heart": {
+    "note": "Living ship technology. Comes installed on a living ship (Starbirth quest from a Void Egg); cannot be bought.",
+    "unverified": true
+  },
+  "spewing_vents": {
+    "note": "Living ship weapon. Comes installed on a living ship (Starbirth quest from a Void Egg); cannot be bought.",
+    "unverified": true
+  },
+  "grasping_tendrils": {
+    "note": "Living ship technology. Blueprint learned during the living ship (Starbirth) questline.",
+    "unverified": true
+  },
+  "wormhole_brain": {
+    "note": "Living ship technology. Blueprint learned during the living ship (Starbirth) questline.",
+    "unverified": true
+  },
+  "luminance_engine": {
+    "note": "Sentinel interceptor technology: comes with a repaired Sentinel interceptor (crashed on corrupted planets in dissonant systems).",
+    "unverified": true
+  },
+  "crimson_core": {
+    "note": "Sentinel interceptor hyperdrive: comes with a repaired Sentinel interceptor (dissonant systems).",
+    "unverified": true
+  },
+  "anti_gravity_well": {
+    "note": "Sentinel interceptor launch engine: comes with a repaired Sentinel interceptor (dissonant systems).",
+    "unverified": true
+  },
+  "pilot_interface": {
+    "note": "Installed when you repair a crashed Sentinel interceptor with a Harmonic Brain; unlocks manual piloting.",
+    "unverified": true
+  },
+  "drained_power_core": {
+    "note": "The empty slot on a Sentinel Multi-Tool (found at Sentinel sites in dissonant systems). Power it with a Crystallised Heart to make the Multi-Tool usable.",
+    "unverified": true
+  },
+  "ancient_lock": {
+    "note": "Not an item: the lock of a Large Artifact Crate next to ancient ruins. Three Ancient Keys open it.",
+    "unverified": true
+  },
+  "trident_key_lock": {
+    "note": "Not an item: the lock of a sunken chest on ocean worlds. A Trident Key opens it."
+  },
+  "portal_repository": {
+    "note": "Not an item: a notch in a portal's stone that takes a Mind Ark.",
+    "unverified": true
+  },
+  "remembrance": {
+    "note": "The final relic of the Atlas Path: crafted from the Heart of the Sun after visiting all ten Atlas Interfaces.",
+    "unverified": true
+  },
+  "captured_nanode": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "englobed_shade": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "noospheric_orb": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "dark_matter": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "dawn_s_end": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "photic_jade": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "state_phasure": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "novae_reclaiment": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "modified_quanta": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "heart_of_the_sun": {
+    "note": "Atlas Seed: each blueprint is given at an Atlas Interface along the Atlas Path. Each seed is crafted from the previous one.",
+    "unverified": true
+  },
+  "soul_engine": {
+    "note": "Blueprint: story reward (Artemis / Atlas questline). Needed for the Mind Ark.",
+    "unverified": true
+  },
+  "mind_ark": {
+    "note": "Blueprint: story or expedition reward. Placed in a portal's Portal Repository notch.",
+    "unverified": true
+  },
+  "atlantid_reactor": {
+    "note": "Echoes update: Autophage questline. Blueprint learned while repairing an Autophage (Atlantideum Staff questline).",
+    "unverified": true
+  },
+  "construct_limbs": {
+    "note": "Echoes update: Autophage questline. Blueprint learned while repairing an Autophage (Atlantideum Staff questline).",
+    "unverified": true
+  },
+  "atlantideum_chamber": {
+    "note": "Echoes update: Autophage questline. Blueprint learned while repairing an Autophage (Atlantideum Staff questline).",
+    "unverified": true
+  },
+  "memories_of_atlantid": {
+    "note": "Echoes update: Autophage questline. Blueprint learned while repairing an Autophage (Atlantideum Staff questline).",
+    "unverified": true
+  },
+  "resonance_amplifier": {
+    "note": "Echoes update: Autophage questline. Blueprint learned while repairing an Autophage (Atlantideum Staff questline).",
+    "unverified": true
+  },
+  "seed_of_dreams": {
+    "note": "Voice of the Wordless Atlas: a chain of seeds, each crafted from the previous one. Blueprints from the Autophage / Echoes questline or its expedition.",
+    "unverified": true
+  },
+  "seed_of_power": {
+    "note": "Voice of the Wordless Atlas: a chain of seeds, each crafted from the previous one. Blueprints from the Autophage / Echoes questline or its expedition.",
+    "unverified": true
+  },
+  "seed_of_will": {
+    "note": "Voice of the Wordless Atlas: a chain of seeds, each crafted from the previous one. Blueprints from the Autophage / Echoes questline or its expedition.",
+    "unverified": true
+  },
+  "seed_of_life": {
+    "note": "Voice of the Wordless Atlas: a chain of seeds, each crafted from the previous one. Blueprints from the Autophage / Echoes questline or its expedition.",
+    "unverified": true
+  },
+  "seed_of_hope": {
+    "note": "Voice of the Wordless Atlas: a chain of seeds, each crafted from the previous one. Blueprints from the Autophage / Echoes questline or its expedition.",
+    "unverified": true
+  },
+  "royal_echo": {
+    "note": "Expedition content (update 6.40): one fragment for each faction (Royal, Sage, Weaver). Three echoes make a Pilot Echo.",
+    "unverified": true
+  },
+  "sage_echo": {
+    "note": "Expedition content (update 6.40): one fragment for each faction (Royal, Sage, Weaver). Three echoes make a Pilot Echo.",
+    "unverified": true
+  },
+  "weaver_echo": {
+    "note": "Expedition content (update 6.40): one fragment for each faction (Royal, Sage, Weaver). Three echoes make a Pilot Echo.",
+    "unverified": true
+  },
+  "pilot_echo": {
+    "note": "Expedition content (update 6.40): crafted from a Royal, a Sage and a Weaver Echo. Offer it at the ship's communicator for the Pilot Signature blueprint.",
+    "unverified": true
+  },
+  "pilot_signature": {
+    "note": "Expedition content (update 6.40): blueprint from the Pilot Echo. Unlocks the starship's launch thrusters.",
+    "unverified": true
+  },
+  "whalesong_flute": {
+    "note": "Leviathan expedition: blueprint from the final terminal of the derelict freighter in the Shattered Past milestone.",
+    "unverified": true
+  },
+  "memory_resonator": {
+    "note": "Leviathan expedition: blueprint from Specialist Polo at the start of the loop. Points the way to anchor points.",
+    "unverified": true
+  },
+  "memory_fragment": {
+    "note": "Leviathan expedition (the loop): crafted to carry a technology upgrade into the next iteration.",
+    "unverified": true
+  },
+  "elixir_of_glass": {
+    "note": "The Cursed expedition: brewed to protect against the boundary horrors; feeds the Anomaly Suppressor.",
+    "unverified": true
+  },
+  "elixir_of_blood": {
+    "note": "The Cursed expedition: presented at a portal to commune with those beyond (the game name ends in a portal glyph).",
+    "unverified": true
+  },
+  "pirate_map_fragment_1_of_3": {
+    "note": "Pirate treasure hunt: map fragments are taken from the victims of pirates (expedition / pirate content). Three fragments make the Pirate Map.",
+    "unverified": true
+  },
+  "pirate_map_fragment_2_of_3": {
+    "note": "Pirate treasure hunt: map fragments are taken from the victims of pirates (expedition / pirate content). Three fragments make the Pirate Map.",
+    "unverified": true
+  },
+  "pirate_map_fragment_3_of_3": {
+    "note": "Pirate treasure hunt: map fragments are taken from the victims of pirates (expedition / pirate content). Three fragments make the Pirate Map.",
+    "unverified": true
+  },
+  "pirate_map": {
+    "note": "Reassembled from the three Pirate Map Fragments; leads to buried pirate treasure.",
+    "unverified": true
+  },
+  "aeron_drive": {
+    "note": "Corvette main engine, assembled at the Corvette Workshop on any space station. Blueprint: Sentinel / Atlas-themed corvette parts, from an expedition or Quicksilver reward.",
+    "unverified": true
+  },
+  "wings_of_aeron": {
+    "note": "Corvette wing module, assembled at the Corvette Workshop on any space station. Blueprint: Sentinel / Atlas-themed corvette parts, from an expedition or Quicksilver reward.",
+    "unverified": true
+  },
+  "deep_space_base_computer": {
+    "note": "Claims a volume of deep space for an orbital base (Cosmos-era content). Its rare inputs come from deep-space outposts, space hulks and infested outposts.",
+    "unverified": true
+  },
+  "classic_chair": {
+    "note": "Base furniture in the space station style. Blueprint: base building research (Construction Research Unit or Space Anomaly).",
+    "unverified": true
+  },
+  "holographic_friend": {
+    "note": "Exclusive base ornament (a holographic Gek). Blueprint: a Quicksilver Synthesis Companion or expedition reward.",
+    "unverified": true
   }
 }

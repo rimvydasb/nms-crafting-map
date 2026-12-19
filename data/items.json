@@ -1,5 +1,14 @@
 [
   {
+    "id": "ablative_armour",
+    "name": "Ablative Armour",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Shield Upgrade",
+    "value": null,
+    "image": "ablative_armour.png",
+    "wikiPath": "/wiki/Ablative_Armour"
+  },
+  {
     "id": "acid",
     "name": "Acid",
     "category": "",
@@ -54,6 +63,42 @@
     "wikiPath": "/wiki/Activated_Quartzite"
   },
   {
+    "id": "advanced_mining_laser",
+    "name": "Advanced Mining Laser",
+    "category": "Weapon",
+    "type": "Mining Beam Companion Unit",
+    "value": null,
+    "image": "advanced_mining_laser.png",
+    "wikiPath": "/wiki/Advanced_Mining_Laser"
+  },
+  {
+    "id": "advanced_translator",
+    "name": "Advanced Translator",
+    "category": "Suit",
+    "type": "Automatic Language Parser",
+    "value": null,
+    "image": "advanced_translator.png",
+    "wikiPath": "/wiki/Advanced_Translator"
+  },
+  {
+    "id": "aeron_drive",
+    "name": "Aeron Drive",
+    "category": "",
+    "type": "Corvette Main Engine",
+    "value": 1400000,
+    "image": "aeron_drive.png",
+    "wikiPath": "/wiki/Aeron_Drive"
+  },
+  {
+    "id": "air_filtration_unit",
+    "name": "Air Filtration Unit",
+    "category": "Exocraft",
+    "type": "Exocraft Hazard Protection Unit",
+    "value": null,
+    "image": "air_filtration_unit.png",
+    "wikiPath": "/wiki/Air_Filtration_Unit"
+  },
+  {
     "id": "albumen_pearl_orb",
     "name": "Albumen Pearl Orb",
     "category": "",
@@ -81,6 +126,51 @@
     "wikiPath": "/wiki/Ammonia"
   },
   {
+    "id": "amplified_cartridges",
+    "name": "Amplified Cartridges",
+    "category": "Weapon",
+    "type": "Pulse Spitter Upgrade",
+    "value": null,
+    "image": "amplified_cartridges.png",
+    "wikiPath": "/wiki/Amplified_Cartridges"
+  },
+  {
+    "id": "ancestral_memories",
+    "name": "Ancestral Memories",
+    "category": "Special",
+    "type": "Recessive Creature Genes",
+    "value": 1616,
+    "image": "ancestral_memories.png",
+    "wikiPath": "/wiki/Ancestral_Memories"
+  },
+  {
+    "id": "ancient_key",
+    "name": "Ancient Key",
+    "category": "",
+    "type": "Timeless Artifact",
+    "value": 1000,
+    "image": "ancient_key.png",
+    "wikiPath": "/wiki/Ancient_Key"
+  },
+  {
+    "id": "ancient_lock",
+    "name": "Ancient Lock",
+    "category": "Maintenance",
+    "type": "Heavy Locking Mechanism",
+    "value": null,
+    "image": "ancient_lock.png",
+    "wikiPath": "/wiki/Ancient_Lock"
+  },
+  {
+    "id": "anti_gravity_well",
+    "name": "Anti-gravity Well",
+    "category": "RobotShip",
+    "type": "Aeron Sub-Orbital Engine",
+    "value": null,
+    "image": "anti_gravity_well.png",
+    "wikiPath": "/wiki/Anti-gravity_Well"
+  },
+  {
     "id": "antimatter",
     "name": "Antimatter",
     "category": "",
@@ -99,6 +189,15 @@
     "wikiPath": "/wiki/Antimatter_Housing"
   },
   {
+    "id": "archive_bypass_implant",
+    "name": "Archive Bypass Implant",
+    "category": "Suit",
+    "type": "Subcutaneous Access Circuit",
+    "value": null,
+    "image": "archive_bypass_implant.png",
+    "wikiPath": "/wiki/Archive_Bypass_Implant"
+  },
+  {
     "id": "aronium",
     "name": "Aronium",
     "category": "",
@@ -106,6 +205,15 @@
     "value": 25000,
     "image": "aronium.png",
     "wikiPath": "/wiki/Aronium"
+  },
+  {
+    "id": "atlantid_reactor",
+    "name": "Atlantid Reactor",
+    "category": "",
+    "type": "Salvaged Autophage Component",
+    "value": 16000,
+    "image": "atlantid_reactor.png",
+    "wikiPath": "/wiki/Atlantid_Reactor"
   },
   {
     "id": "atlantideum",
@@ -117,6 +225,33 @@
     "wikiPath": "/wiki/Atlantideum"
   },
   {
+    "id": "atlantideum_chamber",
+    "name": "Atlantideum Chamber",
+    "category": "",
+    "type": "Voltaic Component",
+    "value": 646,
+    "image": "atlantideum_chamber.png",
+    "wikiPath": "/wiki/Atlantideum_Chamber"
+  },
+  {
+    "id": "atmospheric_control_unit",
+    "name": "Atmospheric Control Unit",
+    "category": "Freighter",
+    "type": "Freighter Life Support Module",
+    "value": null,
+    "image": "atmospheric_control_unit.png",
+    "wikiPath": "/wiki/Atmospheric_Control_Unit"
+  },
+  {
+    "id": "barrel_ioniser",
+    "name": "Barrel Ioniser",
+    "category": "Weapon",
+    "type": "Boltcaster Upgrade",
+    "value": null,
+    "image": "barrel_ioniser.png",
+    "wikiPath": "/wiki/Barrel_Ioniser"
+  },
+  {
     "id": "basalt",
     "name": "Basalt",
     "category": "Earth",
@@ -124,6 +259,24 @@
     "value": 62,
     "image": "basalt.png",
     "wikiPath": "/wiki/Basalt"
+  },
+  {
+    "id": "blaze_javelin",
+    "name": "Blaze Javelin",
+    "category": "Weapon",
+    "type": "Energy Beam Weapon",
+    "value": null,
+    "image": "blaze_javelin.png",
+    "wikiPath": "/wiki/Blaze_Javelin"
+  },
+  {
+    "id": "boltcaster_ricochet_module",
+    "name": "Boltcaster Ricochet Module",
+    "category": "Weapon",
+    "type": "Boltcaster Upgrade",
+    "value": null,
+    "image": "boltcaster_ricochet_module.png",
+    "wikiPath": "/wiki/Boltcaster_Ricochet_Module"
   },
   {
     "id": "cactus_flesh",
@@ -144,6 +297,24 @@
     "wikiPath": "/wiki/Cadmium"
   },
   {
+    "id": "cadmium_drive",
+    "name": "Cadmium Drive",
+    "category": "AllShipsExceptAlien",
+    "type": "Hyperdrive Upgrade: Red Systems",
+    "value": null,
+    "image": "cadmium_drive.png",
+    "wikiPath": "/wiki/Cadmium_Drive"
+  },
+  {
+    "id": "captured_nanode",
+    "name": "Captured Nanode",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "captured_nanode.png",
+    "wikiPath": "/wiki/Captured_Nanode"
+  },
+  {
     "id": "carbon",
     "name": "Carbon",
     "category": "Fuel",
@@ -160,6 +331,15 @@
     "value": 500,
     "image": "carbon_nanotubes.png",
     "wikiPath": "/wiki/Carbon_Nanotubes"
+  },
+  {
+    "id": "cargo_scan_deflector",
+    "name": "Cargo Scan Deflector",
+    "category": "AllShipsExceptAlien",
+    "type": "Anti-Probe Countermeasures",
+    "value": null,
+    "image": "cargo_scan_deflector.png",
+    "wikiPath": "/wiki/Cargo_Scan_Deflector"
   },
   {
     "id": "chlorine",
@@ -189,6 +369,24 @@
     "wikiPath": "/wiki/Circuit_Board"
   },
   {
+    "id": "classic_chair",
+    "name": "Classic Chair",
+    "category": "",
+    "type": "Furniture",
+    "value": 800,
+    "image": "classic_chair.png",
+    "wikiPath": "/wiki/Classic_Chair"
+  },
+  {
+    "id": "cloaking_device",
+    "name": "Cloaking Device",
+    "category": "Weapon",
+    "type": "Active Camouflage Unit",
+    "value": null,
+    "image": "cloaking_device.png",
+    "wikiPath": "/wiki/Cloaking_Device"
+  },
+  {
     "id": "cobalt",
     "name": "Cobalt",
     "category": "Earth",
@@ -196,6 +394,15 @@
     "value": 76,
     "image": "cobalt.png",
     "wikiPath": "/wiki/Cobalt"
+  },
+  {
+    "id": "combat_scope",
+    "name": "Combat Scope",
+    "category": "Weapon",
+    "type": "Weapon Precision Enhancement",
+    "value": null,
+    "image": "combat_scope.png",
+    "wikiPath": "/wiki/Combat_Scope"
   },
   {
     "id": "comet_dust",
@@ -216,6 +423,24 @@
     "wikiPath": "/wiki/Condensed_Carbon"
   },
   {
+    "id": "condensed_stellar_ice",
+    "name": "Condensed Stellar Ice",
+    "category": "",
+    "type": "Valuable Comet Fragment",
+    "value": 13000,
+    "image": "condensed_stellar_ice.png",
+    "wikiPath": "/wiki/Condensed_Stellar_Ice"
+  },
+  {
+    "id": "conflict_scanner",
+    "name": "Conflict Scanner",
+    "category": "AllShipsExceptAlien",
+    "type": "Long-range Sensor Technology",
+    "value": null,
+    "image": "conflict_scanner.png",
+    "wikiPath": "/wiki/Conflict_Scanner"
+  },
+  {
     "id": "consciousness_bridge",
     "name": "Consciousness Bridge",
     "category": "",
@@ -223,6 +448,24 @@
     "value": 1616,
     "image": "consciousness_bridge.png",
     "wikiPath": "/wiki/Consciousness_Bridge"
+  },
+  {
+    "id": "construct_limbs",
+    "name": "Construct Limbs",
+    "category": "",
+    "type": "Salvaged Autophage Component",
+    "value": 4000,
+    "image": "construct_limbs.png",
+    "wikiPath": "/wiki/Construct_Limbs"
+  },
+  {
+    "id": "convergence_cube",
+    "name": "Convergence Cube",
+    "category": "",
+    "type": "Trade commodity",
+    "value": 13063,
+    "image": "convergence_cube.png",
+    "wikiPath": "/wiki/Convergence_Cube"
   },
   {
     "id": "copper",
@@ -243,6 +486,15 @@
     "wikiPath": "/wiki/Corrupted_Ichor"
   },
   {
+    "id": "counterfeit_circuits",
+    "name": "Counterfeit Circuits",
+    "category": "",
+    "type": "Smuggled Goods",
+    "value": 68000,
+    "image": "counterfeit_circuits.png",
+    "wikiPath": "/wiki/Counterfeit_Circuits"
+  },
+  {
     "id": "creature_pellets",
     "name": "Creature Pellets",
     "category": "",
@@ -250,6 +502,15 @@
     "value": 20,
     "image": "creature_pellets.png",
     "wikiPath": "/wiki/Creature_Pellets"
+  },
+  {
+    "id": "crimson_core",
+    "name": "Crimson Core",
+    "category": "RobotShip",
+    "type": "Interstellar Atlas Propulsion",
+    "value": null,
+    "image": "crimson_core.png",
+    "wikiPath": "/wiki/Crimson_Core"
   },
   {
     "id": "cryo_pump",
@@ -279,6 +540,15 @@
     "wikiPath": "/wiki/Crystal_Sulphide"
   },
   {
+    "id": "crystallised_heart",
+    "name": "Crystallised Heart",
+    "category": "",
+    "type": "Corrupted Aeronic Core",
+    "value": 37000,
+    "image": "crystallised_heart.png",
+    "wikiPath": "/wiki/Crystallised_Heart"
+  },
+  {
     "id": "crystallised_helium",
     "name": "Crystallised Helium",
     "category": "Earth",
@@ -297,6 +567,24 @@
     "wikiPath": "/wiki/Cursed_Dust"
   },
   {
+    "id": "cyclops_scope",
+    "name": "Cyclops Scope",
+    "category": "AllVehicles",
+    "type": "Exocraft Survey Device",
+    "value": null,
+    "image": "cyclops_scope.png",
+    "wikiPath": "/wiki/Cyclops_Scope"
+  },
+  {
+    "id": "cyclotron_ballista",
+    "name": "Cyclotron Ballista",
+    "category": "AllShipsExceptAlien",
+    "type": "Anti-Electronics Starship Weapon",
+    "value": null,
+    "image": "cyclotron_ballista.png",
+    "wikiPath": "/wiki/Cyclotron_Ballista"
+  },
+  {
     "id": "cyto_phosphate",
     "name": "Cyto-phosphate",
     "category": "Earth",
@@ -304,6 +592,42 @@
     "value": 201,
     "image": "cyto-phosphate.png",
     "wikiPath": "/wiki/Cyto-Phosphate"
+  },
+  {
+    "id": "daedalus_engine",
+    "name": "Daedalus Engine",
+    "category": "Mech",
+    "type": "Minotaur Power Unit",
+    "value": null,
+    "image": "daedalus_engine.png",
+    "wikiPath": "/wiki/Daedalus_Engine"
+  },
+  {
+    "id": "dark_matter",
+    "name": "Dark Matter",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "dark_matter.png",
+    "wikiPath": "/wiki/Dark_Matter"
+  },
+  {
+    "id": "dawn_s_end",
+    "name": "Dawn's End",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "dawn_s_end.png",
+    "wikiPath": "/wiki/Dawn's_End"
+  },
+  {
+    "id": "deep_space_base_computer",
+    "name": "Deep-space Base Computer",
+    "category": "",
+    "type": "Orbital Platform Evaluation Device",
+    "value": 5,
+    "image": "deep_space_base_computer.png",
+    "wikiPath": "/wiki/Deep-space_Base_Computer"
   },
   {
     "id": "deep_space_lure",
@@ -360,6 +684,33 @@
     "wikiPath": "/wiki/Dirty_Bronze"
   },
   {
+    "id": "drained_power_core",
+    "name": "Drained Power Core",
+    "category": "Weapon",
+    "type": "Incomplete Sentinel Salvage",
+    "value": null,
+    "image": "drained_power_core.png",
+    "wikiPath": "/wiki/Drained_Power_Core"
+  },
+  {
+    "id": "drift_suspension",
+    "name": "Drift Suspension",
+    "category": "Exocraft",
+    "type": "Exocraft Handling Modification",
+    "value": null,
+    "image": "drift_suspension.png",
+    "wikiPath": "/wiki/Drift_Suspension"
+  },
+  {
+    "id": "dyson_pump",
+    "name": "Dyson Pump",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Cyclotron Upgrade",
+    "value": null,
+    "image": "dyson_pump.png",
+    "wikiPath": "/wiki/Dyson_Pump"
+  },
+  {
     "id": "echinocactus",
     "name": "Echinocactus",
     "category": "",
@@ -367,6 +718,51 @@
     "value": 3,
     "image": "echinocactus.png",
     "wikiPath": "/wiki/Echinocactus"
+  },
+  {
+    "id": "echo_seed",
+    "name": "Echo Seed",
+    "category": "",
+    "type": "Crystalline Sentience Cage",
+    "value": 1000,
+    "image": "echo_seed.png",
+    "wikiPath": "/wiki/Echo_Seed"
+  },
+  {
+    "id": "economy_scanner",
+    "name": "Economy Scanner",
+    "category": "AllShipsExceptAlien",
+    "type": "Long-range Sensor Technology",
+    "value": null,
+    "image": "economy_scanner.png",
+    "wikiPath": "/wiki/Economy_Scanner"
+  },
+  {
+    "id": "efficient_thrusters",
+    "name": "Efficient Thrusters",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Launch System Upgrade",
+    "value": null,
+    "image": "efficient_thrusters.png",
+    "wikiPath": "/wiki/Efficient_Thrusters"
+  },
+  {
+    "id": "elixir_of_blood",
+    "name": "Elixir of Blood",
+    "category": "",
+    "type": "Otherworldly Concoction",
+    "value": 1000,
+    "image": "elixir_of_blood.png",
+    "wikiPath": "/wiki/Elixir_of_Blood"
+  },
+  {
+    "id": "elixir_of_glass",
+    "name": "Elixir of Glass",
+    "category": "",
+    "type": "Otherworldly Concoction",
+    "value": 1000,
+    "image": "elixir_of_glass.png",
+    "wikiPath": "/wiki/Elixir_of_Glass"
   },
   {
     "id": "emeril",
@@ -378,6 +774,24 @@
     "wikiPath": "/wiki/Emeril"
   },
   {
+    "id": "emeril_drive",
+    "name": "Emeril Drive",
+    "category": "AllShipsExceptAlien",
+    "type": "Hyperdrive Upgrade: Green Systems",
+    "value": null,
+    "image": "emeril_drive.png",
+    "wikiPath": "/wiki/Emeril_Drive"
+  },
+  {
+    "id": "englobed_shade",
+    "name": "Englobed Shade",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "englobed_shade.png",
+    "wikiPath": "/wiki/Englobed_Shade"
+  },
+  {
     "id": "enriched_carbon",
     "name": "Enriched Carbon",
     "category": "",
@@ -385,6 +799,15 @@
     "value": 50000,
     "image": "enriched_carbon.png",
     "wikiPath": "/wiki/Enriched_Carbon"
+  },
+  {
+    "id": "environment_control_unit",
+    "name": "Environment Control Unit",
+    "category": "Mech",
+    "type": "Exocraft Hazard Protection Unit",
+    "value": null,
+    "image": "environment_control_unit.png",
+    "wikiPath": "/wiki/Environment_Control_Unit"
   },
   {
     "id": "explosive_drones",
@@ -423,6 +846,24 @@
     "wikiPath": "/wiki/Flesh_Rope"
   },
   {
+    "id": "fourier_de_limiter",
+    "name": "Fourier De-limiter",
+    "category": "AllShipsExceptAlien",
+    "type": "Phase Beam Upgrade",
+    "value": null,
+    "image": "fourier_de_limiter.png",
+    "wikiPath": "/wiki/Fourier_De-limiter"
+  },
+  {
+    "id": "fragment_supercharger",
+    "name": "Fragment Supercharger",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Positron Ejector Upgrade",
+    "value": null,
+    "image": "fragment_supercharger.png",
+    "wikiPath": "/wiki/Fragment_Supercharger"
+  },
+  {
     "id": "fragmented_qualia",
     "name": "Fragmented Qualia",
     "category": "Special",
@@ -430,6 +871,15 @@
     "value": 16,
     "image": "fragmented_qualia.png",
     "wikiPath": "/wiki/Fragmented_Qualia"
+  },
+  {
+    "id": "frameshift_catapult",
+    "name": "Frameshift Catapult",
+    "category": "Ship",
+    "type": "Illegally Modified Warp Drive",
+    "value": null,
+    "image": "frameshift_catapult.png",
+    "wikiPath": "/wiki/Frameshift_Catapult"
   },
   {
     "id": "frigate_fuel_100_tonnes",
@@ -540,6 +990,15 @@
     "wikiPath": "/wiki/Gamma_Weed"
   },
   {
+    "id": "geknip",
+    "name": "Geknip",
+    "category": "",
+    "type": "Trade commodity",
+    "value": 20625,
+    "image": "geknip.png",
+    "wikiPath": "/wiki/Geknip"
+  },
+  {
     "id": "gelatinous_fibres",
     "name": "Gelatinous Fibres",
     "category": "Special",
@@ -556,6 +1015,15 @@
     "value": 150000,
     "image": "geodesite.png",
     "wikiPath": "/wiki/Geodesite"
+  },
+  {
+    "id": "geology_cannon",
+    "name": "Geology Cannon",
+    "category": "Weapon",
+    "type": "Terrain Destruction Device",
+    "value": null,
+    "image": "geology_cannon.png",
+    "wikiPath": "/wiki/Geology_Cannon"
   },
   {
     "id": "glass",
@@ -585,6 +1053,33 @@
     "wikiPath": "/wiki/Grantine"
   },
   {
+    "id": "grasping_tendrils",
+    "name": "Grasping Tendrils",
+    "category": "AlienShip",
+    "type": "Sentient Vessel Node",
+    "value": null,
+    "image": "grasping_tendrils.png",
+    "wikiPath": "/wiki/Grasping_Tendrils"
+  },
+  {
+    "id": "gravitino_ball",
+    "name": "Gravitino Ball",
+    "category": "",
+    "type": "Trade commodity",
+    "value": 42130,
+    "image": "gravitino_ball.png",
+    "wikiPath": "/wiki/Gravitino_Ball"
+  },
+  {
+    "id": "gravitino_coil",
+    "name": "Gravitino Coil",
+    "category": "Weapon",
+    "type": "Industrial Waste Manipulation Device",
+    "value": null,
+    "image": "gravitino_coil.png",
+    "wikiPath": "/wiki/Gravitino_Coil"
+  },
+  {
     "id": "gravitino_host",
     "name": "Gravitino Host",
     "category": "",
@@ -592,6 +1087,15 @@
     "value": 3,
     "image": "gravitino_host.png",
     "wikiPath": "/wiki/Gravitino_Host"
+  },
+  {
+    "id": "grip_boost_suspension",
+    "name": "Grip Boost Suspension",
+    "category": "Exocraft",
+    "type": "Exocraft Handling Modification",
+    "value": null,
+    "image": "grip_boost_suspension.png",
+    "wikiPath": "/wiki/Grip_Boost_Suspension"
   },
   {
     "id": "gutrot_flower",
@@ -610,6 +1114,51 @@
     "value": 97500,
     "image": "hadal_core.png",
     "wikiPath": "/wiki/Hadal_Core"
+  },
+  {
+    "id": "hardframe_body",
+    "name": "Hardframe Body",
+    "category": "Mech",
+    "type": "Minotaur Core Replacement",
+    "value": null,
+    "image": "hardframe_body.png",
+    "wikiPath": "/wiki/Hardframe_Body"
+  },
+  {
+    "id": "hardframe_engine",
+    "name": "Hardframe Engine",
+    "category": "",
+    "type": "Anomalous Material",
+    "value": 28000,
+    "image": "hardframe_engine.png",
+    "wikiPath": "/wiki/Hardframe_Engine"
+  },
+  {
+    "id": "hardframe_legs",
+    "name": "Hardframe Legs",
+    "category": "Mech",
+    "type": "Minotaur Limb Replacement",
+    "value": null,
+    "image": "hardframe_legs.png",
+    "wikiPath": "/wiki/Hardframe_Legs"
+  },
+  {
+    "id": "harmonic_brain",
+    "name": "Harmonic Brain",
+    "category": "",
+    "type": "Harnessed Sentience",
+    "value": 480016,
+    "image": "harmonic_brain.png",
+    "wikiPath": "/wiki/Harmonic_Brain"
+  },
+  {
+    "id": "heart_of_the_sun",
+    "name": "Heart of the Sun",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "heart_of_the_sun.png",
+    "wikiPath": "/wiki/Heart_of_the_Sun"
   },
   {
     "id": "heat_capacitor",
@@ -648,6 +1197,15 @@
     "wikiPath": "/wiki/Hexite"
   },
   {
+    "id": "hi_slide_suspension",
+    "name": "Hi-slide Suspension",
+    "category": "Exocraft",
+    "type": "Exocraft Handling Modification",
+    "value": null,
+    "image": "hi_slide_suspension.png",
+    "wikiPath": "/wiki/Hi-slide_Suspension"
+  },
+  {
     "id": "holographic_analyser",
     "name": "Holographic Analyser",
     "category": "",
@@ -655,6 +1213,15 @@
     "value": 75000,
     "image": "holographic_analyser.png",
     "wikiPath": "/wiki/Holographic_Analyser"
+  },
+  {
+    "id": "holographic_friend",
+    "name": "Holographic Friend",
+    "category": "",
+    "type": "Simulated Trader Lifeform",
+    "value": 500,
+    "image": "holographic_friend.png",
+    "wikiPath": "/wiki/Holographic_Friend"
   },
   {
     "id": "hot_ice",
@@ -684,6 +1251,15 @@
     "wikiPath": "/wiki/Hydraulic_Wiring"
   },
   {
+    "id": "hydrothermal_fuel_cell",
+    "name": "Hydrothermal Fuel Cell",
+    "category": "",
+    "type": "Submarine Reactor Fuel",
+    "value": 7200,
+    "image": "hydrothermal_fuel_cell.png",
+    "wikiPath": "/wiki/Hydrothermal_Fuel_Cell"
+  },
+  {
     "id": "hypnotic_eye",
     "name": "Hypnotic Eye",
     "category": "",
@@ -691,6 +1267,24 @@
     "value": 60000,
     "image": "hypnotic_eye.png",
     "wikiPath": "/wiki/Hypnotic_Eye"
+  },
+  {
+    "id": "icarus_fuel_system",
+    "name": "Icarus Fuel System",
+    "category": "AllVehicles",
+    "type": "Solar Recharge Unit",
+    "value": null,
+    "image": "icarus_fuel_system.png",
+    "wikiPath": "/wiki/Icarus_Fuel_System"
+  },
+  {
+    "id": "impact_igniter",
+    "name": "Impact Igniter",
+    "category": "Weapon",
+    "type": "Pulse Spitter Upgrade",
+    "value": null,
+    "image": "impact_igniter.png",
+    "wikiPath": "/wiki/Impact_Igniter"
   },
   {
     "id": "impossible_membrane",
@@ -702,6 +1296,15 @@
     "wikiPath": "/wiki/Impossible_Membrane"
   },
   {
+    "id": "incinerator",
+    "name": "Incinerator",
+    "category": "Weapon",
+    "type": "Short-Range Fire Delivery Unit",
+    "value": null,
+    "image": "incinerator.png",
+    "wikiPath": "/wiki/Incinerator"
+  },
+  {
     "id": "indium",
     "name": "Indium",
     "category": "Stellar",
@@ -709,6 +1312,42 @@
     "value": 132,
     "image": "indium.png",
     "wikiPath": "/wiki/Indium"
+  },
+  {
+    "id": "indium_drive",
+    "name": "Indium Drive",
+    "category": "AllShipsExceptAlien",
+    "type": "Hyperdrive Upgrade: Blue Systems",
+    "value": null,
+    "image": "indium_drive.png",
+    "wikiPath": "/wiki/Indium_Drive"
+  },
+  {
+    "id": "infra_knife_accelerator",
+    "name": "Infra-knife Accelerator",
+    "category": "AllShipsExceptAlien",
+    "type": "Rapid Fire Starship Weapon",
+    "value": null,
+    "image": "infra_knife_accelerator.png",
+    "wikiPath": "/wiki/Infra-knife_Accelerator"
+  },
+  {
+    "id": "instability_drive",
+    "name": "Instability Drive",
+    "category": "AllShipsExceptAlien",
+    "type": "Pulse Engine Augmentation",
+    "value": null,
+    "image": "instability_drive.png",
+    "wikiPath": "/wiki/Instability_Drive"
+  },
+  {
+    "id": "interstellar_scanner",
+    "name": "Interstellar Scanner",
+    "category": "Freighter",
+    "type": "Long Range Sensor Technology",
+    "value": null,
+    "image": "interstellar_scanner.png",
+    "wikiPath": "/wiki/Interstellar_Scanner"
   },
   {
     "id": "inverted_mirror",
@@ -774,6 +1413,15 @@
     "wikiPath": "/wiki/Korvax_Casing"
   },
   {
+    "id": "large_rocket_tubes",
+    "name": "Large Rocket Tubes",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Rockets Upgrade",
+    "value": null,
+    "image": "large_rocket_tubes.png",
+    "wikiPath": "/wiki/Large_Rocket_Tubes"
+  },
+  {
     "id": "larval_core",
     "name": "Larval Core",
     "category": "",
@@ -781,6 +1429,15 @@
     "value": 65000,
     "image": "larval_core.png",
     "wikiPath": "/wiki/Larval_Core"
+  },
+  {
+    "id": "launch_auto_charger",
+    "name": "Launch Auto-charger",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Launch System Upgrade",
+    "value": null,
+    "image": "launch_auto_charger.png",
+    "wikiPath": "/wiki/Launch_Auto-charger"
   },
   {
     "id": "lemmium",
@@ -817,6 +1474,24 @@
     "value": 16,
     "image": "liquid_sun.png",
     "wikiPath": "/wiki/Liquid_Sun"
+  },
+  {
+    "id": "liquidator_body",
+    "name": "Liquidator Body",
+    "category": "Mech",
+    "type": "Minotaur Limb Replacement",
+    "value": null,
+    "image": "liquidator_body.png",
+    "wikiPath": "/wiki/Liquidator_Body"
+  },
+  {
+    "id": "liquidator_right_arm",
+    "name": "Liquidator Right Arm",
+    "category": "Mech",
+    "type": "Minotaur Limb Replacement",
+    "value": null,
+    "image": "liquidator_right_arm.png",
+    "wikiPath": "/wiki/Liquidator_Right_Arm"
   },
   {
     "id": "lithium",
@@ -873,6 +1548,15 @@
     "wikiPath": "/wiki/Lubricant"
   },
   {
+    "id": "luminance_engine",
+    "name": "Luminance Engine",
+    "category": "RobotShip",
+    "type": "Repurposed Sub-Light Drive",
+    "value": null,
+    "image": "luminance_engine.png",
+    "wikiPath": "/wiki/Luminance_Engine"
+  },
+  {
     "id": "magnetic_resonator",
     "name": "Magnetic Resonator",
     "category": "",
@@ -909,6 +1593,60 @@
     "wikiPath": "/wiki/Marrow_Bulb"
   },
   {
+    "id": "mass_accelerator",
+    "name": "Mass Accelerator",
+    "category": "Weapon",
+    "type": "Blaze Javelin Upgrade",
+    "value": null,
+    "image": "mass_accelerator.png",
+    "wikiPath": "/wiki/Mass_Accelerator"
+  },
+  {
+    "id": "matter_beam",
+    "name": "Matter Beam",
+    "category": "Freighter",
+    "type": "Freighter-Mounted Teleportation Device",
+    "value": null,
+    "image": "matter_beam.png",
+    "wikiPath": "/wiki/Matter_Beam"
+  },
+  {
+    "id": "megawatt_heater",
+    "name": "Megawatt Heater",
+    "category": "Exocraft",
+    "type": "Exocraft Hazard Protection Unit",
+    "value": null,
+    "image": "megawatt_heater.png",
+    "wikiPath": "/wiki/Megawatt_Heater"
+  },
+  {
+    "id": "memories_of_atlantid",
+    "name": "Memories of Atlantid",
+    "category": "",
+    "type": "Forgotten Void Data",
+    "value": 1919,
+    "image": "memories_of_atlantid.png",
+    "wikiPath": "/wiki/Memories_of_Atlantid"
+  },
+  {
+    "id": "memory_fragment",
+    "name": "Memory Fragment",
+    "category": "",
+    "type": "Rogue Technology Echo",
+    "value": 16,
+    "image": "memory_fragment.png",
+    "wikiPath": "/wiki/Memory_Fragment"
+  },
+  {
+    "id": "memory_resonator",
+    "name": "Memory Resonator",
+    "category": "",
+    "type": "Loop Manifestation Technology",
+    "value": 16,
+    "image": "memory_resonator.png",
+    "wikiPath": "/wiki/Memory_Resonator"
+  },
+  {
     "id": "metal_plating",
     "name": "Metal Plating",
     "category": "",
@@ -936,6 +1674,15 @@
     "wikiPath": "/wiki/Microprocessor"
   },
   {
+    "id": "mind_ark",
+    "name": "Mind Ark",
+    "category": "",
+    "type": "Advanced Crafted Product",
+    "value": 1000,
+    "image": "mind_ark.png",
+    "wikiPath": "/wiki/Mind_Ark"
+  },
+  {
     "id": "mind_control_device",
     "name": "Mind Control Device",
     "category": "",
@@ -952,6 +1699,60 @@
     "value": 75000,
     "image": "mineral_compressor.png",
     "wikiPath": "/wiki/Mineral_Compressor"
+  },
+  {
+    "id": "minotaur_ai_pilot",
+    "name": "Minotaur Ai Pilot",
+    "category": "Mech",
+    "type": "Autonomous Control Unit",
+    "value": null,
+    "image": "minotaur_ai_pilot.png",
+    "wikiPath": "/wiki/Minotaur_Ai_Pilot"
+  },
+  {
+    "id": "minotaur_bore",
+    "name": "Minotaur Bore",
+    "category": "Mech",
+    "type": "Minotaur Digging Laser",
+    "value": null,
+    "image": "minotaur_bore.png",
+    "wikiPath": "/wiki/Minotaur_Bore"
+  },
+  {
+    "id": "minotaur_cannon",
+    "name": "Minotaur Cannon",
+    "category": "Mech",
+    "type": "Heavy Mounted Weapon",
+    "value": null,
+    "image": "minotaur_cannon.png",
+    "wikiPath": "/wiki/Minotaur_Cannon"
+  },
+  {
+    "id": "minotaur_laser",
+    "name": "Minotaur Laser",
+    "category": "Mech",
+    "type": "Minotaur Mining Utility",
+    "value": null,
+    "image": "minotaur_laser.png",
+    "wikiPath": "/wiki/Minotaur_Laser"
+  },
+  {
+    "id": "minotaur_radar_array",
+    "name": "Minotaur Radar Array",
+    "category": "Mech",
+    "type": "Minotaur Scan Attachment",
+    "value": null,
+    "image": "minotaur_radar_array.png",
+    "wikiPath": "/wiki/Minotaur_Radar_Array"
+  },
+  {
+    "id": "modified_quanta",
+    "name": "Modified Quanta",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "modified_quanta.png",
+    "wikiPath": "/wiki/Modified_Quanta"
   },
   {
     "id": "mordite",
@@ -979,6 +1780,24 @@
     "value": 20,
     "image": "nanite_cluster.png",
     "wikiPath": "/wiki/Nanite_Cluster"
+  },
+  {
+    "id": "neutron_cannon",
+    "name": "Neutron Cannon",
+    "category": "Weapon",
+    "type": "Explosive Energy Weapon",
+    "value": null,
+    "image": "neutron_cannon.png",
+    "wikiPath": "/wiki/Neutron_Cannon"
+  },
+  {
+    "id": "neutron_shielding",
+    "name": "Neutron Shielding",
+    "category": "Exocraft",
+    "type": "Exocraft Hazard Protection Unit",
+    "value": null,
+    "image": "neutron_shielding.png",
+    "wikiPath": "/wiki/Neutron_Shielding"
   },
   {
     "id": "nipnip",
@@ -1017,6 +1836,42 @@
     "wikiPath": "/wiki/Nitrogen_Salt"
   },
   {
+    "id": "nonlinear_optics",
+    "name": "Nonlinear Optics",
+    "category": "AllShipsExceptAlien",
+    "type": "Photon Cannon Upgrade",
+    "value": null,
+    "image": "nonlinear_optics.png",
+    "wikiPath": "/wiki/Nonlinear_Optics"
+  },
+  {
+    "id": "noospheric_orb",
+    "name": "Noospheric Orb",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "noospheric_orb.png",
+    "wikiPath": "/wiki/Noospheric_Orb"
+  },
+  {
+    "id": "novae_reclaiment",
+    "name": "Novae Reclaiment",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "novae_reclaiment.png",
+    "wikiPath": "/wiki/Novae_Reclaiment"
+  },
+  {
+    "id": "optical_drill",
+    "name": "Optical Drill",
+    "category": "Weapon",
+    "type": "Material Gain Amplifier",
+    "value": null,
+    "image": "optical_drill.png",
+    "wikiPath": "/wiki/Optical_Drill"
+  },
+  {
     "id": "organic_catalyst",
     "name": "Organic Catalyst",
     "category": "",
@@ -1035,6 +1890,15 @@
     "wikiPath": "/wiki/Oxygen"
   },
   {
+    "id": "p_field_compressor",
+    "name": "P-field Compressor",
+    "category": "Weapon",
+    "type": "Neutron Cannon Upgrade",
+    "value": null,
+    "image": "p_field_compressor.png",
+    "wikiPath": "/wiki/P-field_Compressor"
+  },
+  {
     "id": "paraffinium",
     "name": "Paraffinium",
     "category": "Earth",
@@ -1044,6 +1908,33 @@
     "wikiPath": "/wiki/Paraffinium"
   },
   {
+    "id": "paralysis_mortar",
+    "name": "Paralysis Mortar",
+    "category": "Weapon",
+    "type": "Stun Grenades",
+    "value": null,
+    "image": "paralysis_mortar.png",
+    "wikiPath": "/wiki/Paralysis_Mortar"
+  },
+  {
+    "id": "personal_forcefield",
+    "name": "Personal Forcefield",
+    "category": "Weapon",
+    "type": "Defensive Shield Technology",
+    "value": null,
+    "image": "personal_forcefield.png",
+    "wikiPath": "/wiki/Personal_Forcefield"
+  },
+  {
+    "id": "phase_beam",
+    "name": "Phase Beam",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Energy Weapon",
+    "value": null,
+    "image": "phase_beam.png",
+    "wikiPath": "/wiki/Phase_Beam"
+  },
+  {
     "id": "phosphorus",
     "name": "Phosphorus",
     "category": "Earth",
@@ -1051,6 +1942,87 @@
     "value": 62,
     "image": "phosphorus.png",
     "wikiPath": "/wiki/Phosphorus"
+  },
+  {
+    "id": "photic_jade",
+    "name": "Photic Jade",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "photic_jade.png",
+    "wikiPath": "/wiki/Photic_Jade"
+  },
+  {
+    "id": "pilot_echo",
+    "name": "Pilot Echo",
+    "category": "",
+    "type": "Unfragmented Traveller Essence",
+    "value": 1600,
+    "image": "pilot_echo.png",
+    "wikiPath": "/wiki/Pilot_Echo"
+  },
+  {
+    "id": "pilot_interface",
+    "name": "Pilot Interface",
+    "category": "RobotShip",
+    "type": "Glass / Boundary Terminal",
+    "value": null,
+    "image": "pilot_interface.png",
+    "wikiPath": "/wiki/Pilot_Interface"
+  },
+  {
+    "id": "pilot_signature",
+    "name": "Pilot Signature",
+    "category": "",
+    "type": "Unfragmented Traveller Identification",
+    "value": 1600,
+    "image": "pilot_signature.png",
+    "wikiPath": "/wiki/Pilot_Signature"
+  },
+  {
+    "id": "pirate_map",
+    "name": "Pirate Map",
+    "category": "",
+    "type": "Illicit Geographic Data",
+    "value": 888,
+    "image": "pirate_map.png",
+    "wikiPath": "/wiki/Pirate_Map"
+  },
+  {
+    "id": "pirate_map_fragment_1_of_3",
+    "name": "Pirate Map Fragment 1 of 3",
+    "category": "",
+    "type": "Scrambled Geographic Data",
+    "value": 88,
+    "image": "pirate_map_fragment_1_of_3.png",
+    "wikiPath": "/wiki/Pirate_Map_Fragment_1_of_3"
+  },
+  {
+    "id": "pirate_map_fragment_2_of_3",
+    "name": "Pirate Map Fragment 2 of 3",
+    "category": "",
+    "type": "Scrambled Geographic Data",
+    "value": 88,
+    "image": "pirate_map_fragment_2_of_3.png",
+    "wikiPath": "/wiki/Pirate_Map_Fragment_2_of_3"
+  },
+  {
+    "id": "pirate_map_fragment_3_of_3",
+    "name": "Pirate Map Fragment 3 of 3",
+    "category": "",
+    "type": "Scrambled Geographic Data",
+    "value": 88,
+    "image": "pirate_map_fragment_3_of_3.png",
+    "wikiPath": "/wiki/Pirate_Map_Fragment_3_of_3"
+  },
+  {
+    "id": "plasma_launcher",
+    "name": "Plasma Launcher",
+    "category": "Weapon",
+    "type": "Explosive Grenades",
+    "value": null,
+    "image": "plasma_launcher.png",
+    "wikiPath": "/wiki/Plasma_Launcher"
   },
   {
     "id": "platinum",
@@ -1089,6 +2061,51 @@
     "wikiPath": "/wiki/Portable_Reactor"
   },
   {
+    "id": "portal_repository",
+    "name": "Portal Repository",
+    "category": "Maintenance",
+    "type": "Mind Ark Notch",
+    "value": null,
+    "image": "portal_repository.png",
+    "wikiPath": "/wiki/Portal_Repository"
+  },
+  {
+    "id": "positron_ejector",
+    "name": "Positron Ejector",
+    "category": "AllShipsExceptAlien",
+    "type": "Close Range Starship Weapon",
+    "value": null,
+    "image": "positron_ejector.png",
+    "wikiPath": "/wiki/Positron_Ejector"
+  },
+  {
+    "id": "precision_minotaur_laser",
+    "name": "Precision Minotaur Laser",
+    "category": "Mech",
+    "type": "Advanced Minotaur Mining Laser",
+    "value": null,
+    "image": "precision_minotaur_laser.png",
+    "wikiPath": "/wiki/Precision_Minotaur_Laser"
+  },
+  {
+    "id": "pressure_membrane",
+    "name": "Pressure Membrane",
+    "category": "Suit",
+    "type": "Reinforced Barometric Stabiliser",
+    "value": null,
+    "image": "pressure_membrane.png",
+    "wikiPath": "/wiki/Pressure_Membrane"
+  },
+  {
+    "id": "processed_meat",
+    "name": "Processed Meat",
+    "category": "",
+    "type": "Edible Product",
+    "value": 2100,
+    "image": "processed_meat.png",
+    "wikiPath": "/wiki/Processed_Meat"
+  },
+  {
     "id": "projectile_ammunition",
     "name": "Projectile Ammunition",
     "category": "",
@@ -1116,6 +2133,33 @@
     "wikiPath": "/wiki/Pulsating_Core"
   },
   {
+    "id": "pulse_spitter",
+    "name": "Pulse Spitter",
+    "category": "Weapon",
+    "type": "Rapid Fire Projectile Weapon",
+    "value": null,
+    "image": "pulse_spitter.png",
+    "wikiPath": "/wiki/Pulse_Spitter"
+  },
+  {
+    "id": "pulse_spitter_ricochet_module",
+    "name": "Pulse Spitter Ricochet Module",
+    "category": "Weapon",
+    "type": "Pulse Spitter Upgrade",
+    "value": null,
+    "image": "pulse_spitter_ricochet_module.png",
+    "wikiPath": "/wiki/Pulse_Spitter_Ricochet_Module"
+  },
+  {
+    "id": "pulsing_heart",
+    "name": "Pulsing Heart",
+    "category": "AlienShip",
+    "type": "Fused Organic Technology",
+    "value": null,
+    "image": "pulsing_heart.png",
+    "wikiPath": "/wiki/Pulsing_Heart"
+  },
+  {
     "id": "pure_ferrite",
     "name": "Pure Ferrite",
     "category": "Metal",
@@ -1132,6 +2176,15 @@
     "value": 62,
     "image": "pyrite.png",
     "wikiPath": "/wiki/Pyrite"
+  },
+  {
+    "id": "q_resonator",
+    "name": "Q-resonator",
+    "category": "AllShipsExceptAlien",
+    "type": "Starship Infra-Knife Upgrade",
+    "value": null,
+    "image": "q_resonator.png",
+    "wikiPath": "/wiki/Q-resonator"
   },
   {
     "id": "quad_servo",
@@ -1170,6 +2223,15 @@
     "wikiPath": "/wiki/Quartzite"
   },
   {
+    "id": "radiant_brain",
+    "name": "Radiant Brain",
+    "category": "",
+    "type": "Anomalous Material",
+    "value": 35000,
+    "image": "radiant_brain.png",
+    "wikiPath": "/wiki/Radiant_Brain"
+  },
+  {
     "id": "radiant_shard",
     "name": "Radiant Shard",
     "category": "",
@@ -1188,6 +2250,33 @@
     "wikiPath": "/wiki/Radon"
   },
   {
+    "id": "rancid_flesh",
+    "name": "Rancid Flesh",
+    "category": "",
+    "type": "Raw Ingredient",
+    "value": 6200,
+    "image": "rancid_flesh.png",
+    "wikiPath": "/wiki/Rancid_Flesh"
+  },
+  {
+    "id": "reactor_core",
+    "name": "Reactor Core",
+    "category": "",
+    "type": "Rare Salvage Material",
+    "value": 220000,
+    "image": "reactor_core.png",
+    "wikiPath": "/wiki/Reactor_Core"
+  },
+  {
+    "id": "remembrance",
+    "name": "Remembrance",
+    "category": "Suit",
+    "type": "A relic of another place",
+    "value": null,
+    "image": "remembrance.png",
+    "wikiPath": "/wiki/Remembrance"
+  },
+  {
     "id": "residual_goop",
     "name": "Residual Goop",
     "category": "Special",
@@ -1195,6 +2284,33 @@
     "value": 20,
     "image": "residual_goop.png",
     "wikiPath": "/wiki/Residual_Goop"
+  },
+  {
+    "id": "resonance_amplifier",
+    "name": "Resonance Amplifier",
+    "category": "Weapon",
+    "type": "Echo Seed Detection Device",
+    "value": null,
+    "image": "resonance_amplifier.png",
+    "wikiPath": "/wiki/Resonance_Amplifier"
+  },
+  {
+    "id": "resonance_matrix",
+    "name": "Resonance Matrix",
+    "category": "Freighter",
+    "type": "Hyperdrive Upgrade: Purple Systems",
+    "value": null,
+    "image": "resonance_matrix.png",
+    "wikiPath": "/wiki/Resonance_Matrix"
+  },
+  {
+    "id": "royal_echo",
+    "name": "Royal Echo",
+    "category": "",
+    "type": "Lingering Soul Fragment",
+    "value": 1600,
+    "image": "royal_echo.png",
+    "wikiPath": "/wiki/Royal_Echo"
   },
   {
     "id": "runaway_mould",
@@ -1215,6 +2331,24 @@
     "wikiPath": "/wiki/Rusted_Metal"
   },
   {
+    "id": "sac_venom",
+    "name": "Sac Venom",
+    "category": "",
+    "type": "Trade commodity",
+    "value": 64000,
+    "image": "sac_venom.png",
+    "wikiPath": "/wiki/Sac_Venom"
+  },
+  {
+    "id": "sage_echo",
+    "name": "Sage Echo",
+    "category": "",
+    "type": "Lingering Soul Fragment",
+    "value": 1600,
+    "image": "sage_echo.png",
+    "wikiPath": "/wiki/Sage_Echo"
+  },
+  {
     "id": "salt",
     "name": "Salt",
     "category": "Earth",
@@ -1233,6 +2367,15 @@
     "wikiPath": "/wiki/Salvaged_Data"
   },
   {
+    "id": "salvaged_glass",
+    "name": "Salvaged Glass",
+    "category": "",
+    "type": "Recovered Sentinel Components",
+    "value": 3000,
+    "image": "salvaged_glass.png",
+    "wikiPath": "/wiki/Salvaged_Glass"
+  },
+  {
     "id": "save_point",
     "name": "Save Point",
     "category": "",
@@ -1240,6 +2383,60 @@
     "value": 2,
     "image": "save_point.png",
     "wikiPath": "/wiki/Save_Point"
+  },
+  {
+    "id": "scatter_blaster",
+    "name": "Scatter Blaster",
+    "category": "Weapon",
+    "type": "Scatter Shot Projectile Weapon",
+    "value": null,
+    "image": "scatter_blaster.png",
+    "wikiPath": "/wiki/Scatter_Blaster"
+  },
+  {
+    "id": "seed_of_dreams",
+    "name": "Seed of Dreams",
+    "category": "",
+    "type": "Voice of the Wordless Atlas",
+    "value": 1600,
+    "image": "seed_of_dreams.png",
+    "wikiPath": "/wiki/Seed_of_Dreams"
+  },
+  {
+    "id": "seed_of_hope",
+    "name": "Seed of Hope",
+    "category": "",
+    "type": "Voice of the Wordless Atlas",
+    "value": 1600,
+    "image": "seed_of_hope.png",
+    "wikiPath": "/wiki/Seed_of_Hope"
+  },
+  {
+    "id": "seed_of_life",
+    "name": "Seed of Life",
+    "category": "",
+    "type": "Voice of the Wordless Atlas",
+    "value": 1600,
+    "image": "seed_of_life.png",
+    "wikiPath": "/wiki/Seed_of_Life"
+  },
+  {
+    "id": "seed_of_power",
+    "name": "Seed of Power",
+    "category": "",
+    "type": "Voice of the Wordless Atlas",
+    "value": 1600,
+    "image": "seed_of_power.png",
+    "wikiPath": "/wiki/Seed_of_Power"
+  },
+  {
+    "id": "seed_of_will",
+    "name": "Seed of Will",
+    "category": "",
+    "type": "Voice of the Wordless Atlas",
+    "value": 1600,
+    "image": "seed_of_will.png",
+    "wikiPath": "/wiki/Seed_of_Will"
   },
   {
     "id": "seeds_of_glass",
@@ -1251,6 +2448,15 @@
     "wikiPath": "/wiki/Seeds_of_Glass"
   },
   {
+    "id": "self_greasing_servos",
+    "name": "Self-greasing Servos",
+    "category": "Mech",
+    "type": "Motor Efficiency Upgrade",
+    "value": null,
+    "image": "self_greasing_servos.png",
+    "wikiPath": "/wiki/Self-greasing_Servos"
+  },
+  {
     "id": "semiconductor",
     "name": "Semiconductor",
     "category": "",
@@ -1258,6 +2464,24 @@
     "value": 320000,
     "image": "semiconductor.png",
     "wikiPath": "/wiki/Semiconductor"
+  },
+  {
+    "id": "shattered_qualia",
+    "name": "Shattered Qualia",
+    "category": "Special",
+    "type": "Soul Fragment",
+    "value": 16,
+    "image": "shattered_qualia.png",
+    "wikiPath": "/wiki/Shattered_Qualia"
+  },
+  {
+    "id": "shell_greaser",
+    "name": "Shell Greaser",
+    "category": "Weapon",
+    "type": "Scatter Blaster Upgrade",
+    "value": null,
+    "image": "shell_greaser.png",
+    "wikiPath": "/wiki/Shell_Greaser"
   },
   {
     "id": "silicate_powder",
@@ -1276,6 +2500,15 @@
     "value": 186,
     "image": "silver.png",
     "wikiPath": "/wiki/Silver"
+  },
+  {
+    "id": "simple_translator",
+    "name": "Simple Translator",
+    "category": "Suit",
+    "type": "Automatic Language Parser",
+    "value": null,
+    "image": "simple_translator.png",
+    "wikiPath": "/wiki/Simple_Translator"
   },
   {
     "id": "sodium",
@@ -1323,6 +2556,33 @@
     "wikiPath": "/wiki/Solar_Vine"
   },
   {
+    "id": "somnal_dust",
+    "name": "Somnal Dust",
+    "category": "Special",
+    "type": "Decayed Spacetime Remnant",
+    "value": 1616,
+    "image": "somnal_dust.png",
+    "wikiPath": "/wiki/Somnal_Dust"
+  },
+  {
+    "id": "soul_engine",
+    "name": "Soul Engine",
+    "category": "",
+    "type": "Advanced Crafted Product",
+    "value": 1000,
+    "image": "soul_engine.png",
+    "wikiPath": "/wiki/Soul_Engine"
+  },
+  {
+    "id": "spewing_vents",
+    "name": "Spewing Vents",
+    "category": "AlienShip",
+    "type": "Fused Organic Technology",
+    "value": null,
+    "image": "spewing_vents.png",
+    "wikiPath": "/wiki/Spewing_Vents"
+  },
+  {
     "id": "star_bramble",
     "name": "Star Bramble",
     "category": "",
@@ -1339,6 +2599,15 @@
     "value": 32,
     "image": "star_bulb.png",
     "wikiPath": "/wiki/Star_Bulb"
+  },
+  {
+    "id": "star_silk",
+    "name": "Star Silk",
+    "category": "",
+    "type": "Trade Goods",
+    "value": 6000,
+    "image": "star_silk.png",
+    "wikiPath": "/wiki/Star_Silk"
   },
   {
     "id": "starshield_battery",
@@ -1368,6 +2637,15 @@
     "wikiPath": "/wiki/Stasis_Device"
   },
   {
+    "id": "state_phasure",
+    "name": "State Phasure",
+    "category": "",
+    "type": "Unique valuable curiosity",
+    "value": 1000,
+    "image": "state_phasure.png",
+    "wikiPath": "/wiki/State_Phasure"
+  },
+  {
     "id": "storm_crystal",
     "name": "Storm Crystal",
     "category": "",
@@ -1395,6 +2673,24 @@
     "wikiPath": "/wiki/Superconductor"
   },
   {
+    "id": "superior_translator",
+    "name": "Superior Translator",
+    "category": "Suit",
+    "type": "Automatic Language Parser",
+    "value": null,
+    "image": "superior_translator.png",
+    "wikiPath": "/wiki/Superior_Translator"
+  },
+  {
+    "id": "survey_device",
+    "name": "Survey Device",
+    "category": "Weapon",
+    "type": "Analysis Visor Upgrade",
+    "value": null,
+    "image": "survey_device.png",
+    "wikiPath": "/wiki/Survey_Device"
+  },
+  {
     "id": "tainted_metal",
     "name": "Tainted Metal",
     "category": "Special",
@@ -1402,6 +2698,24 @@
     "value": 380,
     "image": "tainted_metal.png",
     "wikiPath": "/wiki/Tainted_Metal"
+  },
+  {
+    "id": "teleport_receiver",
+    "name": "Teleport Receiver",
+    "category": "AllShipsExceptAlien",
+    "type": "Ship-Mounted Teleportation Device",
+    "value": null,
+    "image": "teleport_receiver.png",
+    "wikiPath": "/wiki/Teleport_Receiver"
+  },
+  {
+    "id": "thermal_buffer",
+    "name": "Thermal Buffer",
+    "category": "Exocraft",
+    "type": "Exocraft Hazard Protection Unit",
+    "value": null,
+    "image": "thermal_buffer.png",
+    "wikiPath": "/wiki/Thermal_Buffer"
   },
   {
     "id": "thermic_condensate",
@@ -1413,6 +2727,33 @@
     "wikiPath": "/wiki/Thermic_Condensate"
   },
   {
+    "id": "trade_rocket",
+    "name": "Trade Rocket",
+    "category": "Suit",
+    "type": "Mercantile Missile Summoning Device",
+    "value": null,
+    "image": "trade_rocket.png",
+    "wikiPath": "/wiki/Trade_Rocket"
+  },
+  {
+    "id": "trident_key",
+    "name": "Trident Key",
+    "category": "",
+    "type": "Aquatic Relic",
+    "value": 1000,
+    "image": "trident_key.png",
+    "wikiPath": "/wiki/Trident_Key"
+  },
+  {
+    "id": "trident_key_lock",
+    "name": "Trident Key Lock",
+    "category": "Maintenance",
+    "type": "Offering to the Sea",
+    "value": null,
+    "image": "trident_key_lock.png",
+    "wikiPath": "/wiki/Trident_Key"
+  },
+  {
     "id": "tritium",
     "name": "Tritium",
     "category": "Exotic",
@@ -1420,6 +2761,15 @@
     "value": 6,
     "image": "tritium.png",
     "wikiPath": "/wiki/Tritium"
+  },
+  {
+    "id": "tritium_hypercluster",
+    "name": "Tritium Hypercluster",
+    "category": "",
+    "type": "Energetic Fragment",
+    "value": 3200,
+    "image": "tritium_hypercluster.png",
+    "wikiPath": "/wiki/Tritium_Hypercluster"
   },
   {
     "id": "unstable_gel",
@@ -1458,6 +2808,15 @@
     "wikiPath": "/wiki/Venom_Urchin"
   },
   {
+    "id": "vile_cortex",
+    "name": "Vile Cortex",
+    "category": "",
+    "type": "Glorious Trophy",
+    "value": 122000,
+    "image": "vile_cortex.png",
+    "wikiPath": "/wiki/Vile_Cortex"
+  },
+  {
     "id": "vile_spawn",
     "name": "Vile Spawn",
     "category": "",
@@ -1467,6 +2826,15 @@
     "wikiPath": "/wiki/Vile_Spawn"
   },
   {
+    "id": "viral_heart",
+    "name": "Viral Heart",
+    "category": "",
+    "type": "Semi-Sentient Protein Strand",
+    "value": 190000,
+    "image": "viral_heart.png",
+    "wikiPath": "/wiki/Viral_Heart"
+  },
+  {
     "id": "viscous_fluids",
     "name": "Viscous Fluids",
     "category": "Special",
@@ -1474,6 +2842,15 @@
     "value": 20,
     "image": "viscous_fluids.png",
     "wikiPath": "/wiki/Viscous_Fluids"
+  },
+  {
+    "id": "voltaic_amplifier",
+    "name": "Voltaic Amplifier",
+    "category": "Weapon",
+    "type": "Damage Overload Module",
+    "value": null,
+    "image": "voltaic_amplifier.png",
+    "wikiPath": "/wiki/Voltaic_Amplifier"
   },
   {
     "id": "walker_brain",
@@ -1501,5 +2878,59 @@
     "value": 46750,
     "image": "warp_hypercore.png",
     "wikiPath": "/wiki/Warp_Hypercore"
+  },
+  {
+    "id": "waveform_oscillator",
+    "name": "Waveform Oscillator",
+    "category": "Weapon",
+    "type": "Blaze Javelin Upgrade",
+    "value": null,
+    "image": "waveform_oscillator.png",
+    "wikiPath": "/wiki/Waveform_Oscillator"
+  },
+  {
+    "id": "weaver_echo",
+    "name": "Weaver Echo",
+    "category": "",
+    "type": "Lingering Soul Fragment",
+    "value": 1600,
+    "image": "weaver_echo.png",
+    "wikiPath": "/wiki/Weaver_Echo"
+  },
+  {
+    "id": "whalesong_flute",
+    "name": "Whalesong Flute",
+    "category": "",
+    "type": "Cosmic Melody Instrument",
+    "value": 16,
+    "image": "whalesong_flute.png",
+    "wikiPath": "/wiki/Whalesong_Flute"
+  },
+  {
+    "id": "wings_of_aeron",
+    "name": "Wings of Aeron",
+    "category": "",
+    "type": "Corvette Flight Stabliser",
+    "value": 1400000,
+    "image": "wings_of_aeron.png",
+    "wikiPath": "/wiki/Wings_of_Aeron"
+  },
+  {
+    "id": "wiring_loom",
+    "name": "Wiring Loom",
+    "category": "",
+    "type": "Universal Technology Platform",
+    "value": 25000,
+    "image": "wiring_loom.png",
+    "wikiPath": "/wiki/Wiring_Loom"
+  },
+  {
+    "id": "wormhole_brain",
+    "name": "Wormhole Brain",
+    "category": "AlienShip",
+    "type": "Sentient Vessel Node",
+    "value": null,
+    "image": "wormhole_brain.png",
+    "wikiPath": "/wiki/Wormhole_Brain"
   }
 ]

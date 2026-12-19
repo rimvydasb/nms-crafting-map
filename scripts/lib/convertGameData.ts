@@ -33,6 +33,13 @@ export type Scope = {
   readonly includeIds: readonly string[];
   /** Game item ids to keep off the map. Recipes that use them are dropped too. */
   readonly excludeIds: readonly string[];
+  /**
+   * Also put on the map every game item that some crafting recipe needs but that the rules above left off the map
+   * (e.g. Convergence Cube, which only the Advanced Translator needs), with every crafting recipe that uses it.
+   */
+  readonly ingredientUses?: boolean;
+  /** Names to use instead of the game's name, by game item id: for broken names and for two items with one name. */
+  readonly names?: Readonly<Record<string, { readonly name: string; readonly wikiPage?: string }>>;
 };
 
 export type PreviousItem = Pick<Item, "id" | "image" | "wikiPath">;
@@ -50,7 +57,9 @@ export type Conversion = {
  * Picks the items and recipes in scope:
  * - every refiner recipe of the game (not cooking), with all its items;
  * - the items of `includeFiles` and `includeIds`;
- * - the crafting recipe of each item on the map, and the items it needs, repeated until nothing new is added.
+ * - the crafting recipe of each item on the map, and the items it needs, repeated until nothing new is added;
+ * - with `ingredientUses`: each item that a crafting recipe needs but that is not on the map yet, with the recipes
+ *   that use it. Their other inputs are then on the map already, or are such items too, so this runs once.
  * Items that end up in no recipe are left out.
  */
 export function convertGameData(
@@ -100,29 +109,48 @@ export function convertGameData(
   // Crafting: an item's RequiredItems are for DefaultCraftAmount crafts; each craft makes CraftAmountMultiplier items.
   // e.g. Projectile Ammunition: 2 Ferrite Dust x 25 crafts = 50 Ferrite Dust -> 25 x 50 = 1250 ammunition.
   const crafted = new Set<string>();
-  const queue = [...inScope];
-  while (queue.length) {
-    const id = queue.shift() as string;
-    const item = sourceItems.get(id)?.item;
-    if (!item?.RequiredItems?.length || crafted.has(id)) {
-      continue;
-    }
-    crafted.add(id);
-    if (!item.RequiredItems.every((i) => known(i.Id))) {
-      continue;
-    }
-    const crafts = positive(item.DefaultCraftAmount);
-    gameRecipes.push({
-      type: "crafting",
-      inputs: sumIngredients(item.RequiredItems.map((i) => [i.Id, i.Quantity * crafts])),
-      output: [id, crafts * positive(item.CraftAmountMultiplier)],
-    });
-    for (const input of item.RequiredItems) {
-      if (!inScope.has(input.Id)) {
-        inScope.add(input.Id);
-        queue.push(input.Id);
+  const addCraftingRecipes = (queue: string[]) => {
+    while (queue.length) {
+      const id = queue.shift() as string;
+      const item = sourceItems.get(id)?.item;
+      if (!item?.RequiredItems?.length || crafted.has(id)) {
+        continue;
+      }
+      crafted.add(id);
+      if (!item.RequiredItems.every((i) => known(i.Id))) {
+        continue;
+      }
+      const crafts = positive(item.DefaultCraftAmount);
+      gameRecipes.push({
+        type: "crafting",
+        inputs: sumIngredients(item.RequiredItems.map((i) => [i.Id, i.Quantity * crafts])),
+        output: [id, crafts * positive(item.CraftAmountMultiplier)],
+      });
+      for (const input of item.RequiredItems) {
+        if (!inScope.has(input.Id)) {
+          inScope.add(input.Id);
+          queue.push(input.Id);
+        }
       }
     }
+  };
+  addCraftingRecipes([...inScope]);
+
+  if (scope.ingredientUses) {
+    // On the map so far: the items of the recipes found above. Items in scope but in no recipe are not on it.
+    const onMap = new Set(gameRecipes.flatMap((r) => [r.output[0], ...r.inputs.keys()]));
+    const missing = new Set<string>();
+    for (const { item } of sourceItems.values()) {
+      (item.RequiredItems ?? []).forEach((i) => onMap.has(i.Id) || missing.add(i.Id));
+    }
+    const users = [...sourceItems.values()]
+      .map(({ item }) => item)
+      .filter(
+        (item) => !excluded.has(item.Id) && item.RequiredItems?.some((i) => missing.has(i.Id) && !excluded.has(i.Id)),
+      )
+      .map((item) => item.Id);
+    users.forEach((id) => inScope.add(id));
+    addCraftingRecipes(users);
   }
 
   // Items
@@ -133,7 +161,8 @@ export function convertGameData(
   const icons: Conversion["icons"] = [];
   for (const gameId of [...inScope].sort()) {
     const item = sourceItems.get(gameId)?.item as SourceItem;
-    const name = item.Name?.trim();
+    const rename = scope.names?.[gameId];
+    const name = rename?.name ?? item.Name?.trim();
     if (!name) {
       warnings.push(`game item ${gameId} has no name, skipped`);
       continue;
@@ -164,7 +193,8 @@ export function convertGameData(
       type: item.Group ?? "",
       value: item.CurrencyType === "Credits" && typeof item.BaseValueUnits === "number" ? item.BaseValueUnits : null,
       image,
-      wikiPath: old ? old.wikiPath : `/wiki/${encodeURIComponent(name.replace(/ /g, "_"))}`,
+      wikiPath:
+        old && !rename ? old.wikiPath : `/wiki/${encodeURIComponent((rename?.wikiPage ?? name).replace(/ /g, "_"))}`,
     });
   }
 

@@ -31,5 +31,17 @@
     "FRIG_BOOST_COM",
     "FRIG_BOOST_SPD"
   ],
-  "excludeIds": []
+  "excludeIds": ["OBSOLETE", "SHIPSLOT_DMG6", "SHIPSLOT_DMG10", "WEAPSLOT_DMG2", "WEAPSLOT_DMG7", "WEAPSLOT_DMG8"],
+  "$excludeIds": "Repairs of damaged starship and Multi-Tool slots, and Obsolete Technology: they are not things you make.",
+  "ingredientUses": true,
+  "names": {
+    "MAINT_SEALOCK2": {
+      "name": "Trident Key Lock",
+      "wikiPage": "Trident Key"
+    },
+    "MESSAGE_JUICE4": {
+      "name": "Elixir of Blood"
+    }
+  },
+  "$names": "MAINT_SEALOCK2 is the sunken chest that takes a Trident Key; the game calls it Trident Key too. The game name of MESSAGE_JUICE4 ends in a portal glyph code (Elixir of Bloodpr_0)."
 }
