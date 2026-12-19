@@ -1,5 +1,6 @@
 import { Acquisition, LOCATIONS, METHODS, SYSTEMS, WORLDS } from "../domain/acquisition";
 import { Item, RecipeType } from "../domain/types";
+import { COMMUNITY_USAGES, CommunityUsageEntry, GAME_USAGES } from "../domain/usage";
 
 export type ItemPanelProps = {
   /** The selected element; the panel is hidden when null. */
@@ -8,6 +9,8 @@ export type ItemPanelProps = {
   acquisition: Acquisition | undefined;
   /** The kinds of recipe that produce the element. */
   madeBy: readonly RecipeType[];
+  /** What players use the element for, besides the game usages in item.usedFor. */
+  communityUsage: CommunityUsageEntry | undefined;
   pinned: boolean;
   onPin: (pinned: boolean) => void;
 };
@@ -18,7 +21,7 @@ const MADE_BY: Record<RecipeType, readonly [string, string]> = {
 };
 
 /** Top-right panel with the selected element: icon, name, unit value, where to find it and the pin switch. */
-export function ItemPanel({ item, acquisition, madeBy, pinned, onPin }: ItemPanelProps) {
+export function ItemPanel({ item, acquisition, madeBy, communityUsage, pinned, onPin }: ItemPanelProps) {
   if (!item) {
     return null;
   }
@@ -38,6 +41,7 @@ export function ItemPanel({ item, acquisition, madeBy, pinned, onPin }: ItemPane
         </div>
       </div>
       <Sources acquisition={acquisition} madeBy={madeBy} />
+      <Usages item={item} communityUsage={communityUsage} />
     </aside>
   );
 }
@@ -97,6 +101,34 @@ function Sources({ acquisition, madeBy }: Pick<ItemPanelProps, "acquisition" | "
           Not confirmed by the game files
         </p>
       )}
+    </section>
+  );
+}
+
+function Usages({ item, communityUsage }: { item: Item; communityUsage: CommunityUsageEntry | undefined }) {
+  const chips = [
+    ...item.usedFor.map((u) => ({ key: u, label: GAME_USAGES[u][0], hint: GAME_USAGES[u][1], community: false })),
+    ...(communityUsage?.uses ?? []).map((u) => ({
+      key: u,
+      label: COMMUNITY_USAGES[u][0],
+      hint: `${COMMUNITY_USAGES[u][1]} (player knowledge, not from the game files)`,
+      community: true,
+    })),
+  ];
+  if (!chips.length) {
+    return null;
+  }
+  return (
+    <section className="item-usages" aria-label="What it is for">
+      <h3>What it's for</h3>
+      <ul className="source-methods">
+        {chips.map((c) => (
+          <li key={c.key} className={c.community ? "chip chip-community" : "chip"} title={c.hint}>
+            {c.label}
+          </li>
+        ))}
+      </ul>
+      {communityUsage?.note && <p className="source-note">{communityUsage.note}</p>}
     </section>
   );
 }

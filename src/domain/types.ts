@@ -1,4 +1,5 @@
 import type { AcquisitionData } from "./acquisition.ts";
+import type { CommunityUsageData, GameUsage } from "./usage.ts";
 
 /**
  * Domain model of the crafting data. Pure data: no D3, no DOM, no simulation state.
@@ -22,6 +23,8 @@ export type Item = {
   readonly image: string;
   /** Path on the No Man's Sky wiki, e.g. "/wiki/Chromatic_Metal". null when unknown. */
   readonly wikiPath: string | null;
+  /** What the game uses the item for, derived from the game files (see src/domain/usage.ts). */
+  readonly usedFor: readonly GameUsage[];
 };
 
 export type Ingredient = {
@@ -46,6 +49,8 @@ export type GameDataSource = {
   readonly recipes: readonly RecipeSource[];
   /** Where items can be found or collected, keyed by item id (data/acquisition.json). */
   readonly acquisition?: AcquisitionData;
+  /** Community knowledge of what items are good for, keyed by item id (data/usage.json). */
+  readonly usage?: CommunityUsageData;
 };
 
 /** A recipe with its item ids resolved to items, for display. */

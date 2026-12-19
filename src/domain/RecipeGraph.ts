@@ -1,5 +1,6 @@
 import { Acquisition, AcquisitionData } from "./acquisition";
 import { recipeId } from "./ids";
+import { CommunityUsageData, CommunityUsageEntry } from "./usage";
 import { GameDataSource, Item, ItemId, Recipe, ResolvedRecipe } from "./types";
 import { formatIssues, validateGameData } from "./validate";
 
@@ -16,12 +17,14 @@ export class RecipeGraph {
   private readonly producing = new Map<ItemId, Recipe[]>();
   private readonly using = new Map<ItemId, Recipe[]>();
   private readonly acquisitions: AcquisitionData;
+  private readonly usage: CommunityUsageData;
 
   private constructor(data: GameDataSource) {
     this.items = Object.freeze([...data.items]);
     this.recipes = Object.freeze(data.recipes.map((r) => Object.freeze({ ...r, id: recipeId(r) })));
 
     this.acquisitions = data.acquisition ?? {};
+    this.usage = data.usage ?? {};
     this.items.forEach((item) => this.itemsById.set(item.id, item));
     this.recipes.forEach((recipe) => {
       push(this.producing, recipe.output.item, recipe);
@@ -53,6 +56,11 @@ export class RecipeGraph {
   /** Where and how the item can be found or collected, besides crafting and refining. */
   acquisition(id: ItemId): Acquisition | undefined {
     return Object.hasOwn(this.acquisitions, id) ? this.acquisitions[id] : undefined;
+  }
+
+  /** What players use the item for, besides the game usages in item.usedFor. */
+  communityUsage(id: ItemId): CommunityUsageEntry | undefined {
+    return Object.hasOwn(this.usage, id) && !id.startsWith("$") ? this.usage[id] : undefined;
   }
 
   /** Recipes whose output is the item. */

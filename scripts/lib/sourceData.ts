@@ -12,6 +12,9 @@ export const MANUAL_FILES: DataFiles = { items: "data/manual/items.json", recipe
 /** Where items can be found or collected. Hand-curated, never touched by `npm run data:update`. */
 export const ACQUISITION_FILE = "data/acquisition.json";
 
+/** What items are good for, from player knowledge. Hand-curated, never touched by `npm run data:update`. */
+export const USAGE_FILE = "data/usage.json";
+
 /** Which game data version data/items.json and data/recipes.json were generated from. */
 export const SOURCE_FILE = "data/source.json";
 
@@ -22,6 +25,7 @@ export const DATA_FILES = [
   MANUAL_FILES.items,
   MANUAL_FILES.recipes,
   ACQUISITION_FILE,
+  USAGE_FILE,
 ];
 
 /** Item icons, served as-is by Vite from public/. */
@@ -49,10 +53,11 @@ export function mergeData(...sets: GameDataSource[]): GameDataSource {
   };
 }
 
-/** Reads and merges generated, manual and acquisition data. Does not validate: call validateGameData() on the result. */
+/** Reads and merges generated, manual, acquisition and community usage data. Does not validate: call validateGameData() on the result. */
 export function readSourceData(root = process.cwd()): GameDataSource {
   const acquisition = JSON.parse(fs.readFileSync(path.join(root, ACQUISITION_FILE), "utf8"));
-  return { ...mergeData(readDataFiles(GENERATED_FILES, root), readDataFiles(MANUAL_FILES, root)), acquisition };
+  const usage = JSON.parse(fs.readFileSync(path.join(root, USAGE_FILE), "utf8"));
+  return { ...mergeData(readDataFiles(GENERATED_FILES, root), readDataFiles(MANUAL_FILES, root)), acquisition, usage };
 }
 
 /** Returns the items whose icon file is missing from the assets folder. */

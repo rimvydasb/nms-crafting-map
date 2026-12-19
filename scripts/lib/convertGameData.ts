@@ -2,6 +2,7 @@
 // into the map's own format. Pure: no network, no file system, so it can be tested.
 import { itemIdFromName, recipeId } from "../../src/domain/ids";
 import { Ingredient, Item, ItemId, RecipeSource } from "../../src/domain/types";
+import { GameUsage, sortGameUsages } from "../../src/domain/usage";
 
 /** An item as it is in the source JSON files. Only the fields that are used. */
 export type SourceItem = {
@@ -15,6 +16,15 @@ export type SourceItem = {
   readonly DefaultCraftAmount?: number | null;
   readonly CraftAmountMultiplier?: number | null;
   readonly RequiredItems?: readonly { readonly Id: string; readonly Quantity: number }[] | null;
+  /** Present on technology records only. */
+  readonly Teach?: boolean | null;
+  /** Technology: the items that recharge or refuel it. */
+  readonly ChargeBy?: readonly string[] | null;
+  /** Weapon technology: its ammunition item. */
+  readonly AmmoId?: string | null;
+  readonly Consumable?: boolean | null;
+  readonly GoodForSelling?: boolean | null;
+  readonly EggModifierIngredient?: boolean | null;
 };
 
 /** A recipe as it is in the source Recipes.json. Refiner recipes have Category "Refining". */
@@ -22,6 +32,8 @@ export type SourceRecipe = {
   readonly Id: string;
   readonly Category: string;
   readonly Cooking?: boolean;
+  /** E.g. "UI_COOK_BAIT" for the Nutrient Processor recipes that make Creature Pellets. */
+  readonly RecipeType?: string;
   readonly Result: { readonly Id: string; readonly Amount: number };
   readonly Ingredients: readonly { readonly Id: string; readonly Amount: number }[];
 };
@@ -40,6 +52,11 @@ export type Scope = {
   readonly ingredientUses?: boolean;
   /** Names to use instead of the game's name, by game item id: for broken names and for two items with one name. */
   readonly names?: Readonly<Record<string, { readonly name: string; readonly wikiPage?: string }>>;
+  /**
+   * Source files read only to find what items are used for (e.g. Station: space station parts). Their items never
+   * go on the map.
+   */
+  readonly usageFiles?: readonly string[];
 };
 
 export type PreviousItem = Pick<Item, "id" | "image" | "wikiPath">;
@@ -78,6 +95,9 @@ export function convertGameData(
     }
     return !excluded.has(id);
   };
+
+  const usageOnly = new Set(scope.usageFiles ?? []);
+  const mapItems = [...sourceItems.values()].filter(({ file }) => !usageOnly.has(file)).map(({ item }) => item);
 
   const inScope = new Set<string>();
   for (const [id, { file }] of sourceItems) {
@@ -140,11 +160,10 @@ export function convertGameData(
     // On the map so far: the items of the recipes found above. Items in scope but in no recipe are not on it.
     const onMap = new Set(gameRecipes.flatMap((r) => [r.output[0], ...r.inputs.keys()]));
     const missing = new Set<string>();
-    for (const { item } of sourceItems.values()) {
+    for (const item of mapItems) {
       (item.RequiredItems ?? []).forEach((i) => onMap.has(i.Id) || missing.add(i.Id));
     }
-    const users = [...sourceItems.values()]
-      .map(({ item }) => item)
+    const users = mapItems
       .filter(
         (item) => !excluded.has(item.Id) && item.RequiredItems?.some((i) => missing.has(i.Id) && !excluded.has(i.Id)),
       )
@@ -152,6 +171,8 @@ export function convertGameData(
     users.forEach((id) => inScope.add(id));
     addCraftingRecipes(users);
   }
+
+  const usages = gameUsages(sourceItems, sourceRecipes, excluded);
 
   // Items
   const previous = new Map(previousItems.map((p) => [p.id, p]));
@@ -195,6 +216,7 @@ export function convertGameData(
       image,
       wikiPath:
         old && !rename ? old.wikiPath : `/wiki/${encodeURIComponent((rename?.wikiPage ?? name).replace(/ /g, "_"))}`,
+      usedFor: sortGameUsages(usages.get(gameId) ?? []),
     });
   }
 
@@ -226,6 +248,85 @@ export function convertGameData(
     recipes: [...recipes.values()].sort((a, b) => recipeId(a).localeCompare(recipeId(b))),
     warnings,
   };
+}
+
+/** Files whose items are technologies; technology records in other files have a `Teach` field. */
+const TECHNOLOGY_FILES = new Set(["Technology", "Technology Module", "Upgrades", "Constructed Technology", "Exocraft"]);
+/** Files whose items are base, space station or corvette parts. */
+const BUILDING_FILES = new Set(["Buildings", "Station", "Corvette"]);
+/** The game's damaged starship and Multi-Tool slots: their RequiredItems are the repair cost. */
+const DAMAGED_SLOT = /^(SHIP|WEAP)(SLOT|SENT|EASY)_DMG\d+$/;
+const NANITE_CLUSTER = "TECHFRAG";
+const PLANTABLE_SEED = "Plantable Seed";
+
+/**
+ * What each game item is used for, by game id, from every source file (not only the items on the map):
+ * - RequiredItems of another item: repair (damaged slots), technology, building or crafting, by the kind of that item;
+ * - Recipes.json: refining (and nanites when the result is Nanite Cluster), cooking, creature bait (Creature Pellets);
+ * - ChargeBy and AmmoId of technologies: recharge and ammunition;
+ * - the item's group "Plantable Seed": planting;
+ * - the item's own flags Consumable, EggModifierIngredient and GoodForSelling.
+ * Excluded items do not count as users, except damaged slots.
+ */
+export function gameUsages(
+  sourceItems: ReadonlyMap<string, { readonly file: string; readonly item: SourceItem }>,
+  sourceRecipes: readonly SourceRecipe[],
+  excluded: ReadonlySet<string> = new Set(),
+): Map<string, Set<GameUsage>> {
+  const usages = new Map<string, Set<GameUsage>>();
+  const add = (id: string, usage: GameUsage) => {
+    const set = usages.get(id) ?? new Set<GameUsage>();
+    set.add(usage);
+    usages.set(id, set);
+  };
+
+  for (const { file, item } of sourceItems.values()) {
+    const repair = DAMAGED_SLOT.test(item.Id);
+    if (excluded.has(item.Id) && !repair) {
+      continue;
+    }
+    const isTech = TECHNOLOGY_FILES.has(file) || item.Teach != null;
+    const use: GameUsage = repair
+      ? "repair"
+      : isTech
+        ? "technology"
+        : BUILDING_FILES.has(file)
+          ? "building"
+          : "crafting";
+    (item.RequiredItems ?? []).forEach((i) => add(i.Id, use));
+    (item.ChargeBy ?? []).forEach((id) => add(id, "recharge"));
+    if (item.AmmoId) {
+      add(item.AmmoId, "ammunition");
+    }
+    if (item.Group === PLANTABLE_SEED) {
+      add(item.Id, "planting");
+    }
+    if (item.Consumable) {
+      add(item.Id, "consumable");
+    }
+    if (item.EggModifierIngredient) {
+      add(item.Id, "egg-modifier");
+    }
+    if (item.GoodForSelling) {
+      add(item.Id, "selling");
+    }
+  }
+
+  for (const r of sourceRecipes) {
+    if (excluded.has(r.Result.Id)) {
+      continue;
+    }
+    const uses: GameUsage[] =
+      r.Category === "Refining" && !r.Cooking
+        ? r.Result.Id === NANITE_CLUSTER
+          ? ["refining", "nanites"]
+          : ["refining"]
+        : r.RecipeType === "UI_COOK_BAIT"
+          ? ["creature-bait"]
+          : ["cooking"];
+    r.Ingredients.forEach((i) => uses.forEach((u) => add(i.Id, u)));
+  }
+  return usages;
 }
 
 function positive(n: number | null | undefined): number {

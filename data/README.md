@@ -12,6 +12,7 @@ comes from, what the last update changed, and how to update it again after a new
 | `scope.json`                               | Which game items and recipes go on the map                                 | You, or the agent                                |
 | `manual/items.json`, `manual/recipes.json` | Items and recipes that the game data does not have                         | You, or the agent                                |
 | `acquisition.json`                         | Where and how each item is found: star systems, worlds, method, note       | You, or the agent                                |
+| `usage.json`                               | What items are good for, from player knowledge (community usages)          | You, or the agent                                |
 | `archive/`                                 | Old CSV files from before the move to JSON, for reference only             | Nobody                                           |
 
 The data is extracted from the game files, not from the wiki. The [NMSE](https://github.com/vectorcmdr/NMSE)
@@ -165,6 +166,44 @@ Ask Claude Code to "update the game data". It follows
    ```sh
    npm run data:check
    ```
+
+## What items are used for (`usedFor` and `usage.json`)
+
+Each item in `items.json` has `usedFor`: the usages that the game data defines. `npm run data:update` derives them
+from every source file, also from items that are not on the map (base parts, technologies, damaged slots). The
+item panel shows them under "What it's for". The vocabulary is `GAME_USAGES` in `src/domain/usage.ts`.
+
+| Usage           | Where it comes from in the game data                                                          |
+| --------------- | --------------------------------------------------------------------------------------------- |
+| `crafting`      | `RequiredItems` of a product, curiosity, food or other non-technology item                    |
+| `technology`    | `RequiredItems` of a technology or upgrade (the technology files, or an item with `Teach`)    |
+| `building`      | `RequiredItems` of a base part (`Buildings`), space station part (`Station`) or corvette part |
+| `repair`        | `RequiredItems` of a damaged starship or Multi-Tool slot (`SHIPSLOT_DMG*`, `WEAPSLOT_DMG*`…)  |
+| `refining`      | Ingredient of a refiner recipe in `Recipes.json`                                              |
+| `nanites`       | Ingredient of a refiner recipe that makes Nanite Cluster (`TECHFRAG`)                         |
+| `cooking`       | Ingredient of a Nutrient Processor recipe                                                     |
+| `creature-bait` | Ingredient of a `UI_COOK_BAIT` recipe (they make Creature Pellets)                            |
+| `planting`      | The item's group is "Plantable Seed"                                                          |
+| `recharge`      | Listed in a technology's `ChargeBy`                                                           |
+| `ammunition`    | A technology's `AmmoId`                                                                       |
+| `consumable`    | The item's `Consumable` flag                                                                  |
+| `egg-modifier`  | The item's `EggModifierIngredient` flag                                                       |
+| `selling`       | The item's `GoodForSelling` flag                                                              |
+
+`Station` is read only for these usages (`usageFiles` in `scope.json`): its items never go on the map.
+
+Checked and not used:
+
+- The items' own `Usages` field (`HasUsedToCraft` and others) is not reliable. For example, seeds and the Save
+  Point have `HasUsedToCraft`, but no recipe uses them.
+- `TradeCategory: SpecialShop` says where an item is bought, not what it is for.
+- `Egg Modifiers.json.tbc` is unfinished upstream (24 items, against 116 with the `EggModifierIngredient` flag).
+- No table links items to missions, settlements, NPC gifts or fishing bait. `Rewards.json` and
+  `Settlement Perks.json` have no item costs.
+
+`usage.json` holds what the game files cannot say, keyed by item id: `uses` from `COMMUNITY_USAGES`
+(`money-route`, `early-game`, `keep-stocked`, `sell-only`, `do-not-sell`, `expedition`) and an optional `note`. The
+panel shows these with a dashed border, marked as player knowledge. `npm test` checks the ids and values.
 
 ## Where items are found (`acquisition.json`)
 

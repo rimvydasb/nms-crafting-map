@@ -6,7 +6,8 @@
     "type": "Starship Shield Upgrade",
     "value": null,
     "image": "ablative_armour.png",
-    "wikiPath": "/wiki/Ablative_Armour"
+    "wikiPath": "/wiki/Ablative_Armour",
+    "usedFor": []
   },
   {
     "id": "acid",
@@ -15,7 +16,12 @@
     "type": "Advanced Agricultural Product",
     "value": 188000,
     "image": "acid.png",
-    "wikiPath": "/wiki/Acid"
+    "wikiPath": "/wiki/Acid",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "egg-modifier"
+    ]
   },
   {
     "id": "activated_cadmium",
@@ -24,7 +30,12 @@
     "type": "Refined Stellar Metal: Red",
     "value": 111,
     "image": "activated_cadmium.png",
-    "wikiPath": "/wiki/Activated_Cadmium"
+    "wikiPath": "/wiki/Activated_Cadmium",
+    "usedFor": [
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "activated_copper",
@@ -33,7 +44,13 @@
     "type": "Refined Stellar Metal: Yellow",
     "value": 75,
     "image": "activated_copper.png",
-    "wikiPath": "/wiki/Activated_Copper"
+    "wikiPath": "/wiki/Activated_Copper",
+    "usedFor": [
+      "refining",
+      "repair",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "activated_emeril",
@@ -42,7 +59,12 @@
     "type": "Refined Stellar Metal: Green",
     "value": 134,
     "image": "activated_emeril.png",
-    "wikiPath": "/wiki/Activated_Emeril"
+    "wikiPath": "/wiki/Activated_Emeril",
+    "usedFor": [
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "activated_indium",
@@ -51,7 +73,12 @@
     "type": "Refined Stellar Metal: Blue",
     "value": 165,
     "image": "activated_indium.png",
-    "wikiPath": "/wiki/Activated_Indium"
+    "wikiPath": "/wiki/Activated_Indium",
+    "usedFor": [
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "activated_quartzite",
@@ -60,7 +87,13 @@
     "type": "Refined Stellar Metal: Purple",
     "value": 165,
     "image": "activated_quartzite.png",
-    "wikiPath": "/wiki/Activated_Quartzite"
+    "wikiPath": "/wiki/Activated_Quartzite",
+    "usedFor": [
+      "technology",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "advanced_mining_laser",
@@ -69,7 +102,8 @@
     "type": "Mining Beam Companion Unit",
     "value": null,
     "image": "advanced_mining_laser.png",
-    "wikiPath": "/wiki/Advanced_Mining_Laser"
+    "wikiPath": "/wiki/Advanced_Mining_Laser",
+    "usedFor": []
   },
   {
     "id": "advanced_translator",
@@ -78,7 +112,8 @@
     "type": "Automatic Language Parser",
     "value": null,
     "image": "advanced_translator.png",
-    "wikiPath": "/wiki/Advanced_Translator"
+    "wikiPath": "/wiki/Advanced_Translator",
+    "usedFor": []
   },
   {
     "id": "aeron_drive",
@@ -87,7 +122,8 @@
     "type": "Corvette Main Engine",
     "value": 1400000,
     "image": "aeron_drive.png",
-    "wikiPath": "/wiki/Aeron_Drive"
+    "wikiPath": "/wiki/Aeron_Drive",
+    "usedFor": []
   },
   {
     "id": "air_filtration_unit",
@@ -96,7 +132,8 @@
     "type": "Exocraft Hazard Protection Unit",
     "value": null,
     "image": "air_filtration_unit.png",
-    "wikiPath": "/wiki/Air_Filtration_Unit"
+    "wikiPath": "/wiki/Air_Filtration_Unit",
+    "usedFor": []
   },
   {
     "id": "albumen_pearl_orb",
@@ -105,7 +142,8 @@
     "type": "Orb Plant",
     "value": 3,
     "image": "albumen_pearl_orb.png",
-    "wikiPath": "/wiki/Albumen_Pearl_Orb"
+    "wikiPath": "/wiki/Albumen_Pearl_Orb",
+    "usedFor": []
   },
   {
     "id": "amino_chamber",
@@ -114,7 +152,12 @@
     "type": "Crafted Technology Component",
     "value": 12300,
     "image": "amino_chamber.png",
-    "wikiPath": "/wiki/Amino_Chamber"
+    "wikiPath": "/wiki/Amino_Chamber",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building"
+    ]
   },
   {
     "id": "ammonia",
@@ -123,7 +166,14 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "ammonia.png",
-    "wikiPath": "/wiki/Ammonia"
+    "wikiPath": "/wiki/Ammonia",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "amplified_cartridges",
@@ -132,7 +182,8 @@
     "type": "Pulse Spitter Upgrade",
     "value": null,
     "image": "amplified_cartridges.png",
-    "wikiPath": "/wiki/Amplified_Cartridges"
+    "wikiPath": "/wiki/Amplified_Cartridges",
+    "usedFor": []
   },
   {
     "id": "ancestral_memories",
@@ -141,7 +192,10 @@
     "type": "Recessive Creature Genes",
     "value": 1616,
     "image": "ancestral_memories.png",
-    "wikiPath": "/wiki/Ancestral_Memories"
+    "wikiPath": "/wiki/Ancestral_Memories",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "ancient_key",
@@ -150,7 +204,11 @@
     "type": "Timeless Artifact",
     "value": 1000,
     "image": "ancient_key.png",
-    "wikiPath": "/wiki/Ancient_Key"
+    "wikiPath": "/wiki/Ancient_Key",
+    "usedFor": [
+      "technology",
+      "consumable"
+    ]
   },
   {
     "id": "ancient_lock",
@@ -159,7 +217,8 @@
     "type": "Heavy Locking Mechanism",
     "value": null,
     "image": "ancient_lock.png",
-    "wikiPath": "/wiki/Ancient_Lock"
+    "wikiPath": "/wiki/Ancient_Lock",
+    "usedFor": []
   },
   {
     "id": "anti_gravity_well",
@@ -168,7 +227,8 @@
     "type": "Aeron Sub-Orbital Engine",
     "value": null,
     "image": "anti_gravity_well.png",
-    "wikiPath": "/wiki/Anti-gravity_Well"
+    "wikiPath": "/wiki/Anti-gravity_Well",
+    "usedFor": []
   },
   {
     "id": "antimatter",
@@ -177,7 +237,14 @@
     "type": "Crafted Technology Component",
     "value": 5233,
     "image": "antimatter.png",
-    "wikiPath": "/wiki/Antimatter"
+    "wikiPath": "/wiki/Antimatter",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "antimatter_housing",
@@ -186,7 +253,11 @@
     "type": "Crafted Technology Component",
     "value": 6500,
     "image": "antimatter_housing.png",
-    "wikiPath": "/wiki/Antimatter_Housing"
+    "wikiPath": "/wiki/Antimatter_Housing",
+    "usedFor": [
+      "crafting",
+      "technology"
+    ]
   },
   {
     "id": "archive_bypass_implant",
@@ -195,7 +266,8 @@
     "type": "Subcutaneous Access Circuit",
     "value": null,
     "image": "archive_bypass_implant.png",
-    "wikiPath": "/wiki/Archive_Bypass_Implant"
+    "wikiPath": "/wiki/Archive_Bypass_Implant",
+    "usedFor": []
   },
   {
     "id": "aronium",
@@ -204,7 +276,12 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "aronium.png",
-    "wikiPath": "/wiki/Aronium"
+    "wikiPath": "/wiki/Aronium",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "atlantid_reactor",
@@ -213,7 +290,10 @@
     "type": "Salvaged Autophage Component",
     "value": 16000,
     "image": "atlantid_reactor.png",
-    "wikiPath": "/wiki/Atlantid_Reactor"
+    "wikiPath": "/wiki/Atlantid_Reactor",
+    "usedFor": [
+      "egg-modifier"
+    ]
   },
   {
     "id": "atlantideum",
@@ -222,7 +302,16 @@
     "type": "Disharmonic Metal",
     "value": 138,
     "image": "atlantideum.png",
-    "wikiPath": "/wiki/Atlantideum"
+    "wikiPath": "/wiki/Atlantideum",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "atlantideum_chamber",
@@ -231,7 +320,8 @@
     "type": "Voltaic Component",
     "value": 646,
     "image": "atlantideum_chamber.png",
-    "wikiPath": "/wiki/Atlantideum_Chamber"
+    "wikiPath": "/wiki/Atlantideum_Chamber",
+    "usedFor": []
   },
   {
     "id": "atmospheric_control_unit",
@@ -240,7 +330,8 @@
     "type": "Freighter Life Support Module",
     "value": null,
     "image": "atmospheric_control_unit.png",
-    "wikiPath": "/wiki/Atmospheric_Control_Unit"
+    "wikiPath": "/wiki/Atmospheric_Control_Unit",
+    "usedFor": []
   },
   {
     "id": "barrel_ioniser",
@@ -249,7 +340,8 @@
     "type": "Boltcaster Upgrade",
     "value": null,
     "image": "barrel_ioniser.png",
-    "wikiPath": "/wiki/Barrel_Ioniser"
+    "wikiPath": "/wiki/Barrel_Ioniser",
+    "usedFor": []
   },
   {
     "id": "basalt",
@@ -258,7 +350,11 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "basalt.png",
-    "wikiPath": "/wiki/Basalt"
+    "wikiPath": "/wiki/Basalt",
+    "usedFor": [
+      "technology",
+      "egg-modifier"
+    ]
   },
   {
     "id": "blaze_javelin",
@@ -267,7 +363,8 @@
     "type": "Energy Beam Weapon",
     "value": null,
     "image": "blaze_javelin.png",
-    "wikiPath": "/wiki/Blaze_Javelin"
+    "wikiPath": "/wiki/Blaze_Javelin",
+    "usedFor": []
   },
   {
     "id": "boltcaster_ricochet_module",
@@ -276,7 +373,8 @@
     "type": "Boltcaster Upgrade",
     "value": null,
     "image": "boltcaster_ricochet_module.png",
-    "wikiPath": "/wiki/Boltcaster_Ricochet_Module"
+    "wikiPath": "/wiki/Boltcaster_Ricochet_Module",
+    "usedFor": []
   },
   {
     "id": "cactus_flesh",
@@ -285,7 +383,14 @@
     "type": "Harvested Agricultural Substance",
     "value": 28,
     "image": "cactus_flesh.png",
-    "wikiPath": "/wiki/Cactus_Flesh"
+    "wikiPath": "/wiki/Cactus_Flesh",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "cadmium",
@@ -294,7 +399,15 @@
     "type": "Refined Stellar Metal: Red",
     "value": 83,
     "image": "cadmium.png",
-    "wikiPath": "/wiki/Cadmium"
+    "wikiPath": "/wiki/Cadmium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "cadmium_drive",
@@ -303,7 +416,8 @@
     "type": "Hyperdrive Upgrade: Red Systems",
     "value": null,
     "image": "cadmium_drive.png",
-    "wikiPath": "/wiki/Cadmium_Drive"
+    "wikiPath": "/wiki/Cadmium_Drive",
+    "usedFor": []
   },
   {
     "id": "captured_nanode",
@@ -312,7 +426,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "captured_nanode.png",
-    "wikiPath": "/wiki/Captured_Nanode"
+    "wikiPath": "/wiki/Captured_Nanode",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "carbon",
@@ -321,7 +439,17 @@
     "type": "Unrefined Organic Element",
     "value": 12,
     "image": "carbon.png",
-    "wikiPath": "/wiki/Carbon"
+    "wikiPath": "/wiki/Carbon",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "carbon_nanotubes",
@@ -330,7 +458,15 @@
     "type": "Crafted Technology Component",
     "value": 500,
     "image": "carbon_nanotubes.png",
-    "wikiPath": "/wiki/Carbon_Nanotubes"
+    "wikiPath": "/wiki/Carbon_Nanotubes",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "creature-bait",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "cargo_scan_deflector",
@@ -339,7 +475,8 @@
     "type": "Anti-Probe Countermeasures",
     "value": null,
     "image": "cargo_scan_deflector.png",
-    "wikiPath": "/wiki/Cargo_Scan_Deflector"
+    "wikiPath": "/wiki/Cargo_Scan_Deflector",
+    "usedFor": []
   },
   {
     "id": "chlorine",
@@ -348,7 +485,14 @@
     "type": "Processed Aquatic Mineral",
     "value": 205,
     "image": "chlorine.png",
-    "wikiPath": "/wiki/Chlorine"
+    "wikiPath": "/wiki/Chlorine",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "chromatic_metal",
@@ -357,7 +501,17 @@
     "type": "Highly Refined Stellar Metal",
     "value": 88,
     "image": "chromatic_metal.png",
-    "wikiPath": "/wiki/Chromatic_Metal"
+    "wikiPath": "/wiki/Chromatic_Metal",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "cooking",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "circuit_board",
@@ -366,7 +520,11 @@
     "type": "Advanced Agricultural Product",
     "value": 916250,
     "image": "circuit_board.png",
-    "wikiPath": "/wiki/Circuit_Board"
+    "wikiPath": "/wiki/Circuit_Board",
+    "usedFor": [
+      "crafting",
+      "selling"
+    ]
   },
   {
     "id": "classic_chair",
@@ -375,7 +533,8 @@
     "type": "Furniture",
     "value": 800,
     "image": "classic_chair.png",
-    "wikiPath": "/wiki/Classic_Chair"
+    "wikiPath": "/wiki/Classic_Chair",
+    "usedFor": []
   },
   {
     "id": "cloaking_device",
@@ -384,7 +543,8 @@
     "type": "Active Camouflage Unit",
     "value": null,
     "image": "cloaking_device.png",
-    "wikiPath": "/wiki/Cloaking_Device"
+    "wikiPath": "/wiki/Cloaking_Device",
+    "usedFor": []
   },
   {
     "id": "cobalt",
@@ -393,7 +553,14 @@
     "type": "Subterranean Mineral",
     "value": 76,
     "image": "cobalt.png",
-    "wikiPath": "/wiki/Cobalt"
+    "wikiPath": "/wiki/Cobalt",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "combat_scope",
@@ -402,7 +569,8 @@
     "type": "Weapon Precision Enhancement",
     "value": null,
     "image": "combat_scope.png",
-    "wikiPath": "/wiki/Combat_Scope"
+    "wikiPath": "/wiki/Combat_Scope",
+    "usedFor": []
   },
   {
     "id": "comet_dust",
@@ -411,7 +579,11 @@
     "type": "Condensate Powder",
     "value": 190,
     "image": "comet_dust.png",
-    "wikiPath": "/wiki/Comet_Dust"
+    "wikiPath": "/wiki/Comet_Dust",
+    "usedFor": [
+      "building",
+      "refining"
+    ]
   },
   {
     "id": "condensed_carbon",
@@ -420,7 +592,17 @@
     "type": "Refined Organic Element",
     "value": 24,
     "image": "condensed_carbon.png",
-    "wikiPath": "/wiki/Condensed_Carbon"
+    "wikiPath": "/wiki/Condensed_Carbon",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "cooking",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "condensed_stellar_ice",
@@ -429,7 +611,11 @@
     "type": "Valuable Comet Fragment",
     "value": 13000,
     "image": "condensed_stellar_ice.png",
-    "wikiPath": "/wiki/Condensed_Stellar_Ice"
+    "wikiPath": "/wiki/Condensed_Stellar_Ice",
+    "usedFor": [
+      "building",
+      "egg-modifier"
+    ]
   },
   {
     "id": "conflict_scanner",
@@ -438,7 +624,8 @@
     "type": "Long-range Sensor Technology",
     "value": null,
     "image": "conflict_scanner.png",
-    "wikiPath": "/wiki/Conflict_Scanner"
+    "wikiPath": "/wiki/Conflict_Scanner",
+    "usedFor": []
   },
   {
     "id": "consciousness_bridge",
@@ -447,7 +634,8 @@
     "type": "Reactivated Neural Ladder",
     "value": 1616,
     "image": "consciousness_bridge.png",
-    "wikiPath": "/wiki/Consciousness_Bridge"
+    "wikiPath": "/wiki/Consciousness_Bridge",
+    "usedFor": []
   },
   {
     "id": "construct_limbs",
@@ -456,7 +644,8 @@
     "type": "Salvaged Autophage Component",
     "value": 4000,
     "image": "construct_limbs.png",
-    "wikiPath": "/wiki/Construct_Limbs"
+    "wikiPath": "/wiki/Construct_Limbs",
+    "usedFor": []
   },
   {
     "id": "convergence_cube",
@@ -465,7 +654,10 @@
     "type": "Trade commodity",
     "value": 13063,
     "image": "convergence_cube.png",
-    "wikiPath": "/wiki/Convergence_Cube"
+    "wikiPath": "/wiki/Convergence_Cube",
+    "usedFor": [
+      "technology"
+    ]
   },
   {
     "id": "copper",
@@ -474,7 +666,15 @@
     "type": "Refined Stellar Metal: Yellow",
     "value": 41,
     "image": "copper.png",
-    "wikiPath": "/wiki/Copper"
+    "wikiPath": "/wiki/Copper",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "corrupted_ichor",
@@ -483,7 +683,12 @@
     "type": "Corrosive Biofluid",
     "value": 1616,
     "image": "corrupted_ichor.png",
-    "wikiPath": "/wiki/Corrupted_Ichor"
+    "wikiPath": "/wiki/Corrupted_Ichor",
+    "usedFor": [
+      "technology",
+      "refining",
+      "nanites"
+    ]
   },
   {
     "id": "counterfeit_circuits",
@@ -492,7 +697,11 @@
     "type": "Smuggled Goods",
     "value": 68000,
     "image": "counterfeit_circuits.png",
-    "wikiPath": "/wiki/Counterfeit_Circuits"
+    "wikiPath": "/wiki/Counterfeit_Circuits",
+    "usedFor": [
+      "technology",
+      "selling"
+    ]
   },
   {
     "id": "creature_pellets",
@@ -501,7 +710,12 @@
     "type": "Compressed Nutrients",
     "value": 20,
     "image": "creature_pellets.png",
-    "wikiPath": "/wiki/Creature_Pellets"
+    "wikiPath": "/wiki/Creature_Pellets",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "crimson_core",
@@ -510,7 +724,8 @@
     "type": "Interstellar Atlas Propulsion",
     "value": null,
     "image": "crimson_core.png",
-    "wikiPath": "/wiki/Crimson_Core"
+    "wikiPath": "/wiki/Crimson_Core",
+    "usedFor": []
   },
   {
     "id": "cryo_pump",
@@ -519,7 +734,10 @@
     "type": "Manufactured Gas Product",
     "value": 1500000,
     "image": "cryo-pump.png",
-    "wikiPath": "/wiki/Cryo-Pump"
+    "wikiPath": "/wiki/Cryo-Pump",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "cryogenic_chamber",
@@ -528,7 +746,10 @@
     "type": "Advanced Crafted Product",
     "value": 3800000,
     "image": "cryogenic_chamber.png",
-    "wikiPath": "/wiki/Cryogenic_Chamber"
+    "wikiPath": "/wiki/Cryogenic_Chamber",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "crystal_sulphide",
@@ -537,7 +758,15 @@
     "type": "Compressed Mineral",
     "value": 7800,
     "image": "crystal_sulphide.png",
-    "wikiPath": "/wiki/Crystal_Sulphide"
+    "wikiPath": "/wiki/Crystal_Sulphide",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "crystallised_heart",
@@ -546,7 +775,14 @@
     "type": "Corrupted Aeronic Core",
     "value": 37000,
     "image": "crystallised_heart.png",
-    "wikiPath": "/wiki/Crystallised_Heart"
+    "wikiPath": "/wiki/Crystallised_Heart",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "repair",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "crystallised_helium",
@@ -555,7 +791,13 @@
     "type": "Localised Earth Element",
     "value": 82,
     "image": "crystallised_helium.png",
-    "wikiPath": "/wiki/Crystallised_Helium"
+    "wikiPath": "/wiki/Crystallised_Helium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "cursed_dust",
@@ -564,7 +806,11 @@
     "type": "Ashes of Despair",
     "value": 959,
     "image": "cursed_dust.png",
-    "wikiPath": "/wiki/Cursed_Dust"
+    "wikiPath": "/wiki/Cursed_Dust",
+    "usedFor": [
+      "technology",
+      "refining"
+    ]
   },
   {
     "id": "cyclops_scope",
@@ -573,7 +819,8 @@
     "type": "Exocraft Survey Device",
     "value": null,
     "image": "cyclops_scope.png",
-    "wikiPath": "/wiki/Cyclops_Scope"
+    "wikiPath": "/wiki/Cyclops_Scope",
+    "usedFor": []
   },
   {
     "id": "cyclotron_ballista",
@@ -582,7 +829,8 @@
     "type": "Anti-Electronics Starship Weapon",
     "value": null,
     "image": "cyclotron_ballista.png",
-    "wikiPath": "/wiki/Cyclotron_Ballista"
+    "wikiPath": "/wiki/Cyclotron_Ballista",
+    "usedFor": []
   },
   {
     "id": "cyto_phosphate",
@@ -591,7 +839,14 @@
     "type": "Organic Compound",
     "value": 201,
     "image": "cyto-phosphate.png",
-    "wikiPath": "/wiki/Cyto-Phosphate"
+    "wikiPath": "/wiki/Cyto-Phosphate",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "daedalus_engine",
@@ -600,7 +855,8 @@
     "type": "Minotaur Power Unit",
     "value": null,
     "image": "daedalus_engine.png",
-    "wikiPath": "/wiki/Daedalus_Engine"
+    "wikiPath": "/wiki/Daedalus_Engine",
+    "usedFor": []
   },
   {
     "id": "dark_matter",
@@ -609,7 +865,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "dark_matter.png",
-    "wikiPath": "/wiki/Dark_Matter"
+    "wikiPath": "/wiki/Dark_Matter",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "dawn_s_end",
@@ -618,7 +878,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "dawn_s_end.png",
-    "wikiPath": "/wiki/Dawn's_End"
+    "wikiPath": "/wiki/Dawn's_End",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "deep_space_base_computer",
@@ -627,7 +891,8 @@
     "type": "Orbital Platform Evaluation Device",
     "value": 5,
     "image": "deep_space_base_computer.png",
-    "wikiPath": "/wiki/Deep-space_Base_Computer"
+    "wikiPath": "/wiki/Deep-space_Base_Computer",
+    "usedFor": []
   },
   {
     "id": "deep_space_lure",
@@ -636,7 +901,10 @@
     "type": "Anomaly Attraction Device",
     "value": 3200,
     "image": "deep_space_lure.png",
-    "wikiPath": "/wiki/Deep-space_Lure"
+    "wikiPath": "/wiki/Deep-space_Lure",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "deuterium",
@@ -645,7 +913,12 @@
     "type": "High Energy Substance",
     "value": 34,
     "image": "deuterium.png",
-    "wikiPath": "/wiki/Deuterium"
+    "wikiPath": "/wiki/Deuterium",
+    "usedFor": [
+      "technology",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "di_hydrogen",
@@ -654,7 +927,16 @@
     "type": "High Energy Substance",
     "value": 34,
     "image": "di-hydrogen.png",
-    "wikiPath": "/wiki/Di-hydrogen"
+    "wikiPath": "/wiki/Di-hydrogen",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "di_hydrogen_jelly",
@@ -663,7 +945,14 @@
     "type": "Portable Life Support Power",
     "value": 200,
     "image": "di-hydrogen_jelly.png",
-    "wikiPath": "/wiki/Di-hydrogen_Jelly"
+    "wikiPath": "/wiki/Di-hydrogen_Jelly",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "dioxite",
@@ -672,7 +961,15 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "dioxite.png",
-    "wikiPath": "/wiki/Dioxite"
+    "wikiPath": "/wiki/Dioxite",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "dirty_bronze",
@@ -681,7 +978,12 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "dirty_bronze.png",
-    "wikiPath": "/wiki/Dirty_Bronze"
+    "wikiPath": "/wiki/Dirty_Bronze",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "drained_power_core",
@@ -690,7 +992,8 @@
     "type": "Incomplete Sentinel Salvage",
     "value": null,
     "image": "drained_power_core.png",
-    "wikiPath": "/wiki/Drained_Power_Core"
+    "wikiPath": "/wiki/Drained_Power_Core",
+    "usedFor": []
   },
   {
     "id": "drift_suspension",
@@ -699,7 +1002,8 @@
     "type": "Exocraft Handling Modification",
     "value": null,
     "image": "drift_suspension.png",
-    "wikiPath": "/wiki/Drift_Suspension"
+    "wikiPath": "/wiki/Drift_Suspension",
+    "usedFor": []
   },
   {
     "id": "dyson_pump",
@@ -708,7 +1012,8 @@
     "type": "Starship Cyclotron Upgrade",
     "value": null,
     "image": "dyson_pump.png",
-    "wikiPath": "/wiki/Dyson_Pump"
+    "wikiPath": "/wiki/Dyson_Pump",
+    "usedFor": []
   },
   {
     "id": "echinocactus",
@@ -717,7 +1022,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "echinocactus.png",
-    "wikiPath": "/wiki/Echinocactus"
+    "wikiPath": "/wiki/Echinocactus",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "echo_seed",
@@ -726,7 +1034,11 @@
     "type": "Crystalline Sentience Cage",
     "value": 1000,
     "image": "echo_seed.png",
-    "wikiPath": "/wiki/Echo_Seed"
+    "wikiPath": "/wiki/Echo_Seed",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "economy_scanner",
@@ -735,7 +1047,8 @@
     "type": "Long-range Sensor Technology",
     "value": null,
     "image": "economy_scanner.png",
-    "wikiPath": "/wiki/Economy_Scanner"
+    "wikiPath": "/wiki/Economy_Scanner",
+    "usedFor": []
   },
   {
     "id": "efficient_thrusters",
@@ -744,7 +1057,8 @@
     "type": "Starship Launch System Upgrade",
     "value": null,
     "image": "efficient_thrusters.png",
-    "wikiPath": "/wiki/Efficient_Thrusters"
+    "wikiPath": "/wiki/Efficient_Thrusters",
+    "usedFor": []
   },
   {
     "id": "elixir_of_blood",
@@ -753,7 +1067,10 @@
     "type": "Otherworldly Concoction",
     "value": 1000,
     "image": "elixir_of_blood.png",
-    "wikiPath": "/wiki/Elixir_of_Blood"
+    "wikiPath": "/wiki/Elixir_of_Blood",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "elixir_of_glass",
@@ -762,7 +1079,11 @@
     "type": "Otherworldly Concoction",
     "value": 1000,
     "image": "elixir_of_glass.png",
-    "wikiPath": "/wiki/Elixir_of_Glass"
+    "wikiPath": "/wiki/Elixir_of_Glass",
+    "usedFor": [
+      "recharge",
+      "consumable"
+    ]
   },
   {
     "id": "emeril",
@@ -771,7 +1092,14 @@
     "type": "Refined Stellar Metal: Green",
     "value": 114,
     "image": "emeril.png",
-    "wikiPath": "/wiki/Emeril"
+    "wikiPath": "/wiki/Emeril",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "emeril_drive",
@@ -780,7 +1108,8 @@
     "type": "Hyperdrive Upgrade: Green Systems",
     "value": null,
     "image": "emeril_drive.png",
-    "wikiPath": "/wiki/Emeril_Drive"
+    "wikiPath": "/wiki/Emeril_Drive",
+    "usedFor": []
   },
   {
     "id": "englobed_shade",
@@ -789,7 +1118,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "englobed_shade.png",
-    "wikiPath": "/wiki/Englobed_Shade"
+    "wikiPath": "/wiki/Englobed_Shade",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "enriched_carbon",
@@ -798,7 +1131,12 @@
     "type": "Enhanced Gas Product",
     "value": 50000,
     "image": "enriched_carbon.png",
-    "wikiPath": "/wiki/Enriched_Carbon"
+    "wikiPath": "/wiki/Enriched_Carbon",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "environment_control_unit",
@@ -807,7 +1145,8 @@
     "type": "Exocraft Hazard Protection Unit",
     "value": null,
     "image": "environment_control_unit.png",
-    "wikiPath": "/wiki/Environment_Control_Unit"
+    "wikiPath": "/wiki/Environment_Control_Unit",
+    "usedFor": []
   },
   {
     "id": "explosive_drones",
@@ -816,7 +1155,10 @@
     "type": "Consumable Frigate Upgrade",
     "value": 75000,
     "image": "explosive_drones.png",
-    "wikiPath": "/wiki/Explosive_Drones"
+    "wikiPath": "/wiki/Explosive_Drones",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "faecium",
@@ -825,7 +1167,17 @@
     "type": "Harvested Agricultural Substance",
     "value": 30,
     "image": "faecium.png",
-    "wikiPath": "/wiki/Faecium"
+    "wikiPath": "/wiki/Faecium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "ferrite_dust",
@@ -834,7 +1186,15 @@
     "type": "Metallic Mineral Extract",
     "value": 14,
     "image": "ferrite_dust.png",
-    "wikiPath": "/wiki/Ferrite_Dust"
+    "wikiPath": "/wiki/Ferrite_Dust",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "flesh_rope",
@@ -843,7 +1203,14 @@
     "type": "Intestinal Fragment",
     "value": 16016,
     "image": "flesh_rope.png",
-    "wikiPath": "/wiki/Flesh_Rope"
+    "wikiPath": "/wiki/Flesh_Rope",
+    "usedFor": [
+      "refining",
+      "nanites",
+      "cooking",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "fourier_de_limiter",
@@ -852,7 +1219,8 @@
     "type": "Phase Beam Upgrade",
     "value": null,
     "image": "fourier_de_limiter.png",
-    "wikiPath": "/wiki/Fourier_De-limiter"
+    "wikiPath": "/wiki/Fourier_De-limiter",
+    "usedFor": []
   },
   {
     "id": "fragment_supercharger",
@@ -861,7 +1229,8 @@
     "type": "Starship Positron Ejector Upgrade",
     "value": null,
     "image": "fragment_supercharger.png",
-    "wikiPath": "/wiki/Fragment_Supercharger"
+    "wikiPath": "/wiki/Fragment_Supercharger",
+    "usedFor": []
   },
   {
     "id": "fragmented_qualia",
@@ -870,7 +1239,10 @@
     "type": "Soul Fragment",
     "value": 16,
     "image": "fragmented_qualia.png",
-    "wikiPath": "/wiki/Fragmented_Qualia"
+    "wikiPath": "/wiki/Fragmented_Qualia",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "frameshift_catapult",
@@ -879,7 +1251,8 @@
     "type": "Illegally Modified Warp Drive",
     "value": null,
     "image": "frameshift_catapult.png",
-    "wikiPath": "/wiki/Frameshift_Catapult"
+    "wikiPath": "/wiki/Frameshift_Catapult",
+    "usedFor": []
   },
   {
     "id": "frigate_fuel_100_tonnes",
@@ -888,7 +1261,10 @@
     "type": "Stabilised Di-hydrogen Fuel",
     "value": 40000,
     "image": "frigate_fuel_100_tonnes.png",
-    "wikiPath": "/wiki/Frigate_Fuel_(100_Tonnes)"
+    "wikiPath": "/wiki/Frigate_Fuel_(100_Tonnes)",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "frigate_fuel_200_tonnes",
@@ -897,7 +1273,10 @@
     "type": "Stabilised Di-hydrogen Fuel",
     "value": 80000,
     "image": "frigate_fuel_200_tonnes.png",
-    "wikiPath": "/wiki/Frigate_Fuel_(200_Tonnes)"
+    "wikiPath": "/wiki/Frigate_Fuel_(200_Tonnes)",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "frigate_fuel_50_tonnes",
@@ -906,7 +1285,10 @@
     "type": "Stabilised Di-hydrogen Fuel",
     "value": 20000,
     "image": "frigate_fuel_50_tonnes.png",
-    "wikiPath": "/wiki/Frigate_Fuel_(50_Tonnes)"
+    "wikiPath": "/wiki/Frigate_Fuel_(50_Tonnes)",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "frost_crystal",
@@ -915,7 +1297,15 @@
     "type": "Harvested Agricultural Substance",
     "value": 12,
     "image": "frost_crystal.png",
-    "wikiPath": "/wiki/Frost_Crystal"
+    "wikiPath": "/wiki/Frost_Crystal",
+    "usedFor": [
+      "crafting",
+      "building",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "frostwort",
@@ -924,7 +1314,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "frostwort.png",
-    "wikiPath": "/wiki/Frostwort"
+    "wikiPath": "/wiki/Frostwort",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "fuel_oxidiser",
@@ -933,7 +1326,10 @@
     "type": "Consumable Frigate Upgrade",
     "value": 75000,
     "image": "fuel_oxidiser.png",
-    "wikiPath": "/wiki/Fuel_Oxidiser"
+    "wikiPath": "/wiki/Fuel_Oxidiser",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "fungal_cluster",
@@ -942,7 +1338,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "fungal_cluster.png",
-    "wikiPath": "/wiki/Fungal_Cluster"
+    "wikiPath": "/wiki/Fungal_Cluster",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "fungal_mould",
@@ -951,7 +1350,14 @@
     "type": "Harvested Agricultural Substance",
     "value": 16,
     "image": "fungal_mould.png",
-    "wikiPath": "/wiki/Fungal_Mould"
+    "wikiPath": "/wiki/Fungal_Mould",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "fusion_accelerant",
@@ -960,7 +1366,12 @@
     "type": "Manufactured Gas Product",
     "value": 1500000,
     "image": "fusion_accelerant.png",
-    "wikiPath": "/wiki/Fusion_Accelerant"
+    "wikiPath": "/wiki/Fusion_Accelerant",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "fusion_ignitor",
@@ -969,7 +1380,8 @@
     "type": "Highly Refined Technology",
     "value": 15600000,
     "image": "fusion_ignitor.png",
-    "wikiPath": "/wiki/Fusion_Ignitor"
+    "wikiPath": "/wiki/Fusion_Ignitor",
+    "usedFor": []
   },
   {
     "id": "gamma_root",
@@ -978,7 +1390,14 @@
     "type": "Harvested Agricultural Substance",
     "value": 16,
     "image": "gamma_root.png",
-    "wikiPath": "/wiki/Gamma_Root"
+    "wikiPath": "/wiki/Gamma_Root",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "gamma_weed",
@@ -987,7 +1406,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "gamma_weed.png",
-    "wikiPath": "/wiki/Gamma_Weed"
+    "wikiPath": "/wiki/Gamma_Weed",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "geknip",
@@ -996,7 +1418,12 @@
     "type": "Trade commodity",
     "value": 20625,
     "image": "geknip.png",
-    "wikiPath": "/wiki/Geknip"
+    "wikiPath": "/wiki/Geknip",
+    "usedFor": [
+      "building",
+      "cooking",
+      "egg-modifier"
+    ]
   },
   {
     "id": "gelatinous_fibres",
@@ -1005,7 +1432,11 @@
     "type": "Biometallic Strands",
     "value": 235,
     "image": "gelatinous_fibres.png",
-    "wikiPath": "/wiki/Gelatinous_Fibres"
+    "wikiPath": "/wiki/Gelatinous_Fibres",
+    "usedFor": [
+      "building",
+      "refining"
+    ]
   },
   {
     "id": "geodesite",
@@ -1014,7 +1445,13 @@
     "type": "Enriched Alloy Metal",
     "value": 150000,
     "image": "geodesite.png",
-    "wikiPath": "/wiki/Geodesite"
+    "wikiPath": "/wiki/Geodesite",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "geology_cannon",
@@ -1023,7 +1460,8 @@
     "type": "Terrain Destruction Device",
     "value": null,
     "image": "geology_cannon.png",
-    "wikiPath": "/wiki/Geology_Cannon"
+    "wikiPath": "/wiki/Geology_Cannon",
+    "usedFor": []
   },
   {
     "id": "glass",
@@ -1032,7 +1470,13 @@
     "type": "Advanced Agricultural Product",
     "value": 200,
     "image": "glass.png",
-    "wikiPath": "/wiki/Glass"
+    "wikiPath": "/wiki/Glass",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "repair"
+    ]
   },
   {
     "id": "gold",
@@ -1041,7 +1485,17 @@
     "type": "Valuable Asteroid Mineral",
     "value": 353,
     "image": "gold.png",
-    "wikiPath": "/wiki/Gold"
+    "wikiPath": "/wiki/Gold",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "repair",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "grantine",
@@ -1050,7 +1504,12 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "grantine.png",
-    "wikiPath": "/wiki/Grantine"
+    "wikiPath": "/wiki/Grantine",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "grasping_tendrils",
@@ -1059,7 +1518,8 @@
     "type": "Sentient Vessel Node",
     "value": null,
     "image": "grasping_tendrils.png",
-    "wikiPath": "/wiki/Grasping_Tendrils"
+    "wikiPath": "/wiki/Grasping_Tendrils",
+    "usedFor": []
   },
   {
     "id": "gravitino_ball",
@@ -1068,7 +1528,13 @@
     "type": "Trade commodity",
     "value": 42130,
     "image": "gravitino_ball.png",
-    "wikiPath": "/wiki/Gravitino_Ball"
+    "wikiPath": "/wiki/Gravitino_Ball",
+    "usedFor": [
+      "technology",
+      "building",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "gravitino_coil",
@@ -1077,7 +1543,8 @@
     "type": "Industrial Waste Manipulation Device",
     "value": null,
     "image": "gravitino_coil.png",
-    "wikiPath": "/wiki/Gravitino_Coil"
+    "wikiPath": "/wiki/Gravitino_Coil",
+    "usedFor": []
   },
   {
     "id": "gravitino_host",
@@ -1086,7 +1553,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "gravitino_host.png",
-    "wikiPath": "/wiki/Gravitino_Host"
+    "wikiPath": "/wiki/Gravitino_Host",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "grip_boost_suspension",
@@ -1095,7 +1565,8 @@
     "type": "Exocraft Handling Modification",
     "value": null,
     "image": "grip_boost_suspension.png",
-    "wikiPath": "/wiki/Grip_Boost_Suspension"
+    "wikiPath": "/wiki/Grip_Boost_Suspension",
+    "usedFor": []
   },
   {
     "id": "gutrot_flower",
@@ -1104,7 +1575,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "gutrot_flower.png",
-    "wikiPath": "/wiki/Gutrot_Flower"
+    "wikiPath": "/wiki/Gutrot_Flower",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "hadal_core",
@@ -1113,7 +1587,15 @@
     "type": "Horrific Sample",
     "value": 97500,
     "image": "hadal_core.png",
-    "wikiPath": "/wiki/Hadal_Core"
+    "wikiPath": "/wiki/Hadal_Core",
+    "usedFor": [
+      "technology",
+      "refining",
+      "nanites",
+      "cooking",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "hardframe_body",
@@ -1122,7 +1604,8 @@
     "type": "Minotaur Core Replacement",
     "value": null,
     "image": "hardframe_body.png",
-    "wikiPath": "/wiki/Hardframe_Body"
+    "wikiPath": "/wiki/Hardframe_Body",
+    "usedFor": []
   },
   {
     "id": "hardframe_engine",
@@ -1131,7 +1614,12 @@
     "type": "Anomalous Material",
     "value": 28000,
     "image": "hardframe_engine.png",
-    "wikiPath": "/wiki/Hardframe_Engine"
+    "wikiPath": "/wiki/Hardframe_Engine",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "hardframe_legs",
@@ -1140,7 +1628,8 @@
     "type": "Minotaur Limb Replacement",
     "value": null,
     "image": "hardframe_legs.png",
-    "wikiPath": "/wiki/Hardframe_Legs"
+    "wikiPath": "/wiki/Hardframe_Legs",
+    "usedFor": []
   },
   {
     "id": "harmonic_brain",
@@ -1149,7 +1638,12 @@
     "type": "Harnessed Sentience",
     "value": 480016,
     "image": "harmonic_brain.png",
-    "wikiPath": "/wiki/Harmonic_Brain"
+    "wikiPath": "/wiki/Harmonic_Brain",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "heart_of_the_sun",
@@ -1158,7 +1652,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "heart_of_the_sun.png",
-    "wikiPath": "/wiki/Heart_of_the_Sun"
+    "wikiPath": "/wiki/Heart_of_the_Sun",
+    "usedFor": [
+      "technology",
+      "consumable"
+    ]
   },
   {
     "id": "heat_capacitor",
@@ -1167,7 +1665,10 @@
     "type": "Advanced Agricultural Product",
     "value": 180000,
     "image": "heat_capacitor.png",
-    "wikiPath": "/wiki/Heat_Capacitor"
+    "wikiPath": "/wiki/Heat_Capacitor",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "hermetic_seal",
@@ -1176,7 +1677,13 @@
     "type": "Crafted Technology Component",
     "value": 800,
     "image": "hermetic_seal.png",
-    "wikiPath": "/wiki/Hermetic_Seal"
+    "wikiPath": "/wiki/Hermetic_Seal",
+    "usedFor": [
+      "technology",
+      "building",
+      "repair",
+      "consumable"
+    ]
   },
   {
     "id": "herox",
@@ -1185,7 +1692,13 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "herox.png",
-    "wikiPath": "/wiki/Herox"
+    "wikiPath": "/wiki/Herox",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "hexite",
@@ -1194,7 +1707,13 @@
     "type": "Unrefined Organic Element",
     "value": 654,
     "image": "hexite.png",
-    "wikiPath": "/wiki/Hexite"
+    "wikiPath": "/wiki/Hexite",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "nanites",
+      "egg-modifier"
+    ]
   },
   {
     "id": "hi_slide_suspension",
@@ -1203,7 +1722,8 @@
     "type": "Exocraft Handling Modification",
     "value": null,
     "image": "hi_slide_suspension.png",
-    "wikiPath": "/wiki/Hi-slide_Suspension"
+    "wikiPath": "/wiki/Hi-slide_Suspension",
+    "usedFor": []
   },
   {
     "id": "holographic_analyser",
@@ -1212,7 +1732,10 @@
     "type": "Consumable Frigate Upgrade",
     "value": 75000,
     "image": "holographic_analyser.png",
-    "wikiPath": "/wiki/Holographic_Analyser"
+    "wikiPath": "/wiki/Holographic_Analyser",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "holographic_friend",
@@ -1221,7 +1744,8 @@
     "type": "Simulated Trader Lifeform",
     "value": 500,
     "image": "holographic_friend.png",
-    "wikiPath": "/wiki/Holographic_Friend"
+    "wikiPath": "/wiki/Holographic_Friend",
+    "usedFor": []
   },
   {
     "id": "hot_ice",
@@ -1230,7 +1754,12 @@
     "type": "Manufactured Gas Product",
     "value": 320000,
     "image": "hot_ice.png",
-    "wikiPath": "/wiki/Hot_Ice"
+    "wikiPath": "/wiki/Hot_Ice",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "hyaline_brain",
@@ -1239,7 +1768,13 @@
     "type": "Sentience Vessel",
     "value": 35000,
     "image": "hyaline_brain.png",
-    "wikiPath": "/wiki/Hyaline_Brain"
+    "wikiPath": "/wiki/Hyaline_Brain",
+    "usedFor": [
+      "refining",
+      "nanites",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "hydraulic_wiring",
@@ -1248,7 +1783,12 @@
     "type": "Crafted Technology Component",
     "value": 3600,
     "image": "hydraulic_wiring.png",
-    "wikiPath": "/wiki/Hydraulic_Wiring"
+    "wikiPath": "/wiki/Hydraulic_Wiring",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building"
+    ]
   },
   {
     "id": "hydrothermal_fuel_cell",
@@ -1257,7 +1797,13 @@
     "type": "Submarine Reactor Fuel",
     "value": 7200,
     "image": "hydrothermal_fuel_cell.png",
-    "wikiPath": "/wiki/Hydrothermal_Fuel_Cell"
+    "wikiPath": "/wiki/Hydrothermal_Fuel_Cell",
+    "usedFor": [
+      "technology",
+      "recharge",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "hypnotic_eye",
@@ -1266,7 +1812,14 @@
     "type": "Horrific Sample",
     "value": 60000,
     "image": "hypnotic_eye.png",
-    "wikiPath": "/wiki/Hypnotic_Eye"
+    "wikiPath": "/wiki/Hypnotic_Eye",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "cooking",
+      "egg-modifier"
+    ]
   },
   {
     "id": "icarus_fuel_system",
@@ -1275,7 +1828,8 @@
     "type": "Solar Recharge Unit",
     "value": null,
     "image": "icarus_fuel_system.png",
-    "wikiPath": "/wiki/Icarus_Fuel_System"
+    "wikiPath": "/wiki/Icarus_Fuel_System",
+    "usedFor": []
   },
   {
     "id": "impact_igniter",
@@ -1284,7 +1838,8 @@
     "type": "Pulse Spitter Upgrade",
     "value": null,
     "image": "impact_igniter.png",
-    "wikiPath": "/wiki/Impact_Igniter"
+    "wikiPath": "/wiki/Impact_Igniter",
+    "usedFor": []
   },
   {
     "id": "impossible_membrane",
@@ -1293,7 +1848,8 @@
     "type": "Auto-Regenerating Lifeform",
     "value": 1616,
     "image": "impossible_membrane.png",
-    "wikiPath": "/wiki/Impossible_Membrane"
+    "wikiPath": "/wiki/Impossible_Membrane",
+    "usedFor": []
   },
   {
     "id": "incinerator",
@@ -1302,7 +1858,8 @@
     "type": "Short-Range Fire Delivery Unit",
     "value": null,
     "image": "incinerator.png",
-    "wikiPath": "/wiki/Incinerator"
+    "wikiPath": "/wiki/Incinerator",
+    "usedFor": []
   },
   {
     "id": "indium",
@@ -1311,7 +1868,15 @@
     "type": "Refined Stellar Metal: Blue",
     "value": 132,
     "image": "indium.png",
-    "wikiPath": "/wiki/Indium"
+    "wikiPath": "/wiki/Indium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "indium_drive",
@@ -1320,7 +1885,8 @@
     "type": "Hyperdrive Upgrade: Blue Systems",
     "value": null,
     "image": "indium_drive.png",
-    "wikiPath": "/wiki/Indium_Drive"
+    "wikiPath": "/wiki/Indium_Drive",
+    "usedFor": []
   },
   {
     "id": "infra_knife_accelerator",
@@ -1329,7 +1895,8 @@
     "type": "Rapid Fire Starship Weapon",
     "value": null,
     "image": "infra_knife_accelerator.png",
-    "wikiPath": "/wiki/Infra-knife_Accelerator"
+    "wikiPath": "/wiki/Infra-knife_Accelerator",
+    "usedFor": []
   },
   {
     "id": "instability_drive",
@@ -1338,7 +1905,8 @@
     "type": "Pulse Engine Augmentation",
     "value": null,
     "image": "instability_drive.png",
-    "wikiPath": "/wiki/Instability_Drive"
+    "wikiPath": "/wiki/Instability_Drive",
+    "usedFor": []
   },
   {
     "id": "interstellar_scanner",
@@ -1347,7 +1915,8 @@
     "type": "Long Range Sensor Technology",
     "value": null,
     "image": "interstellar_scanner.png",
-    "wikiPath": "/wiki/Interstellar_Scanner"
+    "wikiPath": "/wiki/Interstellar_Scanner",
+    "usedFor": []
   },
   {
     "id": "inverted_mirror",
@@ -1356,7 +1925,16 @@
     "type": "Burning Glassy Remnant",
     "value": 17000,
     "image": "inverted_mirror.png",
-    "wikiPath": "/wiki/Inverted_Mirror"
+    "wikiPath": "/wiki/Inverted_Mirror",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "nanites",
+      "repair",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "ion_battery",
@@ -1365,7 +1943,14 @@
     "type": "Portable Energy Storage",
     "value": 200,
     "image": "ion_battery.png",
-    "wikiPath": "/wiki/Ion_Battery"
+    "wikiPath": "/wiki/Ion_Battery",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "recharge",
+      "consumable"
+    ]
   },
   {
     "id": "ionised_cobalt",
@@ -1374,7 +1959,15 @@
     "type": "Processed Subterranean Mineral",
     "value": 162,
     "image": "ionised_cobalt.png",
-    "wikiPath": "/wiki/Ionised_Cobalt"
+    "wikiPath": "/wiki/Ionised_Cobalt",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "iridesite",
@@ -1383,7 +1976,13 @@
     "type": "Enriched Alloy Metal",
     "value": 150000,
     "image": "iridesite.png",
-    "wikiPath": "/wiki/Iridesite"
+    "wikiPath": "/wiki/Iridesite",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "isotopic_dust",
@@ -1392,7 +1991,11 @@
     "type": "Industrial Salvage",
     "value": 240,
     "image": "isotopic_dust.png",
-    "wikiPath": "/wiki/Isotopic_Dust"
+    "wikiPath": "/wiki/Isotopic_Dust",
+    "usedFor": [
+      "building",
+      "refining"
+    ]
   },
   {
     "id": "kelp_sac",
@@ -1401,7 +2004,12 @@
     "type": "Harvested Agricultural Substance",
     "value": 41,
     "image": "kelp_sac.png",
-    "wikiPath": "/wiki/Kelp_Sac"
+    "wikiPath": "/wiki/Kelp_Sac",
+    "usedFor": [
+      "refining",
+      "cooking",
+      "egg-modifier"
+    ]
   },
   {
     "id": "korvax_casing",
@@ -1410,7 +2018,10 @@
     "type": "High value curiosity",
     "value": 22000,
     "image": "korvax_casing.png",
-    "wikiPath": "/wiki/Korvax_Casing"
+    "wikiPath": "/wiki/Korvax_Casing",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "large_rocket_tubes",
@@ -1419,7 +2030,8 @@
     "type": "Starship Rockets Upgrade",
     "value": null,
     "image": "large_rocket_tubes.png",
-    "wikiPath": "/wiki/Large_Rocket_Tubes"
+    "wikiPath": "/wiki/Large_Rocket_Tubes",
+    "usedFor": []
   },
   {
     "id": "larval_core",
@@ -1428,7 +2040,17 @@
     "type": "Monstrosity",
     "value": 65000,
     "image": "larval_core.png",
-    "wikiPath": "/wiki/Larval_Core"
+    "wikiPath": "/wiki/Larval_Core",
+    "usedFor": [
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "cooking",
+      "consumable",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "launch_auto_charger",
@@ -1437,7 +2059,8 @@
     "type": "Starship Launch System Upgrade",
     "value": null,
     "image": "launch_auto_charger.png",
-    "wikiPath": "/wiki/Launch_Auto-charger"
+    "wikiPath": "/wiki/Launch_Auto-charger",
+    "usedFor": []
   },
   {
     "id": "lemmium",
@@ -1446,7 +2069,12 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "lemmium.png",
-    "wikiPath": "/wiki/Lemmium"
+    "wikiPath": "/wiki/Lemmium",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "life_support_gel",
@@ -1455,7 +2083,14 @@
     "type": "Portable Life Support Power",
     "value": 200,
     "image": "life_support_gel.png",
-    "wikiPath": "/wiki/Life_Support_Gel"
+    "wikiPath": "/wiki/Life_Support_Gel",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "recharge",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "liquid_explosive",
@@ -1464,7 +2099,11 @@
     "type": "Advanced Agricultural Product",
     "value": 800500,
     "image": "liquid_explosive.png",
-    "wikiPath": "/wiki/Liquid_Explosive"
+    "wikiPath": "/wiki/Liquid_Explosive",
+    "usedFor": [
+      "crafting",
+      "selling"
+    ]
   },
   {
     "id": "liquid_sun",
@@ -1473,7 +2112,10 @@
     "type": "Transmuted Metal",
     "value": 16,
     "image": "liquid_sun.png",
-    "wikiPath": "/wiki/Liquid_Sun"
+    "wikiPath": "/wiki/Liquid_Sun",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "liquidator_body",
@@ -1482,7 +2124,8 @@
     "type": "Minotaur Limb Replacement",
     "value": null,
     "image": "liquidator_body.png",
-    "wikiPath": "/wiki/Liquidator_Body"
+    "wikiPath": "/wiki/Liquidator_Body",
+    "usedFor": []
   },
   {
     "id": "liquidator_right_arm",
@@ -1491,7 +2134,8 @@
     "type": "Minotaur Limb Replacement",
     "value": null,
     "image": "liquidator_right_arm.png",
-    "wikiPath": "/wiki/Liquidator_Right_Arm"
+    "wikiPath": "/wiki/Liquidator_Right_Arm",
+    "usedFor": []
   },
   {
     "id": "lithium",
@@ -1500,7 +2144,13 @@
     "type": "Localised Earth Element",
     "value": 72,
     "image": "lithium.png",
-    "wikiPath": "/wiki/Lithium"
+    "wikiPath": "/wiki/Lithium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "living_glass",
@@ -1509,7 +2159,12 @@
     "type": "Advanced Agricultural Product",
     "value": 566000,
     "image": "living_glass.png",
-    "wikiPath": "/wiki/Living_Glass"
+    "wikiPath": "/wiki/Living_Glass",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "selling"
+    ]
   },
   {
     "id": "living_pearl",
@@ -1518,7 +2173,14 @@
     "type": "Semi-Conscious Gemstone",
     "value": 5050,
     "image": "living_pearl.png",
-    "wikiPath": "/wiki/Living_Pearl"
+    "wikiPath": "/wiki/Living_Pearl",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "living_slime",
@@ -1527,7 +2189,13 @@
     "type": "Junk",
     "value": 20,
     "image": "living_slime.png",
-    "wikiPath": "/wiki/Living_Slime"
+    "wikiPath": "/wiki/Living_Slime",
+    "usedFor": [
+      "technology",
+      "refining",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "living_water",
@@ -1536,7 +2204,10 @@
     "type": "Glassy Indeterminance",
     "value": 1616,
     "image": "living_water.png",
-    "wikiPath": "/wiki/Living_Water"
+    "wikiPath": "/wiki/Living_Water",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "lubricant",
@@ -1545,7 +2216,12 @@
     "type": "Advanced Agricultural Product",
     "value": 110000,
     "image": "lubricant.png",
-    "wikiPath": "/wiki/Lubricant"
+    "wikiPath": "/wiki/Lubricant",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "egg-modifier"
+    ]
   },
   {
     "id": "luminance_engine",
@@ -1554,7 +2230,8 @@
     "type": "Repurposed Sub-Light Drive",
     "value": null,
     "image": "luminance_engine.png",
-    "wikiPath": "/wiki/Luminance_Engine"
+    "wikiPath": "/wiki/Luminance_Engine",
+    "usedFor": []
   },
   {
     "id": "magnetic_resonator",
@@ -1563,7 +2240,11 @@
     "type": "Crafted Technology Component",
     "value": 6150,
     "image": "magnetic_resonator.png",
-    "wikiPath": "/wiki/Magnetic_Resonator"
+    "wikiPath": "/wiki/Magnetic_Resonator",
+    "usedFor": [
+      "crafting",
+      "technology"
+    ]
   },
   {
     "id": "magnetised_ferrite",
@@ -1572,7 +2253,16 @@
     "type": "Charged Metallic Element",
     "value": 82,
     "image": "magnetised_ferrite.png",
-    "wikiPath": "/wiki/Magnetised_Ferrite"
+    "wikiPath": "/wiki/Magnetised_Ferrite",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "magno_gold",
@@ -1581,7 +2271,12 @@
     "type": "Alloy Metal",
     "value": 25000,
     "image": "magno-gold.png",
-    "wikiPath": "/wiki/Magno-Gold"
+    "wikiPath": "/wiki/Magno-Gold",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "marrow_bulb",
@@ -1590,7 +2285,13 @@
     "type": "Harvested Agricultural Substance",
     "value": 41,
     "image": "marrow_bulb.png",
-    "wikiPath": "/wiki/Marrow_Bulb"
+    "wikiPath": "/wiki/Marrow_Bulb",
+    "usedFor": [
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "mass_accelerator",
@@ -1599,7 +2300,8 @@
     "type": "Blaze Javelin Upgrade",
     "value": null,
     "image": "mass_accelerator.png",
-    "wikiPath": "/wiki/Mass_Accelerator"
+    "wikiPath": "/wiki/Mass_Accelerator",
+    "usedFor": []
   },
   {
     "id": "matter_beam",
@@ -1608,7 +2310,8 @@
     "type": "Freighter-Mounted Teleportation Device",
     "value": null,
     "image": "matter_beam.png",
-    "wikiPath": "/wiki/Matter_Beam"
+    "wikiPath": "/wiki/Matter_Beam",
+    "usedFor": []
   },
   {
     "id": "megawatt_heater",
@@ -1617,7 +2320,8 @@
     "type": "Exocraft Hazard Protection Unit",
     "value": null,
     "image": "megawatt_heater.png",
-    "wikiPath": "/wiki/Megawatt_Heater"
+    "wikiPath": "/wiki/Megawatt_Heater",
+    "usedFor": []
   },
   {
     "id": "memories_of_atlantid",
@@ -1626,7 +2330,10 @@
     "type": "Forgotten Void Data",
     "value": 1919,
     "image": "memories_of_atlantid.png",
-    "wikiPath": "/wiki/Memories_of_Atlantid"
+    "wikiPath": "/wiki/Memories_of_Atlantid",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "memory_fragment",
@@ -1635,7 +2342,10 @@
     "type": "Rogue Technology Echo",
     "value": 16,
     "image": "memory_fragment.png",
-    "wikiPath": "/wiki/Memory_Fragment"
+    "wikiPath": "/wiki/Memory_Fragment",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "memory_resonator",
@@ -1644,7 +2354,10 @@
     "type": "Loop Manifestation Technology",
     "value": 16,
     "image": "memory_resonator.png",
-    "wikiPath": "/wiki/Memory_Resonator"
+    "wikiPath": "/wiki/Memory_Resonator",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "metal_plating",
@@ -1653,7 +2366,13 @@
     "type": "Crafted Technology Component",
     "value": 800,
     "image": "metal_plating.png",
-    "wikiPath": "/wiki/Metal_Plating"
+    "wikiPath": "/wiki/Metal_Plating",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "repair"
+    ]
   },
   {
     "id": "methane",
@@ -1662,7 +2381,12 @@
     "type": "Compressed Atmospheric Gas",
     "value": 35,
     "image": "methane.png",
-    "wikiPath": "/wiki/Methane"
+    "wikiPath": "/wiki/Methane",
+    "usedFor": [
+      "technology",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "microprocessor",
@@ -1671,7 +2395,13 @@
     "type": "Crafted Technology Component",
     "value": 2000,
     "image": "microprocessor.png",
-    "wikiPath": "/wiki/Microprocessor"
+    "wikiPath": "/wiki/Microprocessor",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "repair"
+    ]
   },
   {
     "id": "mind_ark",
@@ -1680,7 +2410,10 @@
     "type": "Advanced Crafted Product",
     "value": 1000,
     "image": "mind_ark.png",
-    "wikiPath": "/wiki/Mind_Ark"
+    "wikiPath": "/wiki/Mind_Ark",
+    "usedFor": [
+      "technology"
+    ]
   },
   {
     "id": "mind_control_device",
@@ -1689,7 +2422,10 @@
     "type": "Consumable Frigate Upgrade",
     "value": 75000,
     "image": "mind_control_device.png",
-    "wikiPath": "/wiki/Mind_Control_Device"
+    "wikiPath": "/wiki/Mind_Control_Device",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "mineral_compressor",
@@ -1698,7 +2434,10 @@
     "type": "Consumable Frigate Upgrade",
     "value": 75000,
     "image": "mineral_compressor.png",
-    "wikiPath": "/wiki/Mineral_Compressor"
+    "wikiPath": "/wiki/Mineral_Compressor",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "minotaur_ai_pilot",
@@ -1707,7 +2446,8 @@
     "type": "Autonomous Control Unit",
     "value": null,
     "image": "minotaur_ai_pilot.png",
-    "wikiPath": "/wiki/Minotaur_Ai_Pilot"
+    "wikiPath": "/wiki/Minotaur_Ai_Pilot",
+    "usedFor": []
   },
   {
     "id": "minotaur_bore",
@@ -1716,7 +2456,8 @@
     "type": "Minotaur Digging Laser",
     "value": null,
     "image": "minotaur_bore.png",
-    "wikiPath": "/wiki/Minotaur_Bore"
+    "wikiPath": "/wiki/Minotaur_Bore",
+    "usedFor": []
   },
   {
     "id": "minotaur_cannon",
@@ -1725,7 +2466,8 @@
     "type": "Heavy Mounted Weapon",
     "value": null,
     "image": "minotaur_cannon.png",
-    "wikiPath": "/wiki/Minotaur_Cannon"
+    "wikiPath": "/wiki/Minotaur_Cannon",
+    "usedFor": []
   },
   {
     "id": "minotaur_laser",
@@ -1734,7 +2476,8 @@
     "type": "Minotaur Mining Utility",
     "value": null,
     "image": "minotaur_laser.png",
-    "wikiPath": "/wiki/Minotaur_Laser"
+    "wikiPath": "/wiki/Minotaur_Laser",
+    "usedFor": []
   },
   {
     "id": "minotaur_radar_array",
@@ -1743,7 +2486,8 @@
     "type": "Minotaur Scan Attachment",
     "value": null,
     "image": "minotaur_radar_array.png",
-    "wikiPath": "/wiki/Minotaur_Radar_Array"
+    "wikiPath": "/wiki/Minotaur_Radar_Array",
+    "usedFor": []
   },
   {
     "id": "modified_quanta",
@@ -1752,7 +2496,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "modified_quanta.png",
-    "wikiPath": "/wiki/Modified_Quanta"
+    "wikiPath": "/wiki/Modified_Quanta",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "mordite",
@@ -1761,7 +2509,17 @@
     "type": "Harvested Substance",
     "value": 40,
     "image": "mordite.png",
-    "wikiPath": "/wiki/Mordite"
+    "wikiPath": "/wiki/Mordite",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "mordite_root",
@@ -1770,7 +2528,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "mordite_root.png",
-    "wikiPath": "/wiki/Mordite_Root"
+    "wikiPath": "/wiki/Mordite_Root",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "nanite_cluster",
@@ -1779,7 +2540,10 @@
     "type": "Technological Currency",
     "value": 20,
     "image": "nanite_cluster.png",
-    "wikiPath": "/wiki/Nanite_Cluster"
+    "wikiPath": "/wiki/Nanite_Cluster",
+    "usedFor": [
+      "recharge"
+    ]
   },
   {
     "id": "neutron_cannon",
@@ -1788,7 +2552,8 @@
     "type": "Explosive Energy Weapon",
     "value": null,
     "image": "neutron_cannon.png",
-    "wikiPath": "/wiki/Neutron_Cannon"
+    "wikiPath": "/wiki/Neutron_Cannon",
+    "usedFor": []
   },
   {
     "id": "neutron_shielding",
@@ -1797,7 +2562,8 @@
     "type": "Exocraft Hazard Protection Unit",
     "value": null,
     "image": "neutron_shielding.png",
-    "wikiPath": "/wiki/Neutron_Shielding"
+    "wikiPath": "/wiki/Neutron_Shielding",
+    "usedFor": []
   },
   {
     "id": "nipnip",
@@ -1806,7 +2572,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "nipnip.png",
-    "wikiPath": "/wiki/Nipnip"
+    "wikiPath": "/wiki/Nipnip",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "nipnip_buds",
@@ -1815,7 +2584,12 @@
     "type": "Medicinal Substance",
     "value": 17776,
     "image": "nipnip_buds.png",
-    "wikiPath": "/wiki/Nipnip_Buds"
+    "wikiPath": "/wiki/Nipnip_Buds",
+    "usedFor": [
+      "crafting",
+      "cooking",
+      "egg-modifier"
+    ]
   },
   {
     "id": "nitrogen",
@@ -1824,7 +2598,12 @@
     "type": "Compressed Atmospheric Gas",
     "value": 20,
     "image": "nitrogen.png",
-    "wikiPath": "/wiki/Nitrogen"
+    "wikiPath": "/wiki/Nitrogen",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "nitrogen_salt",
@@ -1833,7 +2612,12 @@
     "type": "Enhanced Gas Product",
     "value": 50000,
     "image": "nitrogen_salt.png",
-    "wikiPath": "/wiki/Nitrogen_Salt"
+    "wikiPath": "/wiki/Nitrogen_Salt",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "nonlinear_optics",
@@ -1842,7 +2626,8 @@
     "type": "Photon Cannon Upgrade",
     "value": null,
     "image": "nonlinear_optics.png",
-    "wikiPath": "/wiki/Nonlinear_Optics"
+    "wikiPath": "/wiki/Nonlinear_Optics",
+    "usedFor": []
   },
   {
     "id": "noospheric_orb",
@@ -1851,7 +2636,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "noospheric_orb.png",
-    "wikiPath": "/wiki/Noospheric_Orb"
+    "wikiPath": "/wiki/Noospheric_Orb",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "novae_reclaiment",
@@ -1860,7 +2649,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "novae_reclaiment.png",
-    "wikiPath": "/wiki/Novae_Reclaiment"
+    "wikiPath": "/wiki/Novae_Reclaiment",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "optical_drill",
@@ -1869,7 +2662,8 @@
     "type": "Material Gain Amplifier",
     "value": null,
     "image": "optical_drill.png",
-    "wikiPath": "/wiki/Optical_Drill"
+    "wikiPath": "/wiki/Optical_Drill",
+    "usedFor": []
   },
   {
     "id": "organic_catalyst",
@@ -1878,7 +2672,11 @@
     "type": "Manufactured Gas Product",
     "value": 320000,
     "image": "organic_catalyst.png",
-    "wikiPath": "/wiki/Organic_Catalyst"
+    "wikiPath": "/wiki/Organic_Catalyst",
+    "usedFor": [
+      "crafting",
+      "egg-modifier"
+    ]
   },
   {
     "id": "oxygen",
@@ -1887,7 +2685,16 @@
     "type": "Concentrated Liquid Fuel",
     "value": 34,
     "image": "oxygen.png",
-    "wikiPath": "/wiki/Oxygen"
+    "wikiPath": "/wiki/Oxygen",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "p_field_compressor",
@@ -1896,7 +2703,8 @@
     "type": "Neutron Cannon Upgrade",
     "value": null,
     "image": "p_field_compressor.png",
-    "wikiPath": "/wiki/P-field_Compressor"
+    "wikiPath": "/wiki/P-field_Compressor",
+    "usedFor": []
   },
   {
     "id": "paraffinium",
@@ -1905,7 +2713,15 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "paraffinium.png",
-    "wikiPath": "/wiki/Paraffinium"
+    "wikiPath": "/wiki/Paraffinium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "paralysis_mortar",
@@ -1914,7 +2730,8 @@
     "type": "Stun Grenades",
     "value": null,
     "image": "paralysis_mortar.png",
-    "wikiPath": "/wiki/Paralysis_Mortar"
+    "wikiPath": "/wiki/Paralysis_Mortar",
+    "usedFor": []
   },
   {
     "id": "personal_forcefield",
@@ -1923,7 +2740,8 @@
     "type": "Defensive Shield Technology",
     "value": null,
     "image": "personal_forcefield.png",
-    "wikiPath": "/wiki/Personal_Forcefield"
+    "wikiPath": "/wiki/Personal_Forcefield",
+    "usedFor": []
   },
   {
     "id": "phase_beam",
@@ -1932,7 +2750,8 @@
     "type": "Starship Energy Weapon",
     "value": null,
     "image": "phase_beam.png",
-    "wikiPath": "/wiki/Phase_Beam"
+    "wikiPath": "/wiki/Phase_Beam",
+    "usedFor": []
   },
   {
     "id": "phosphorus",
@@ -1941,7 +2760,15 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "phosphorus.png",
-    "wikiPath": "/wiki/Phosphorus"
+    "wikiPath": "/wiki/Phosphorus",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "photic_jade",
@@ -1950,7 +2777,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "photic_jade.png",
-    "wikiPath": "/wiki/Photic_Jade"
+    "wikiPath": "/wiki/Photic_Jade",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "pilot_echo",
@@ -1959,7 +2790,10 @@
     "type": "Unfragmented Traveller Essence",
     "value": 1600,
     "image": "pilot_echo.png",
-    "wikiPath": "/wiki/Pilot_Echo"
+    "wikiPath": "/wiki/Pilot_Echo",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "pilot_interface",
@@ -1968,7 +2802,8 @@
     "type": "Glass / Boundary Terminal",
     "value": null,
     "image": "pilot_interface.png",
-    "wikiPath": "/wiki/Pilot_Interface"
+    "wikiPath": "/wiki/Pilot_Interface",
+    "usedFor": []
   },
   {
     "id": "pilot_signature",
@@ -1977,7 +2812,8 @@
     "type": "Unfragmented Traveller Identification",
     "value": 1600,
     "image": "pilot_signature.png",
-    "wikiPath": "/wiki/Pilot_Signature"
+    "wikiPath": "/wiki/Pilot_Signature",
+    "usedFor": []
   },
   {
     "id": "pirate_map",
@@ -1986,7 +2822,8 @@
     "type": "Illicit Geographic Data",
     "value": 888,
     "image": "pirate_map.png",
-    "wikiPath": "/wiki/Pirate_Map"
+    "wikiPath": "/wiki/Pirate_Map",
+    "usedFor": []
   },
   {
     "id": "pirate_map_fragment_1_of_3",
@@ -1995,7 +2832,10 @@
     "type": "Scrambled Geographic Data",
     "value": 88,
     "image": "pirate_map_fragment_1_of_3.png",
-    "wikiPath": "/wiki/Pirate_Map_Fragment_1_of_3"
+    "wikiPath": "/wiki/Pirate_Map_Fragment_1_of_3",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "pirate_map_fragment_2_of_3",
@@ -2004,7 +2844,10 @@
     "type": "Scrambled Geographic Data",
     "value": 88,
     "image": "pirate_map_fragment_2_of_3.png",
-    "wikiPath": "/wiki/Pirate_Map_Fragment_2_of_3"
+    "wikiPath": "/wiki/Pirate_Map_Fragment_2_of_3",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "pirate_map_fragment_3_of_3",
@@ -2013,7 +2856,10 @@
     "type": "Scrambled Geographic Data",
     "value": 88,
     "image": "pirate_map_fragment_3_of_3.png",
-    "wikiPath": "/wiki/Pirate_Map_Fragment_3_of_3"
+    "wikiPath": "/wiki/Pirate_Map_Fragment_3_of_3",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "plasma_launcher",
@@ -2022,7 +2868,8 @@
     "type": "Explosive Grenades",
     "value": null,
     "image": "plasma_launcher.png",
-    "wikiPath": "/wiki/Plasma_Launcher"
+    "wikiPath": "/wiki/Plasma_Launcher",
+    "usedFor": []
   },
   {
     "id": "platinum",
@@ -2031,7 +2878,17 @@
     "type": "Valuable Asteroid Mineral",
     "value": 505,
     "image": "platinum.png",
-    "wikiPath": "/wiki/Platinum"
+    "wikiPath": "/wiki/Platinum",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "repair",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "polished_stone",
@@ -2040,7 +2897,12 @@
     "type": "Recycled Minerals",
     "value": 82,
     "image": "polished_stone.png",
-    "wikiPath": "/wiki/Polished_Stone"
+    "wikiPath": "/wiki/Polished_Stone",
+    "usedFor": [
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "poly_fibre",
@@ -2049,7 +2911,11 @@
     "type": "Advanced Agricultural Product",
     "value": 130000,
     "image": "poly_fibre.png",
-    "wikiPath": "/wiki/Poly_Fibre"
+    "wikiPath": "/wiki/Poly_Fibre",
+    "usedFor": [
+      "crafting",
+      "technology"
+    ]
   },
   {
     "id": "portable_reactor",
@@ -2058,7 +2924,10 @@
     "type": "Advanced Crafted Product",
     "value": 4200000,
     "image": "portable_reactor.png",
-    "wikiPath": "/wiki/Portable_Reactor"
+    "wikiPath": "/wiki/Portable_Reactor",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "portal_repository",
@@ -2067,7 +2936,8 @@
     "type": "Mind Ark Notch",
     "value": null,
     "image": "portal_repository.png",
-    "wikiPath": "/wiki/Portal_Repository"
+    "wikiPath": "/wiki/Portal_Repository",
+    "usedFor": []
   },
   {
     "id": "positron_ejector",
@@ -2076,7 +2946,8 @@
     "type": "Close Range Starship Weapon",
     "value": null,
     "image": "positron_ejector.png",
-    "wikiPath": "/wiki/Positron_Ejector"
+    "wikiPath": "/wiki/Positron_Ejector",
+    "usedFor": []
   },
   {
     "id": "precision_minotaur_laser",
@@ -2085,7 +2956,8 @@
     "type": "Advanced Minotaur Mining Laser",
     "value": null,
     "image": "precision_minotaur_laser.png",
-    "wikiPath": "/wiki/Precision_Minotaur_Laser"
+    "wikiPath": "/wiki/Precision_Minotaur_Laser",
+    "usedFor": []
   },
   {
     "id": "pressure_membrane",
@@ -2094,7 +2966,8 @@
     "type": "Reinforced Barometric Stabiliser",
     "value": null,
     "image": "pressure_membrane.png",
-    "wikiPath": "/wiki/Pressure_Membrane"
+    "wikiPath": "/wiki/Pressure_Membrane",
+    "usedFor": []
   },
   {
     "id": "processed_meat",
@@ -2103,7 +2976,14 @@
     "type": "Edible Product",
     "value": 2100,
     "image": "processed_meat.png",
-    "wikiPath": "/wiki/Processed_Meat"
+    "wikiPath": "/wiki/Processed_Meat",
+    "usedFor": [
+      "technology",
+      "cooking",
+      "recharge",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "projectile_ammunition",
@@ -2112,7 +2992,12 @@
     "type": "Universal Ammo Module",
     "value": 1,
     "image": "projectile_ammunition.png",
-    "wikiPath": "/wiki/Projectile_Ammunition"
+    "wikiPath": "/wiki/Projectile_Ammunition",
+    "usedFor": [
+      "technology",
+      "ammunition",
+      "consumable"
+    ]
   },
   {
     "id": "pugneum",
@@ -2121,7 +3006,17 @@
     "type": "Anomalous Material",
     "value": 138,
     "image": "pugneum.png",
-    "wikiPath": "/wiki/Pugneum"
+    "wikiPath": "/wiki/Pugneum",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "pulsating_core",
@@ -2130,7 +3025,8 @@
     "type": "Superheated Life Fragment",
     "value": 1616,
     "image": "pulsating_core.png",
-    "wikiPath": "/wiki/Pulsating_Core"
+    "wikiPath": "/wiki/Pulsating_Core",
+    "usedFor": []
   },
   {
     "id": "pulse_spitter",
@@ -2139,7 +3035,8 @@
     "type": "Rapid Fire Projectile Weapon",
     "value": null,
     "image": "pulse_spitter.png",
-    "wikiPath": "/wiki/Pulse_Spitter"
+    "wikiPath": "/wiki/Pulse_Spitter",
+    "usedFor": []
   },
   {
     "id": "pulse_spitter_ricochet_module",
@@ -2148,7 +3045,8 @@
     "type": "Pulse Spitter Upgrade",
     "value": null,
     "image": "pulse_spitter_ricochet_module.png",
-    "wikiPath": "/wiki/Pulse_Spitter_Ricochet_Module"
+    "wikiPath": "/wiki/Pulse_Spitter_Ricochet_Module",
+    "usedFor": []
   },
   {
     "id": "pulsing_heart",
@@ -2157,7 +3055,8 @@
     "type": "Fused Organic Technology",
     "value": null,
     "image": "pulsing_heart.png",
-    "wikiPath": "/wiki/Pulsing_Heart"
+    "wikiPath": "/wiki/Pulsing_Heart",
+    "usedFor": []
   },
   {
     "id": "pure_ferrite",
@@ -2166,7 +3065,16 @@
     "type": "Processed Metallic Minerals",
     "value": 28,
     "image": "pure_ferrite.png",
-    "wikiPath": "/wiki/Pure_Ferrite"
+    "wikiPath": "/wiki/Pure_Ferrite",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "pyrite",
@@ -2175,7 +3083,14 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "pyrite.png",
-    "wikiPath": "/wiki/Pyrite"
+    "wikiPath": "/wiki/Pyrite",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "q_resonator",
@@ -2184,7 +3099,8 @@
     "type": "Starship Infra-Knife Upgrade",
     "value": null,
     "image": "q_resonator.png",
-    "wikiPath": "/wiki/Q-resonator"
+    "wikiPath": "/wiki/Q-resonator",
+    "usedFor": []
   },
   {
     "id": "quad_servo",
@@ -2193,7 +3109,13 @@
     "type": "Anomalous Material",
     "value": 20000,
     "image": "quad_servo.png",
-    "wikiPath": "/wiki/Quad_Servo"
+    "wikiPath": "/wiki/Quad_Servo",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "repair",
+      "consumable"
+    ]
   },
   {
     "id": "quantum_computer",
@@ -2202,7 +3124,11 @@
     "type": "Crafted Technology Component",
     "value": 4200,
     "image": "quantum_computer.png",
-    "wikiPath": "/wiki/Quantum_Computer"
+    "wikiPath": "/wiki/Quantum_Computer",
+    "usedFor": [
+      "crafting",
+      "technology"
+    ]
   },
   {
     "id": "quantum_processor",
@@ -2211,7 +3137,10 @@
     "type": "Advanced Crafted Product",
     "value": 4400000,
     "image": "quantum_processor.png",
-    "wikiPath": "/wiki/Quantum_Processor"
+    "wikiPath": "/wiki/Quantum_Processor",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "quartzite",
@@ -2220,7 +3149,14 @@
     "type": "Refined Stellar Metal: Purple",
     "value": 132,
     "image": "quartzite.png",
-    "wikiPath": "/wiki/Quartzite"
+    "wikiPath": "/wiki/Quartzite",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "radiant_brain",
@@ -2229,7 +3165,12 @@
     "type": "Anomalous Material",
     "value": 35000,
     "image": "radiant_brain.png",
-    "wikiPath": "/wiki/Radiant_Brain"
+    "wikiPath": "/wiki/Radiant_Brain",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "radiant_shard",
@@ -2238,7 +3179,17 @@
     "type": "Glassy Reality Intrusion",
     "value": 1900,
     "image": "radiant_shard.png",
-    "wikiPath": "/wiki/Radiant_Shard"
+    "wikiPath": "/wiki/Radiant_Shard",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "nanites",
+      "recharge",
+      "repair",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "radon",
@@ -2247,7 +3198,12 @@
     "type": "Compressed Atmospheric Gas",
     "value": 20,
     "image": "radon.png",
-    "wikiPath": "/wiki/Radon"
+    "wikiPath": "/wiki/Radon",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "rancid_flesh",
@@ -2256,7 +3212,13 @@
     "type": "Raw Ingredient",
     "value": 6200,
     "image": "rancid_flesh.png",
-    "wikiPath": "/wiki/Rancid_Flesh"
+    "wikiPath": "/wiki/Rancid_Flesh",
+    "usedFor": [
+      "technology",
+      "cooking",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "reactor_core",
@@ -2265,7 +3227,11 @@
     "type": "Rare Salvage Material",
     "value": 220000,
     "image": "reactor_core.png",
-    "wikiPath": "/wiki/Reactor_Core"
+    "wikiPath": "/wiki/Reactor_Core",
+    "usedFor": [
+      "building",
+      "egg-modifier"
+    ]
   },
   {
     "id": "remembrance",
@@ -2274,7 +3240,8 @@
     "type": "A relic of another place",
     "value": null,
     "image": "remembrance.png",
-    "wikiPath": "/wiki/Remembrance"
+    "wikiPath": "/wiki/Remembrance",
+    "usedFor": []
   },
   {
     "id": "residual_goop",
@@ -2283,7 +3250,11 @@
     "type": "Junk",
     "value": 20,
     "image": "residual_goop.png",
-    "wikiPath": "/wiki/Residual_Goop"
+    "wikiPath": "/wiki/Residual_Goop",
+    "usedFor": [
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "resonance_amplifier",
@@ -2292,7 +3263,8 @@
     "type": "Echo Seed Detection Device",
     "value": null,
     "image": "resonance_amplifier.png",
-    "wikiPath": "/wiki/Resonance_Amplifier"
+    "wikiPath": "/wiki/Resonance_Amplifier",
+    "usedFor": []
   },
   {
     "id": "resonance_matrix",
@@ -2301,7 +3273,8 @@
     "type": "Hyperdrive Upgrade: Purple Systems",
     "value": null,
     "image": "resonance_matrix.png",
-    "wikiPath": "/wiki/Resonance_Matrix"
+    "wikiPath": "/wiki/Resonance_Matrix",
+    "usedFor": []
   },
   {
     "id": "royal_echo",
@@ -2310,7 +3283,10 @@
     "type": "Lingering Soul Fragment",
     "value": 1600,
     "image": "royal_echo.png",
-    "wikiPath": "/wiki/Royal_Echo"
+    "wikiPath": "/wiki/Royal_Echo",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "runaway_mould",
@@ -2319,7 +3295,13 @@
     "type": "Junk",
     "value": 20,
     "image": "runaway_mould.png",
-    "wikiPath": "/wiki/Runaway_Mould"
+    "wikiPath": "/wiki/Runaway_Mould",
+    "usedFor": [
+      "technology",
+      "refining",
+      "nanites",
+      "egg-modifier"
+    ]
   },
   {
     "id": "rusted_metal",
@@ -2328,7 +3310,11 @@
     "type": "Junk",
     "value": 20,
     "image": "rusted_metal.png",
-    "wikiPath": "/wiki/Rusted_Metal"
+    "wikiPath": "/wiki/Rusted_Metal",
+    "usedFor": [
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "sac_venom",
@@ -2337,7 +3323,12 @@
     "type": "Trade commodity",
     "value": 64000,
     "image": "sac_venom.png",
-    "wikiPath": "/wiki/Sac_Venom"
+    "wikiPath": "/wiki/Sac_Venom",
+    "usedFor": [
+      "technology",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "sage_echo",
@@ -2346,7 +3337,10 @@
     "type": "Lingering Soul Fragment",
     "value": 1600,
     "image": "sage_echo.png",
-    "wikiPath": "/wiki/Sage_Echo"
+    "wikiPath": "/wiki/Sage_Echo",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "salt",
@@ -2355,7 +3349,16 @@
     "type": "Aquatic Mineral Extract",
     "value": 101,
     "image": "salt.png",
-    "wikiPath": "/wiki/Salt"
+    "wikiPath": "/wiki/Salt",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "cooking",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "salvaged_data",
@@ -2364,7 +3367,12 @@
     "type": "Salvaged Technology",
     "value": 52000,
     "image": "salvaged_data.png",
-    "wikiPath": "/wiki/Salvaged_Data"
+    "wikiPath": "/wiki/Salvaged_Data",
+    "usedFor": [
+      "refining",
+      "nanites",
+      "consumable"
+    ]
   },
   {
     "id": "salvaged_glass",
@@ -2373,7 +3381,12 @@
     "type": "Recovered Sentinel Components",
     "value": 3000,
     "image": "salvaged_glass.png",
-    "wikiPath": "/wiki/Salvaged_Glass"
+    "wikiPath": "/wiki/Salvaged_Glass",
+    "usedFor": [
+      "technology",
+      "building",
+      "consumable"
+    ]
   },
   {
     "id": "save_point",
@@ -2382,7 +3395,8 @@
     "type": "Construction module",
     "value": 2,
     "image": "save_point.png",
-    "wikiPath": "/wiki/Save_Point"
+    "wikiPath": "/wiki/Save_Point",
+    "usedFor": []
   },
   {
     "id": "scatter_blaster",
@@ -2391,7 +3405,8 @@
     "type": "Scatter Shot Projectile Weapon",
     "value": null,
     "image": "scatter_blaster.png",
-    "wikiPath": "/wiki/Scatter_Blaster"
+    "wikiPath": "/wiki/Scatter_Blaster",
+    "usedFor": []
   },
   {
     "id": "seed_of_dreams",
@@ -2400,7 +3415,11 @@
     "type": "Voice of the Wordless Atlas",
     "value": 1600,
     "image": "seed_of_dreams.png",
-    "wikiPath": "/wiki/Seed_of_Dreams"
+    "wikiPath": "/wiki/Seed_of_Dreams",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "seed_of_hope",
@@ -2409,7 +3428,10 @@
     "type": "Voice of the Wordless Atlas",
     "value": 1600,
     "image": "seed_of_hope.png",
-    "wikiPath": "/wiki/Seed_of_Hope"
+    "wikiPath": "/wiki/Seed_of_Hope",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "seed_of_life",
@@ -2418,7 +3440,11 @@
     "type": "Voice of the Wordless Atlas",
     "value": 1600,
     "image": "seed_of_life.png",
-    "wikiPath": "/wiki/Seed_of_Life"
+    "wikiPath": "/wiki/Seed_of_Life",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "seed_of_power",
@@ -2427,7 +3453,11 @@
     "type": "Voice of the Wordless Atlas",
     "value": 1600,
     "image": "seed_of_power.png",
-    "wikiPath": "/wiki/Seed_of_Power"
+    "wikiPath": "/wiki/Seed_of_Power",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "seed_of_will",
@@ -2436,7 +3466,11 @@
     "type": "Voice of the Wordless Atlas",
     "value": 1600,
     "image": "seed_of_will.png",
-    "wikiPath": "/wiki/Seed_of_Will"
+    "wikiPath": "/wiki/Seed_of_Will",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "seeds_of_glass",
@@ -2445,7 +3479,8 @@
     "type": "Frozen Archive",
     "value": 1616,
     "image": "seeds_of_glass.png",
-    "wikiPath": "/wiki/Seeds_of_Glass"
+    "wikiPath": "/wiki/Seeds_of_Glass",
+    "usedFor": []
   },
   {
     "id": "self_greasing_servos",
@@ -2454,7 +3489,8 @@
     "type": "Motor Efficiency Upgrade",
     "value": null,
     "image": "self_greasing_servos.png",
-    "wikiPath": "/wiki/Self-greasing_Servos"
+    "wikiPath": "/wiki/Self-greasing_Servos",
+    "usedFor": []
   },
   {
     "id": "semiconductor",
@@ -2463,7 +3499,12 @@
     "type": "Manufactured Gas Product",
     "value": 320000,
     "image": "semiconductor.png",
-    "wikiPath": "/wiki/Semiconductor"
+    "wikiPath": "/wiki/Semiconductor",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "shattered_qualia",
@@ -2472,7 +3513,10 @@
     "type": "Soul Fragment",
     "value": 16,
     "image": "shattered_qualia.png",
-    "wikiPath": "/wiki/Shattered_Qualia"
+    "wikiPath": "/wiki/Shattered_Qualia",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "shell_greaser",
@@ -2481,7 +3525,8 @@
     "type": "Scatter Blaster Upgrade",
     "value": null,
     "image": "shell_greaser.png",
-    "wikiPath": "/wiki/Shell_Greaser"
+    "wikiPath": "/wiki/Shell_Greaser",
+    "usedFor": []
   },
   {
     "id": "silicate_powder",
@@ -2490,7 +3535,14 @@
     "type": "Abundant Mineral",
     "value": 2,
     "image": "silicate_powder.png",
-    "wikiPath": "/wiki/Silicate_Powder"
+    "wikiPath": "/wiki/Silicate_Powder",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "silver",
@@ -2499,7 +3551,18 @@
     "type": "Valuable Asteroid Mineral",
     "value": 186,
     "image": "silver.png",
-    "wikiPath": "/wiki/Silver"
+    "wikiPath": "/wiki/Silver",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "nanites",
+      "recharge",
+      "repair",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "simple_translator",
@@ -2508,7 +3571,8 @@
     "type": "Automatic Language Parser",
     "value": null,
     "image": "simple_translator.png",
-    "wikiPath": "/wiki/Simple_Translator"
+    "wikiPath": "/wiki/Simple_Translator",
+    "usedFor": []
   },
   {
     "id": "sodium",
@@ -2517,7 +3581,15 @@
     "type": "Unrefined Catalytic Element",
     "value": 41,
     "image": "sodium.png",
-    "wikiPath": "/wiki/Sodium"
+    "wikiPath": "/wiki/Sodium",
+    "usedFor": [
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "sodium_nitrate",
@@ -2526,7 +3598,15 @@
     "type": "Refined Catalytic Element",
     "value": 82,
     "image": "sodium_nitrate.png",
-    "wikiPath": "/wiki/Sodium_Nitrate"
+    "wikiPath": "/wiki/Sodium_Nitrate",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "solanium",
@@ -2535,7 +3615,14 @@
     "type": "Harvested Agricultural Substance",
     "value": 70,
     "image": "solanium.png",
-    "wikiPath": "/wiki/Solanium"
+    "wikiPath": "/wiki/Solanium",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "solar_mirror",
@@ -2544,7 +3631,12 @@
     "type": "Crafted Technology Component",
     "value": 6150,
     "image": "solar_mirror.png",
-    "wikiPath": "/wiki/Solar_Mirror"
+    "wikiPath": "/wiki/Solar_Mirror",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building"
+    ]
   },
   {
     "id": "solar_vine",
@@ -2553,7 +3645,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "solar_vine.png",
-    "wikiPath": "/wiki/Solar_Vine"
+    "wikiPath": "/wiki/Solar_Vine",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "somnal_dust",
@@ -2562,7 +3657,10 @@
     "type": "Decayed Spacetime Remnant",
     "value": 1616,
     "image": "somnal_dust.png",
-    "wikiPath": "/wiki/Somnal_Dust"
+    "wikiPath": "/wiki/Somnal_Dust",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "soul_engine",
@@ -2571,7 +3669,10 @@
     "type": "Advanced Crafted Product",
     "value": 1000,
     "image": "soul_engine.png",
-    "wikiPath": "/wiki/Soul_Engine"
+    "wikiPath": "/wiki/Soul_Engine",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "spewing_vents",
@@ -2580,7 +3681,8 @@
     "type": "Fused Organic Technology",
     "value": null,
     "image": "spewing_vents.png",
-    "wikiPath": "/wiki/Spewing_Vents"
+    "wikiPath": "/wiki/Spewing_Vents",
+    "usedFor": []
   },
   {
     "id": "star_bramble",
@@ -2589,7 +3691,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "star_bramble.png",
-    "wikiPath": "/wiki/Star_Bramble"
+    "wikiPath": "/wiki/Star_Bramble",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "star_bulb",
@@ -2598,7 +3703,14 @@
     "type": "Harvested Agricultural Substance",
     "value": 32,
     "image": "star_bulb.png",
-    "wikiPath": "/wiki/Star_Bulb"
+    "wikiPath": "/wiki/Star_Bulb",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "cooking",
+      "creature-bait",
+      "egg-modifier"
+    ]
   },
   {
     "id": "star_silk",
@@ -2607,7 +3719,11 @@
     "type": "Trade Goods",
     "value": 6000,
     "image": "star_silk.png",
-    "wikiPath": "/wiki/Star_Silk"
+    "wikiPath": "/wiki/Star_Silk",
+    "usedFor": [
+      "building",
+      "selling"
+    ]
   },
   {
     "id": "starshield_battery",
@@ -2616,7 +3732,12 @@
     "type": "Portable Energy Storage",
     "value": 500,
     "image": "starshield_battery.png",
-    "wikiPath": "/wiki/Starshield_Battery"
+    "wikiPath": "/wiki/Starshield_Battery",
+    "usedFor": [
+      "building",
+      "recharge",
+      "consumable"
+    ]
   },
   {
     "id": "starship_launch_fuel",
@@ -2625,7 +3746,12 @@
     "type": "Stabilised Di-hydrogen Fuel",
     "value": 450,
     "image": "starship_launch_fuel.png",
-    "wikiPath": "/wiki/Starship_Launch_Fuel"
+    "wikiPath": "/wiki/Starship_Launch_Fuel",
+    "usedFor": [
+      "recharge",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "stasis_device",
@@ -2634,7 +3760,8 @@
     "type": "Highly Refined Technology",
     "value": 15600000,
     "image": "stasis_device.png",
-    "wikiPath": "/wiki/Stasis_Device"
+    "wikiPath": "/wiki/Stasis_Device",
+    "usedFor": []
   },
   {
     "id": "state_phasure",
@@ -2643,7 +3770,11 @@
     "type": "Unique valuable curiosity",
     "value": 1000,
     "image": "state_phasure.png",
-    "wikiPath": "/wiki/State_Phasure"
+    "wikiPath": "/wiki/State_Phasure",
+    "usedFor": [
+      "crafting",
+      "consumable"
+    ]
   },
   {
     "id": "storm_crystal",
@@ -2652,7 +3783,14 @@
     "type": "Unique valuable curiosity",
     "value": 206000,
     "image": "storm_crystal.png",
-    "wikiPath": "/wiki/Storm_Crystal"
+    "wikiPath": "/wiki/Storm_Crystal",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "consumable",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "sulphurine",
@@ -2661,7 +3799,12 @@
     "type": "Compressed Atmospheric Gas",
     "value": 20,
     "image": "sulphurine.png",
-    "wikiPath": "/wiki/Sulphurine"
+    "wikiPath": "/wiki/Sulphurine",
+    "usedFor": [
+      "crafting",
+      "refining",
+      "egg-modifier"
+    ]
   },
   {
     "id": "superconductor",
@@ -2670,7 +3813,10 @@
     "type": "Manufactured Gas Product",
     "value": 1500000,
     "image": "superconductor.png",
-    "wikiPath": "/wiki/Superconductor"
+    "wikiPath": "/wiki/Superconductor",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "superior_translator",
@@ -2679,7 +3825,8 @@
     "type": "Automatic Language Parser",
     "value": null,
     "image": "superior_translator.png",
-    "wikiPath": "/wiki/Superior_Translator"
+    "wikiPath": "/wiki/Superior_Translator",
+    "usedFor": []
   },
   {
     "id": "survey_device",
@@ -2688,7 +3835,8 @@
     "type": "Analysis Visor Upgrade",
     "value": null,
     "image": "survey_device.png",
-    "wikiPath": "/wiki/Survey_Device"
+    "wikiPath": "/wiki/Survey_Device",
+    "usedFor": []
   },
   {
     "id": "tainted_metal",
@@ -2697,7 +3845,11 @@
     "type": "Salvaged Scrap",
     "value": 380,
     "image": "tainted_metal.png",
-    "wikiPath": "/wiki/Tainted_Metal"
+    "wikiPath": "/wiki/Tainted_Metal",
+    "usedFor": [
+      "refining",
+      "nanites"
+    ]
   },
   {
     "id": "teleport_receiver",
@@ -2706,7 +3858,8 @@
     "type": "Ship-Mounted Teleportation Device",
     "value": null,
     "image": "teleport_receiver.png",
-    "wikiPath": "/wiki/Teleport_Receiver"
+    "wikiPath": "/wiki/Teleport_Receiver",
+    "usedFor": []
   },
   {
     "id": "thermal_buffer",
@@ -2715,7 +3868,8 @@
     "type": "Exocraft Hazard Protection Unit",
     "value": null,
     "image": "thermal_buffer.png",
-    "wikiPath": "/wiki/Thermal_Buffer"
+    "wikiPath": "/wiki/Thermal_Buffer",
+    "usedFor": []
   },
   {
     "id": "thermic_condensate",
@@ -2724,7 +3878,12 @@
     "type": "Enhanced Gas Product",
     "value": 50000,
     "image": "thermic_condensate.png",
-    "wikiPath": "/wiki/Thermic_Condensate"
+    "wikiPath": "/wiki/Thermic_Condensate",
+    "usedFor": [
+      "crafting",
+      "egg-modifier",
+      "selling"
+    ]
   },
   {
     "id": "trade_rocket",
@@ -2733,7 +3892,8 @@
     "type": "Mercantile Missile Summoning Device",
     "value": null,
     "image": "trade_rocket.png",
-    "wikiPath": "/wiki/Trade_Rocket"
+    "wikiPath": "/wiki/Trade_Rocket",
+    "usedFor": []
   },
   {
     "id": "trident_key",
@@ -2742,7 +3902,11 @@
     "type": "Aquatic Relic",
     "value": 1000,
     "image": "trident_key.png",
-    "wikiPath": "/wiki/Trident_Key"
+    "wikiPath": "/wiki/Trident_Key",
+    "usedFor": [
+      "technology",
+      "consumable"
+    ]
   },
   {
     "id": "trident_key_lock",
@@ -2751,7 +3915,8 @@
     "type": "Offering to the Sea",
     "value": null,
     "image": "trident_key_lock.png",
-    "wikiPath": "/wiki/Trident_Key"
+    "wikiPath": "/wiki/Trident_Key",
+    "usedFor": []
   },
   {
     "id": "tritium",
@@ -2760,7 +3925,15 @@
     "type": "Neutron-Rich Fuel Element",
     "value": 6,
     "image": "tritium.png",
-    "wikiPath": "/wiki/Tritium"
+    "wikiPath": "/wiki/Tritium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "tritium_hypercluster",
@@ -2769,7 +3942,12 @@
     "type": "Energetic Fragment",
     "value": 3200,
     "image": "tritium_hypercluster.png",
-    "wikiPath": "/wiki/Tritium_Hypercluster"
+    "wikiPath": "/wiki/Tritium_Hypercluster",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "unstable_gel",
@@ -2778,7 +3956,11 @@
     "type": "Advanced Agricultural Product",
     "value": 50000,
     "image": "unstable_gel.png",
-    "wikiPath": "/wiki/Unstable_Gel"
+    "wikiPath": "/wiki/Unstable_Gel",
+    "usedFor": [
+      "crafting",
+      "egg-modifier"
+    ]
   },
   {
     "id": "unstable_plasma",
@@ -2787,7 +3969,14 @@
     "type": "Plasma Launcher Recharge",
     "value": 5750,
     "image": "unstable_plasma.png",
-    "wikiPath": "/wiki/Unstable_Plasma"
+    "wikiPath": "/wiki/Unstable_Plasma",
+    "usedFor": [
+      "technology",
+      "building",
+      "recharge",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "uranium",
@@ -2796,7 +3985,16 @@
     "type": "Localised Earth Element",
     "value": 62,
     "image": "uranium.png",
-    "wikiPath": "/wiki/Uranium"
+    "wikiPath": "/wiki/Uranium",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "building",
+      "refining",
+      "recharge",
+      "repair",
+      "egg-modifier"
+    ]
   },
   {
     "id": "venom_urchin",
@@ -2805,7 +4003,10 @@
     "type": "Plantable Seed",
     "value": 3,
     "image": "venom_urchin.png",
-    "wikiPath": "/wiki/Venom_Urchin"
+    "wikiPath": "/wiki/Venom_Urchin",
+    "usedFor": [
+      "planting"
+    ]
   },
   {
     "id": "vile_cortex",
@@ -2814,7 +4015,12 @@
     "type": "Glorious Trophy",
     "value": 122000,
     "image": "vile_cortex.png",
-    "wikiPath": "/wiki/Vile_Cortex"
+    "wikiPath": "/wiki/Vile_Cortex",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "vile_spawn",
@@ -2823,7 +4029,11 @@
     "type": "Hungering Embryo",
     "value": 16,
     "image": "vile_spawn.png",
-    "wikiPath": "/wiki/Vile_Spawn"
+    "wikiPath": "/wiki/Vile_Spawn",
+    "usedFor": [
+      "refining",
+      "nanites"
+    ]
   },
   {
     "id": "viral_heart",
@@ -2832,7 +4042,11 @@
     "type": "Semi-Sentient Protein Strand",
     "value": 190000,
     "image": "viral_heart.png",
-    "wikiPath": "/wiki/Viral_Heart"
+    "wikiPath": "/wiki/Viral_Heart",
+    "usedFor": [
+      "building",
+      "egg-modifier"
+    ]
   },
   {
     "id": "viscous_fluids",
@@ -2841,7 +4055,13 @@
     "type": "Junk",
     "value": 20,
     "image": "viscous_fluids.png",
-    "wikiPath": "/wiki/Viscous_Fluids"
+    "wikiPath": "/wiki/Viscous_Fluids",
+    "usedFor": [
+      "technology",
+      "refining",
+      "recharge",
+      "egg-modifier"
+    ]
   },
   {
     "id": "voltaic_amplifier",
@@ -2850,7 +4070,8 @@
     "type": "Damage Overload Module",
     "value": null,
     "image": "voltaic_amplifier.png",
-    "wikiPath": "/wiki/Voltaic_Amplifier"
+    "wikiPath": "/wiki/Voltaic_Amplifier",
+    "usedFor": []
   },
   {
     "id": "walker_brain",
@@ -2859,7 +4080,12 @@
     "type": "Anomalous Material",
     "value": 35000,
     "image": "walker_brain.png",
-    "wikiPath": "/wiki/Walker_Brain"
+    "wikiPath": "/wiki/Walker_Brain",
+    "usedFor": [
+      "technology",
+      "consumable",
+      "egg-modifier"
+    ]
   },
   {
     "id": "warp_cell",
@@ -2868,7 +4094,13 @@
     "type": "Hyperdrive Charging Unit",
     "value": 46750,
     "image": "warp_cell.png",
-    "wikiPath": null
+    "wikiPath": null,
+    "usedFor": [
+      "technology",
+      "building",
+      "recharge",
+      "consumable"
+    ]
   },
   {
     "id": "warp_hypercore",
@@ -2877,7 +4109,12 @@
     "type": "Hyperdrive Charging Unit",
     "value": 46750,
     "image": "warp_hypercore.png",
-    "wikiPath": "/wiki/Warp_Hypercore"
+    "wikiPath": "/wiki/Warp_Hypercore",
+    "usedFor": [
+      "technology",
+      "recharge",
+      "consumable"
+    ]
   },
   {
     "id": "waveform_oscillator",
@@ -2886,7 +4123,8 @@
     "type": "Blaze Javelin Upgrade",
     "value": null,
     "image": "waveform_oscillator.png",
-    "wikiPath": "/wiki/Waveform_Oscillator"
+    "wikiPath": "/wiki/Waveform_Oscillator",
+    "usedFor": []
   },
   {
     "id": "weaver_echo",
@@ -2895,7 +4133,10 @@
     "type": "Lingering Soul Fragment",
     "value": 1600,
     "image": "weaver_echo.png",
-    "wikiPath": "/wiki/Weaver_Echo"
+    "wikiPath": "/wiki/Weaver_Echo",
+    "usedFor": [
+      "crafting"
+    ]
   },
   {
     "id": "whalesong_flute",
@@ -2904,7 +4145,10 @@
     "type": "Cosmic Melody Instrument",
     "value": 16,
     "image": "whalesong_flute.png",
-    "wikiPath": "/wiki/Whalesong_Flute"
+    "wikiPath": "/wiki/Whalesong_Flute",
+    "usedFor": [
+      "consumable"
+    ]
   },
   {
     "id": "wings_of_aeron",
@@ -2913,7 +4157,8 @@
     "type": "Corvette Flight Stabliser",
     "value": 1400000,
     "image": "wings_of_aeron.png",
-    "wikiPath": "/wiki/Wings_of_Aeron"
+    "wikiPath": "/wiki/Wings_of_Aeron",
+    "usedFor": []
   },
   {
     "id": "wiring_loom",
@@ -2922,7 +4167,12 @@
     "type": "Universal Technology Platform",
     "value": 25000,
     "image": "wiring_loom.png",
-    "wikiPath": "/wiki/Wiring_Loom"
+    "wikiPath": "/wiki/Wiring_Loom",
+    "usedFor": [
+      "crafting",
+      "technology",
+      "repair"
+    ]
   },
   {
     "id": "wormhole_brain",
@@ -2931,6 +4181,7 @@
     "type": "Sentient Vessel Node",
     "value": null,
     "image": "wormhole_brain.png",
-    "wikiPath": "/wiki/Wormhole_Brain"
+    "wikiPath": "/wiki/Wormhole_Brain",
+    "usedFor": []
   }
 ]

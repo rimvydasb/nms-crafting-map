@@ -54,13 +54,21 @@ export class Graph {
   get itemPanelProps(): ItemPanelProps {
     const node = this.selected;
     if (!node) {
-      return { item: null, acquisition: undefined, madeBy: [], pinned: false, onPin: () => {} };
+      return {
+        item: null,
+        acquisition: undefined,
+        madeBy: [],
+        communityUsage: undefined,
+        pinned: false,
+        onPin: () => {},
+      };
     }
     const id = node.item.id;
     return {
       item: node.item,
       acquisition: this.recipeGraph.acquisition(id),
       madeBy: [...new Set(this.recipeGraph.recipesProducing(id).map((r) => r.type))],
+      communityUsage: this.recipeGraph.communityUsage(id),
       pinned: isPinned(node),
       onPin: (pinned) => this.setPinned(node, pinned),
     };

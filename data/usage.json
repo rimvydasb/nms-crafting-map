@@ -1,0 +1,63 @@
+{
+  "$comment": "What items are good for, from player knowledge: the game files cannot say this. Keyed by item id. The usages the game defines are in each item's usedFor in items.json. Vocabulary: src/domain/usage.ts (COMMUNITY_USAGES).",
+  "stasis_device": {
+    "uses": ["money-route", "sell-only"],
+    "note": "The top of the best-known crafting money chain. Crafting it from farmed and refined ingredients sells for millions of units each."
+  },
+  "fusion_ignitor": {
+    "uses": ["money-route", "sell-only"],
+    "note": "Sells for as much as the Stasis Device (15.6 million units) and shares the Quantum Processor step with it."
+  },
+  "quantum_processor": {
+    "uses": ["money-route"],
+    "note": "Step towards both the Stasis Device and the Fusion Ignitor; also sells well on its own."
+  },
+  "cryogenic_chamber": {
+    "uses": ["money-route"],
+    "note": "Step towards the Stasis Device."
+  },
+  "living_glass": {
+    "uses": ["money-route"],
+    "note": "Classic early farm product from Lubricant and Glass; sells well."
+  },
+  "circuit_board": {
+    "uses": ["money-route"],
+    "note": "Classic farm product from Heat Capacitor and Poly Fibre."
+  },
+  "liquid_explosive": {
+    "uses": ["money-route"],
+    "note": "Classic farm product from Unstable Gel and Acid."
+  },
+  "carbon": {
+    "uses": ["early-game", "keep-stocked"],
+    "note": "Recharges the Mining Beam and most base and Exocraft technologies."
+  },
+  "ferrite_dust": {
+    "uses": ["early-game", "keep-stocked"],
+    "note": "Reloads the Boltcaster and is the base of most base parts and early crafting."
+  },
+  "sodium": {
+    "uses": ["early-game"],
+    "note": "Recharges Hazard Protection and the starship's Deflector Shield."
+  },
+  "oxygen": {
+    "uses": ["early-game"],
+    "note": "Recharges Life Support."
+  },
+  "di_hydrogen": {
+    "uses": ["early-game"],
+    "note": "Refines into Di-hydrogen Jelly and is crafted into Starship Launch Fuel."
+  },
+  "chromatic_metal": {
+    "uses": ["keep-stocked"],
+    "note": "Needed by a large share of technologies, upgrades and repairs."
+  },
+  "wiring_loom": {
+    "uses": ["keep-stocked"],
+    "note": "More than 70 technologies and upgrades on the map need it, and it cannot be crafted. Buy it or salvage it whenever you can."
+  },
+  "warp_cell": {
+    "uses": ["keep-stocked"],
+    "note": "Charges the Hyperdrive for every jump between star systems."
+  }
+}

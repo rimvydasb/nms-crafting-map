@@ -27,7 +27,11 @@ type ScopeFile = Scope & {
 };
 
 const CACHE_DIR = ".cache/game-data";
-const HEADERS = { "User-Agent": "nms-crafting-map-data-update" };
+// GITHUB_TOKEN (e.g. `GITHUB_TOKEN=$(gh auth token)`) avoids the GitHub API's low limit for anonymous requests.
+const HEADERS: Record<string, string> = {
+  "User-Agent": "nms-crafting-map-data-update",
+  ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
+};
 
 function argValue(name: string): string | undefined {
   const i = process.argv.indexOf(name);
@@ -70,6 +74,8 @@ function report(before: GameDataSource, after: GameDataSource): string[] {
   const added = after.items.filter((i) => !oldItems.has(i.id));
   const removed = before.items.filter((i) => !newItems.has(i.id));
   const revalued = after.items.filter((i) => oldItems.has(i.id) && oldItems.get(i.id)?.value !== i.value);
+  const usesOf = (i: Item | undefined) => (i?.usedFor ?? []).join(", ") || "none";
+  const reused = after.items.filter((i) => oldItems.has(i.id) && usesOf(oldItems.get(i.id)) !== usesOf(i));
 
   const describe = (r: GameDataSource["recipes"][number]) =>
     `${r.type}: ${r.inputs.map((i) => `${i.quantity} ${name(i.item)}`).join(" + ")} -> ${r.output.quantity} ${name(
@@ -96,6 +102,10 @@ function report(before: GameDataSource, after: GameDataSource): string[] {
     "Values changed",
     revalued.map((i) => `${i.name}: ${oldItems.get(i.id)?.value ?? "none"} -> ${i.value ?? "none"}`),
   );
+  section(
+    "Usages changed",
+    reused.map((i) => `${i.name}: ${usesOf(oldItems.get(i.id))} -> ${usesOf(i)}`),
+  );
   section("Recipes added", addedRecipes.map(describe));
   section("Recipes removed", removedRecipes.map(describe));
   lines.push(
@@ -112,7 +122,7 @@ async function main() {
   console.log(`Source: ${repo} ${commit.sha.slice(0, 10)} (${commit.date}) "${commit.message}"`);
 
   const sourceItems = new Map<string, { file: string; item: SourceItem }>();
-  for (const file of scope.itemFiles) {
+  for (const file of [...scope.itemFiles, ...(scope.usageFiles ?? [])]) {
     const list: SourceItem[] = JSON.parse((await sourceFile(repo, commit.sha, `${jsonPath}/${file}.json`)).toString());
     list.forEach((item) => sourceItems.has(item.Id) || sourceItems.set(item.Id, { file, item }));
   }

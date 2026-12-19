@@ -1,5 +1,6 @@
 import { validateAcquisition } from "./acquisition.ts";
 import { ITEM_ID_PATTERN, recipeId } from "./ids.ts";
+import { validateCommunityUsage, validateGameUsages } from "./usage.ts";
 import { GameDataSource, Ingredient, RECIPE_TYPES } from "./types.ts";
 
 export type ValidationIssue = {
@@ -48,6 +49,7 @@ export function validateGameData(data: GameDataSource): ValidationIssue[] {
     if (item.value !== null && !(typeof item.value === "number" && Number.isFinite(item.value) && item.value >= 0)) {
       add(`${path}.value`, `value must be a number >= 0 or null, got ${JSON.stringify(item.value)}`);
     }
+    issues.push(...validateGameUsages(`${path}.usedFor`, item.usedFor));
   });
 
   const checkIngredient = (path: string, ingredient: Ingredient | undefined) => {
@@ -96,6 +98,9 @@ export function validateGameData(data: GameDataSource): ValidationIssue[] {
 
   if (data.acquisition !== undefined) {
     issues.push(...validateAcquisition(data.acquisition, itemIds));
+  }
+  if (data.usage !== undefined) {
+    issues.push(...validateCommunityUsage(data.usage, itemIds));
   }
 
   return issues;

@@ -21,6 +21,8 @@
     "Corvette",
     "Exocraft"
   ],
+  "usageFiles": ["Station"],
+  "$usageFiles": "Read only to find what items are used for (space station parts cost items); their items never go on the map.",
   "includeFiles": ["Products", "Raw Materials"],
   "includeIds": [
     "BAIT_BASIC",

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { convertGameData, Scope, SourceItem, SourceRecipe } from "../../scripts/lib/convertGameData";
+import { convertGameData, gameUsages, Scope, SourceItem, SourceRecipe } from "../../scripts/lib/convertGameData";
 
 function sourceItems(entries: [string, SourceItem][]) {
   return new Map(entries.map(([file, item]) => [item.Id, { file, item }]));
@@ -195,5 +195,65 @@ describe("convertGameData", () => {
       inputs: [{ item: "trident_key", quantity: 1 }],
       output: { item: "trident_key_lock", quantity: 1 },
     });
+  });
+
+  it("stores each item's game usages, from every source file", () => {
+    const byId = new Map(convert().items.map((i) => [i.id, i.usedFor]));
+    // Ferrite Dust: crafts ammunition, builds a wall (not on the map), is needed by a technology, refines, cooks.
+    expect(byId.get("ferrite_dust")).toEqual(["crafting", "technology", "building", "refining", "cooking"]);
+    expect(byId.get("larval_core")).toEqual(["refining", "nanites"]);
+    expect(byId.get("pure_ferrite")).toEqual([]);
+  });
+});
+
+describe("gameUsages", () => {
+  const items = new Map<string, { file: string; item: SourceItem }>(
+    (
+      [
+        ["Raw Materials", { Id: "FUEL1", Name: "Carbon" }],
+        ["Raw Materials", { Id: "LAND1", Name: "Ferrite Dust" }],
+        ["Products", { Id: "AMMO", Name: "Projectile Ammunition", Consumable: true }],
+        ["Products", { Id: "SEED", Name: "Frostwort", Group: "Plantable Seed" }],
+        ["Curiosities", { Id: "CRYSTAL", Name: "Storm Crystal", GoodForSelling: true, EggModifierIngredient: true }],
+        ["Technology", { Id: "LASER", Name: "Mining Beam", ChargeBy: ["FUEL1"] }],
+        [
+          "Others",
+          {
+            Id: "BOLT",
+            Name: "Boltcaster",
+            Teach: true,
+            AmmoId: "AMMO",
+            RequiredItems: [{ Id: "LAND1", Quantity: 1 }],
+          },
+        ],
+        ["Others", { Id: "SHIPSLOT_DMG3", Name: "Damaged slot", RequiredItems: [{ Id: "CRYSTAL", Quantity: 1 }] }],
+        ["Others", { Id: "OBSOLETE", Name: "Obsolete Technology", RequiredItems: [{ Id: "SEED", Quantity: 1 }] }],
+        ["Station", { Id: "STA_SIGN", Name: "Satellite Sign", RequiredItems: [{ Id: "FUEL1", Quantity: 1 }] }],
+        ["Food", { Id: "BAIT_BASIC", Name: "Creature Pellets" }],
+      ] as [string, SourceItem][]
+    ).map(([file, item]) => [item.Id, { file, item }]),
+  );
+  const recipes: SourceRecipe[] = [
+    {
+      Id: "C1",
+      Category: "Cooking",
+      Cooking: true,
+      RecipeType: "UI_COOK_BAIT",
+      Result: { Id: "BAIT_BASIC", Amount: 1 },
+      Ingredients: [{ Id: "FUEL1", Amount: 1 }],
+    },
+  ];
+  const usages = gameUsages(items, recipes, new Set(["OBSOLETE", "SHIPSLOT_DMG3"]));
+  const of = (id: string) => [...(usages.get(id) ?? [])].sort();
+
+  it("reads recharge and ammunition from technologies, and technologies by their Teach field", () => {
+    expect(of("FUEL1")).toEqual(["building", "creature-bait", "recharge"]);
+    expect(of("AMMO")).toEqual(["ammunition", "consumable"]);
+    expect(of("LAND1")).toEqual(["technology"]);
+  });
+
+  it("counts damaged slots as repairs even when excluded, and skips other excluded items", () => {
+    expect(of("CRYSTAL")).toEqual(["egg-modifier", "repair", "selling"]);
+    expect(of("SEED")).toEqual(["planting"]);
   });
 });

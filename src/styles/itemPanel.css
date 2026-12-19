@@ -72,7 +72,8 @@
 
 /* Where to get it */
 
-#item-panel .item-sources {
+#item-panel .item-sources,
+#item-panel .item-usages {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -112,6 +113,12 @@
 #item-panel .chip.method-crafting {
   border-color: var(--box-border);
   color: var(--muted);
+  background: none;
+}
+
+/* Community knowledge, not from the game files: dashed, so it reads as a softer claim. */
+#item-panel .chip.chip-community {
+  border-style: dashed;
   background: none;
 }
 
