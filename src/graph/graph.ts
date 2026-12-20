@@ -54,6 +54,7 @@ export class Graph {
       onDirection: () => this.triggerAction("TOGGLE_DIRECTION"),
       onReset: () => this.triggerAction("RESET_SEARCH"),
       onToggleType: (type) => this.triggerAction("TOGGLE_TYPE", type),
+      onResetTypes: () => this.triggerAction("RESET_TYPES"),
       search: this.query.search,
       mode: this.query.mode,
       types: this.query.types,
@@ -104,6 +105,9 @@ export class Graph {
         }
         break;
       }
+      case "RESET_TYPES":
+        this.query = { ...this.query, types: ALL_ITEM_TYPES };
+        break;
       case "RESET_SEARCH":
         this.query = INITIAL_QUERY;
         this.selected = undefined;

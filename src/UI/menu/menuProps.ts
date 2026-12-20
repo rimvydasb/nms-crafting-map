@@ -10,4 +10,6 @@ export type MenuProps = {
   onDirection: () => void;
   onReset: () => void;
   onToggleType: (type: ItemType) => void;
+  /** Shows every item type again. */
+  onResetTypes: () => void;
 };

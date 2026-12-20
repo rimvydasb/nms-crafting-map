@@ -42,3 +42,27 @@
   margin: 0;
   accent-color: var(--orange-0);
 }
+
+.type-filter button.reset {
+  padding: 4px 10px;
+  border: 1px dashed var(--box-border);
+  border-radius: 999px;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    border-color 100ms,
+    color 100ms;
+}
+
+.type-filter button.reset:hover:not(:disabled) {
+  border-color: var(--orange-0);
+  color: var(--orange-0);
+}
+
+.type-filter button.reset:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

@@ -35,6 +35,15 @@ export function Menu(props: MenuProps) {
               {ITEM_TYPES[type]}
             </label>
           ))}
+          <button
+            type="button"
+            className="reset"
+            title="Show all element types"
+            disabled={props.types.size === ITEM_TYPE_IDS.length}
+            onClick={() => props.onResetTypes()}
+          >
+            Reset
+          </button>
         </fieldset>
 
         <div className="type-radio">
