@@ -7,7 +7,7 @@ comes from, what the last update changed, and how to update it again after a new
 
 | File                                       | What it is                                                                 | Edited by                                        |
 | ------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------------ |
-| `items.json`, `recipes.json`               | Items (name, type, value in units, icon) and crafting and refining recipes | `npm run data:update` only. Do not edit by hand. |
+| `items.json`, `recipes.json`               | Items (name, type label, value in units, icon) and crafting and refining recipes | `npm run data:update` only. Do not edit by hand. |
 | `source.json`                              | The source version that `items.json` and `recipes.json` were made from     | `npm run data:update`                            |
 | `scope.json`                               | Which game items and recipes go on the map                                 | You, or the agent                                |
 | `manual/items.json`, `manual/recipes.json` | Items and recipes that the game data does not have                         | You, or the agent                                |

@@ -16,7 +16,8 @@ export type Item = {
   readonly id: ItemId;
   readonly name: string;
   readonly category: string;
-  readonly type: string;
+  /** The game's descriptive label (its Group), e.g. "Orbital Platform Evaluation Device". */
+  readonly typeLabel: string;
   /** Unit value in units ($). null when unknown. */
   readonly value: number | null;
   /** Icon file name, relative to the site's assets/ folder. */

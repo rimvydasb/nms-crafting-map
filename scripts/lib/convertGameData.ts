@@ -211,7 +211,7 @@ export function convertGameData(
       id,
       name,
       category: item.Category ?? "",
-      type: item.Group ?? "",
+      typeLabel: item.Group ?? "",
       value: item.CurrencyType === "Credits" && typeof item.BaseValueUnits === "number" ? item.BaseValueUnits : null,
       image,
       wikiPath:

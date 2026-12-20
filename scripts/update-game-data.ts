@@ -92,7 +92,7 @@ function report(before: GameDataSource, after: GameDataSource): string[] {
   };
   section(
     "Items added",
-    added.map((i: Item) => `${i.name} [${i.type}] ${i.value ?? "no value"}`),
+    added.map((i: Item) => `${i.name} [${i.typeLabel}] ${i.value ?? "no value"}`),
   );
   section(
     "Items removed",
