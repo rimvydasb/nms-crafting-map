@@ -51,7 +51,8 @@ export function Menu(props: MenuProps) {
         <p>Drag empty space to move around</p>
         <p>Scroll or pinch to zoom in/out</p>
         <p>Click or tap an element to see its recipes or usages</p>
-        <p>Untick an element type to hide those elements and their arrows</p>
+        <p>Untick an element type to hide it from the map and from search results</p>
+        <p>A found element always shows all its recipes or usages, of every type</p>
         <p>Drag an element or tick "Pin Element" to lock it</p>
         <p>Untick "Pin Element" to make it float again</p>
       </div>

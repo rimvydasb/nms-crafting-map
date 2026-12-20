@@ -61,7 +61,7 @@ export class ViewModelBuilder {
         if (input === recipe.output.item) {
           return;
         }
-        // An input of a hidden type has no node, so no arrow.
+        // With no search, an input of a hidden type has no node, so no arrow.
         if (!shown.has(input)) {
           return;
         }

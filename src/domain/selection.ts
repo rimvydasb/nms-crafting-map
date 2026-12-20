@@ -7,7 +7,10 @@ export type SelectionMode = "recipe" | "usage";
 export type SelectionQuery = {
   readonly search: string;
   readonly mode: SelectionMode;
-  /** Item types to show. Items of other types are never on the map, nor are the arrows to and from them. */
+  /**
+   * Item types to show. With no search, only items of these types are on the map. With a search, only items of these
+   * types match, but their recipes or usages are shown in full, with items of every type.
+   */
   readonly types: ReadonlySet<ItemType>;
 };
 
@@ -16,15 +19,16 @@ export const ALL_ITEM_TYPES: ReadonlySet<ItemType> = new Set(ITEM_TYPE_IDS);
 export type Selection = {
   /** Items whose name matches the search. Empty when there is no search. */
   readonly matchedItemIds: ReadonlySet<ItemId>;
-  /** Items to show: the matched items and every item of a shown type in the selected recipes. */
+  /** Items to show: the matched items and every item in the selected recipes. */
   readonly itemIds: readonly ItemId[];
-  /** Recipes whose output is shown. Their inputs of hidden types are not in itemIds and get no arrow. */
+  /** With no search, inputs of hidden types are not in itemIds: they get no arrow. */
   readonly recipes: readonly Recipe[];
 };
 
 /**
- * Picks the part of the graph to show for a search and the item types. With no search, every item of the shown
- * types is shown.
+ * Picks the part of the graph to show. With no search: every item of the shown types, and the arrows between them.
+ * With a search: the items of the shown types whose name matches, and all their recipes (or usages) with every item
+ * in them, of any type, so that a match never looks unused.
  */
 export function selectSubgraph(graph: RecipeGraph, { search, mode, types }: SelectionQuery): Selection {
   const shown = (id: ItemId) => types.has(graph.requireItem(id).type);
@@ -43,12 +47,12 @@ export function selectSubgraph(graph: RecipeGraph, { search, mode, types }: Sele
   const recipes = new Set<Recipe>();
   matched.forEach((id) => {
     const found = mode === "recipe" ? graph.recipesProducing(id) : graph.recipesUsing(id);
-    found.filter((r) => shown(r.output.item)).forEach((r) => recipes.add(r));
+    found.forEach((r) => recipes.add(r));
   });
 
   const itemIds = new Set<ItemId>(matched);
   recipes.forEach((r) => {
-    r.inputs.forEach((i) => shown(i.item) && itemIds.add(i.item));
+    r.inputs.forEach((i) => itemIds.add(i.item));
     itemIds.add(r.output.item);
   });
 

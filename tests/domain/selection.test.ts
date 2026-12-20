@@ -40,13 +40,20 @@ describe("selectSubgraph", () => {
     expect(s.recipes.map((r) => r.output.item)).not.toContain("antimatter");
   });
 
-  it("does not match items of unticked types, nor show hidden inputs", () => {
-    expect(
-      selectSubgraph(graph, { search: "antimatter", mode: "recipe", types: new Set(["resource"]) }).itemIds,
-    ).toEqual([]);
-    const s = selectSubgraph(graph, { search: "antimatter", mode: "recipe", types: new Set(["product"]) });
-    expect(s.itemIds).toEqual(["antimatter"]);
-    expect(s.recipes).toHaveLength(1);
+  it("does not match items of unticked types", () => {
+    const s = selectSubgraph(graph, { search: "antimatter", mode: "recipe", types: new Set(["resource"]) });
+    expect(s.itemIds).toEqual([]);
+    expect(s.recipes).toEqual([]);
+  });
+
+  it("shows all recipes and usages of a match, with items of unticked types", () => {
+    const recipe = selectSubgraph(graph, { search: "antimatter", mode: "recipe", types: new Set(["product"]) });
+    expect([...recipe.matchedItemIds]).toEqual(["antimatter"]);
+    expect([...recipe.itemIds].sort()).toEqual(["antimatter", "chromatic_metal", "condensed_carbon"]);
+    expect(recipe.recipes).toHaveLength(1);
+
+    const usage = selectSubgraph(graph, { search: "chromatic", mode: "usage", types: new Set(["resource"]) });
+    expect([...usage.itemIds].sort()).toEqual(["antimatter", "chromatic_metal", "condensed_carbon"]);
   });
 
   it("returns nothing for a search without matches", () => {
