@@ -1,4 +1,5 @@
 import { Acquisition, LOCATIONS, METHODS, SYSTEMS, WORLDS } from "../domain/acquisition";
+import { itemSpecialKindLabel } from "../domain/itemKind";
 import { Item, RecipeType } from "../domain/types";
 import { COMMUNITY_USAGES, CommunityUsageEntry, GAME_USAGES } from "../domain/usage";
 
@@ -40,9 +41,25 @@ export function ItemPanel({ item, acquisition, madeBy, communityUsage, pinned, o
           </label>
         </div>
       </div>
+      <Kind item={item} />
       <Sources acquisition={acquisition} madeBy={madeBy} />
       <Usages item={item} communityUsage={communityUsage} />
     </aside>
+  );
+}
+
+function Kind({ item }: { item: Item }) {
+  const kind = itemSpecialKindLabel(item.itemSpecialKind);
+  if (!kind) {
+    return null;
+  }
+  return (
+    <section className="item-kind" aria-label="Item kind">
+      <dl>
+        <dt>Item Kind</dt>
+        <dd title={item.typeLabel || undefined}>{kind}</dd>
+      </dl>
+    </section>
   );
 }
 

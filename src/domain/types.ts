@@ -15,7 +15,8 @@ export const RECIPE_TYPES: readonly RecipeType[] = ["crafting", "refining"];
 export type Item = {
   readonly id: ItemId;
   readonly name: string;
-  readonly category: string;
+  /** The game's Category: a substance class (Earth, Stellar...) or where a technology installs (Weapon, AllShipsExceptAlien...). "" for products. */
+  readonly itemSpecialKind: string;
   /** The game's descriptive label (its Group), e.g. "Orbital Platform Evaluation Device". */
   readonly typeLabel: string;
   /** Unit value in units ($). null when unknown. */

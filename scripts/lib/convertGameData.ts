@@ -210,7 +210,7 @@ export function convertGameData(
     items.push({
       id,
       name,
-      category: item.Category ?? "",
+      itemSpecialKind: item.Category ?? "",
       typeLabel: item.Group ?? "",
       value: item.CurrencyType === "Credits" && typeof item.BaseValueUnits === "number" ? item.BaseValueUnits : null,
       image,

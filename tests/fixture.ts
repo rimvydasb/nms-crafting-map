@@ -1,7 +1,16 @@
 import { GameDataSource, Item, RecipeSource } from "../src/domain/types";
 
 export function item(id: string, name: string, value: number | null = 10): Item {
-  return { id, name, category: "Test", typeLabel: "Test", value, image: `${id}.png`, wikiPath: null, usedFor: [] };
+  return {
+    id,
+    name,
+    itemSpecialKind: "Test",
+    typeLabel: "Test",
+    value,
+    image: `${id}.png`,
+    wikiPath: null,
+    usedFor: [],
+  };
 }
 
 export function recipe(type: RecipeSource["type"], inputs: [string, number][], output: [string, number]): RecipeSource {
