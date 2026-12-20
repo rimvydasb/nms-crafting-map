@@ -2,6 +2,7 @@
   {
     "id": "ablative_armour",
     "name": "Ablative Armour",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Shield Upgrade",
     "value": null,
@@ -12,6 +13,7 @@
   {
     "id": "acid",
     "name": "Acid",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 188000,
@@ -26,6 +28,7 @@
   {
     "id": "activated_cadmium",
     "name": "Activated Cadmium",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Red",
     "value": 111,
@@ -40,6 +43,7 @@
   {
     "id": "activated_copper",
     "name": "Activated Copper",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Yellow",
     "value": 75,
@@ -55,6 +59,7 @@
   {
     "id": "activated_emeril",
     "name": "Activated Emeril",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Green",
     "value": 134,
@@ -69,6 +74,7 @@
   {
     "id": "activated_indium",
     "name": "Activated Indium",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Blue",
     "value": 165,
@@ -83,6 +89,7 @@
   {
     "id": "activated_quartzite",
     "name": "Activated Quartzite",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Purple",
     "value": 165,
@@ -98,6 +105,7 @@
   {
     "id": "advanced_mining_laser",
     "name": "Advanced Mining Laser",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Mining Beam Companion Unit",
     "value": null,
@@ -108,6 +116,7 @@
   {
     "id": "advanced_translator",
     "name": "Advanced Translator",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Automatic Language Parser",
     "value": null,
@@ -118,6 +127,7 @@
   {
     "id": "aeron_drive",
     "name": "Aeron Drive",
+    "type": "technology",
     "itemSpecialKind": "",
     "typeLabel": "Corvette Main Engine",
     "value": 1400000,
@@ -128,6 +138,7 @@
   {
     "id": "air_filtration_unit",
     "name": "Air Filtration Unit",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Hazard Protection Unit",
     "value": null,
@@ -138,6 +149,7 @@
   {
     "id": "albumen_pearl_orb",
     "name": "Albumen Pearl Orb",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Orb Plant",
     "value": 3,
@@ -148,6 +160,7 @@
   {
     "id": "amino_chamber",
     "name": "Amino Chamber",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 12300,
@@ -162,6 +175,7 @@
   {
     "id": "ammonia",
     "name": "Ammonia",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -178,6 +192,7 @@
   {
     "id": "amplified_cartridges",
     "name": "Amplified Cartridges",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Pulse Spitter Upgrade",
     "value": null,
@@ -188,6 +203,7 @@
   {
     "id": "ancestral_memories",
     "name": "Ancestral Memories",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Recessive Creature Genes",
     "value": 1616,
@@ -200,6 +216,7 @@
   {
     "id": "ancient_key",
     "name": "Ancient Key",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Timeless Artifact",
     "value": 1000,
@@ -213,6 +230,7 @@
   {
     "id": "ancient_lock",
     "name": "Ancient Lock",
+    "type": "building",
     "itemSpecialKind": "Maintenance",
     "typeLabel": "Heavy Locking Mechanism",
     "value": null,
@@ -223,6 +241,7 @@
   {
     "id": "anti_gravity_well",
     "name": "Anti-gravity Well",
+    "type": "technology",
     "itemSpecialKind": "RobotShip",
     "typeLabel": "Aeron Sub-Orbital Engine",
     "value": null,
@@ -233,6 +252,7 @@
   {
     "id": "antimatter",
     "name": "Antimatter",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 5233,
@@ -249,6 +269,7 @@
   {
     "id": "antimatter_housing",
     "name": "Antimatter Housing",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 6500,
@@ -262,6 +283,7 @@
   {
     "id": "archive_bypass_implant",
     "name": "Archive Bypass Implant",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Subcutaneous Access Circuit",
     "value": null,
@@ -272,6 +294,7 @@
   {
     "id": "aronium",
     "name": "Aronium",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -286,6 +309,7 @@
   {
     "id": "atlantid_reactor",
     "name": "Atlantid Reactor",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Salvaged Autophage Component",
     "value": 16000,
@@ -298,6 +322,7 @@
   {
     "id": "atlantideum",
     "name": "Atlantideum",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Disharmonic Metal",
     "value": 138,
@@ -316,6 +341,7 @@
   {
     "id": "atlantideum_chamber",
     "name": "Atlantideum Chamber",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voltaic Component",
     "value": 646,
@@ -326,6 +352,7 @@
   {
     "id": "atmospheric_control_unit",
     "name": "Atmospheric Control Unit",
+    "type": "technology",
     "itemSpecialKind": "Freighter",
     "typeLabel": "Freighter Life Support Module",
     "value": null,
@@ -336,6 +363,7 @@
   {
     "id": "barrel_ioniser",
     "name": "Barrel Ioniser",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Boltcaster Upgrade",
     "value": null,
@@ -346,6 +374,7 @@
   {
     "id": "basalt",
     "name": "Basalt",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -359,6 +388,7 @@
   {
     "id": "blaze_javelin",
     "name": "Blaze Javelin",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Energy Beam Weapon",
     "value": null,
@@ -369,6 +399,7 @@
   {
     "id": "boltcaster_ricochet_module",
     "name": "Boltcaster Ricochet Module",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Boltcaster Upgrade",
     "value": null,
@@ -379,6 +410,7 @@
   {
     "id": "cactus_flesh",
     "name": "Cactus Flesh",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 28,
@@ -395,6 +427,7 @@
   {
     "id": "cadmium",
     "name": "Cadmium",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Red",
     "value": 83,
@@ -412,6 +445,7 @@
   {
     "id": "cadmium_drive",
     "name": "Cadmium Drive",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Hyperdrive Upgrade: Red Systems",
     "value": null,
@@ -422,6 +456,7 @@
   {
     "id": "captured_nanode",
     "name": "Captured Nanode",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -435,6 +470,7 @@
   {
     "id": "carbon",
     "name": "Carbon",
+    "type": "resource",
     "itemSpecialKind": "Fuel",
     "typeLabel": "Unrefined Organic Element",
     "value": 12,
@@ -454,6 +490,7 @@
   {
     "id": "carbon_nanotubes",
     "name": "Carbon Nanotubes",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 500,
@@ -471,6 +508,7 @@
   {
     "id": "cargo_scan_deflector",
     "name": "Cargo Scan Deflector",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Anti-Probe Countermeasures",
     "value": null,
@@ -481,6 +519,7 @@
   {
     "id": "chlorine",
     "name": "Chlorine",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Processed Aquatic Mineral",
     "value": 205,
@@ -497,6 +536,7 @@
   {
     "id": "chromatic_metal",
     "name": "Chromatic Metal",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Highly Refined Stellar Metal",
     "value": 88,
@@ -516,6 +556,7 @@
   {
     "id": "circuit_board",
     "name": "Circuit Board",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 916250,
@@ -529,6 +570,7 @@
   {
     "id": "classic_chair",
     "name": "Classic Chair",
+    "type": "building",
     "itemSpecialKind": "",
     "typeLabel": "Furniture",
     "value": 800,
@@ -539,6 +581,7 @@
   {
     "id": "cloaking_device",
     "name": "Cloaking Device",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Active Camouflage Unit",
     "value": null,
@@ -549,6 +592,7 @@
   {
     "id": "cobalt",
     "name": "Cobalt",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Subterranean Mineral",
     "value": 76,
@@ -565,6 +609,7 @@
   {
     "id": "combat_scope",
     "name": "Combat Scope",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Weapon Precision Enhancement",
     "value": null,
@@ -575,6 +620,7 @@
   {
     "id": "comet_dust",
     "name": "Comet Dust",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Condensate Powder",
     "value": 190,
@@ -588,6 +634,7 @@
   {
     "id": "condensed_carbon",
     "name": "Condensed Carbon",
+    "type": "resource",
     "itemSpecialKind": "Fuel",
     "typeLabel": "Refined Organic Element",
     "value": 24,
@@ -607,6 +654,7 @@
   {
     "id": "condensed_stellar_ice",
     "name": "Condensed Stellar Ice",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Valuable Comet Fragment",
     "value": 13000,
@@ -620,6 +668,7 @@
   {
     "id": "conflict_scanner",
     "name": "Conflict Scanner",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Long-range Sensor Technology",
     "value": null,
@@ -630,6 +679,7 @@
   {
     "id": "consciousness_bridge",
     "name": "Consciousness Bridge",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Reactivated Neural Ladder",
     "value": 1616,
@@ -640,6 +690,7 @@
   {
     "id": "construct_limbs",
     "name": "Construct Limbs",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Salvaged Autophage Component",
     "value": 4000,
@@ -650,6 +701,7 @@
   {
     "id": "convergence_cube",
     "name": "Convergence Cube",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Trade commodity",
     "value": 13063,
@@ -662,6 +714,7 @@
   {
     "id": "copper",
     "name": "Copper",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Yellow",
     "value": 41,
@@ -679,6 +732,7 @@
   {
     "id": "corrupted_ichor",
     "name": "Corrupted Ichor",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Corrosive Biofluid",
     "value": 1616,
@@ -693,6 +747,7 @@
   {
     "id": "counterfeit_circuits",
     "name": "Counterfeit Circuits",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Smuggled Goods",
     "value": 68000,
@@ -706,6 +761,7 @@
   {
     "id": "creature_pellets",
     "name": "Creature Pellets",
+    "type": "food",
     "itemSpecialKind": "",
     "typeLabel": "Compressed Nutrients",
     "value": 20,
@@ -720,6 +776,7 @@
   {
     "id": "crimson_core",
     "name": "Crimson Core",
+    "type": "technology",
     "itemSpecialKind": "RobotShip",
     "typeLabel": "Interstellar Atlas Propulsion",
     "value": null,
@@ -730,6 +787,7 @@
   {
     "id": "cryo_pump",
     "name": "Cryo-pump",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 1500000,
@@ -742,6 +800,7 @@
   {
     "id": "cryogenic_chamber",
     "name": "Cryogenic Chamber",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Crafted Product",
     "value": 3800000,
@@ -754,6 +813,7 @@
   {
     "id": "crystal_sulphide",
     "name": "Crystal Sulphide",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Compressed Mineral",
     "value": 7800,
@@ -771,6 +831,7 @@
   {
     "id": "crystallised_heart",
     "name": "Crystallised Heart",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Corrupted Aeronic Core",
     "value": 37000,
@@ -787,6 +848,7 @@
   {
     "id": "crystallised_helium",
     "name": "Crystallised Helium",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 82,
@@ -802,6 +864,7 @@
   {
     "id": "cursed_dust",
     "name": "Cursed Dust",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Ashes of Despair",
     "value": 959,
@@ -815,6 +878,7 @@
   {
     "id": "cyclops_scope",
     "name": "Cyclops Scope",
+    "type": "technology",
     "itemSpecialKind": "AllVehicles",
     "typeLabel": "Exocraft Survey Device",
     "value": null,
@@ -825,6 +889,7 @@
   {
     "id": "cyclotron_ballista",
     "name": "Cyclotron Ballista",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Anti-Electronics Starship Weapon",
     "value": null,
@@ -835,6 +900,7 @@
   {
     "id": "cyto_phosphate",
     "name": "Cyto-phosphate",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Organic Compound",
     "value": 201,
@@ -851,6 +917,7 @@
   {
     "id": "daedalus_engine",
     "name": "Daedalus Engine",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Power Unit",
     "value": null,
@@ -861,6 +928,7 @@
   {
     "id": "dark_matter",
     "name": "Dark Matter",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -874,6 +942,7 @@
   {
     "id": "dawn_s_end",
     "name": "Dawn's End",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -887,6 +956,7 @@
   {
     "id": "deep_space_base_computer",
     "name": "Deep-space Base Computer",
+    "type": "building",
     "itemSpecialKind": "",
     "typeLabel": "Orbital Platform Evaluation Device",
     "value": 5,
@@ -897,6 +967,7 @@
   {
     "id": "deep_space_lure",
     "name": "Deep-space Lure",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Anomaly Attraction Device",
     "value": 3200,
@@ -909,6 +980,7 @@
   {
     "id": "deuterium",
     "name": "Deuterium",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "High Energy Substance",
     "value": 34,
@@ -923,6 +995,7 @@
   {
     "id": "di_hydrogen",
     "name": "Di-hydrogen",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "High Energy Substance",
     "value": 34,
@@ -941,6 +1014,7 @@
   {
     "id": "di_hydrogen_jelly",
     "name": "Di-hydrogen Jelly",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Portable Life Support Power",
     "value": 200,
@@ -957,6 +1031,7 @@
   {
     "id": "dioxite",
     "name": "Dioxite",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -974,6 +1049,7 @@
   {
     "id": "dirty_bronze",
     "name": "Dirty Bronze",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -988,6 +1064,7 @@
   {
     "id": "drained_power_core",
     "name": "Drained Power Core",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Incomplete Sentinel Salvage",
     "value": null,
@@ -998,6 +1075,7 @@
   {
     "id": "drift_suspension",
     "name": "Drift Suspension",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Handling Modification",
     "value": null,
@@ -1008,6 +1086,7 @@
   {
     "id": "dyson_pump",
     "name": "Dyson Pump",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Cyclotron Upgrade",
     "value": null,
@@ -1018,6 +1097,7 @@
   {
     "id": "echinocactus",
     "name": "Echinocactus",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1030,6 +1110,7 @@
   {
     "id": "echo_seed",
     "name": "Echo Seed",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Crystalline Sentience Cage",
     "value": 1000,
@@ -1043,6 +1124,7 @@
   {
     "id": "economy_scanner",
     "name": "Economy Scanner",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Long-range Sensor Technology",
     "value": null,
@@ -1053,6 +1135,7 @@
   {
     "id": "efficient_thrusters",
     "name": "Efficient Thrusters",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Launch System Upgrade",
     "value": null,
@@ -1063,6 +1146,7 @@
   {
     "id": "elixir_of_blood",
     "name": "Elixir of Blood",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Otherworldly Concoction",
     "value": 1000,
@@ -1075,6 +1159,7 @@
   {
     "id": "elixir_of_glass",
     "name": "Elixir of Glass",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Otherworldly Concoction",
     "value": 1000,
@@ -1088,6 +1173,7 @@
   {
     "id": "emeril",
     "name": "Emeril",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Green",
     "value": 114,
@@ -1104,6 +1190,7 @@
   {
     "id": "emeril_drive",
     "name": "Emeril Drive",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Hyperdrive Upgrade: Green Systems",
     "value": null,
@@ -1114,6 +1201,7 @@
   {
     "id": "englobed_shade",
     "name": "Englobed Shade",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -1127,6 +1215,7 @@
   {
     "id": "enriched_carbon",
     "name": "Enriched Carbon",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Enhanced Gas Product",
     "value": 50000,
@@ -1141,6 +1230,7 @@
   {
     "id": "environment_control_unit",
     "name": "Environment Control Unit",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Exocraft Hazard Protection Unit",
     "value": null,
@@ -1151,6 +1241,7 @@
   {
     "id": "explosive_drones",
     "name": "Explosive Drones",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Consumable Frigate Upgrade",
     "value": 75000,
@@ -1163,6 +1254,7 @@
   {
     "id": "faecium",
     "name": "Faecium",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 30,
@@ -1182,6 +1274,7 @@
   {
     "id": "ferrite_dust",
     "name": "Ferrite Dust",
+    "type": "resource",
     "itemSpecialKind": "Metal",
     "typeLabel": "Metallic Mineral Extract",
     "value": 14,
@@ -1199,6 +1292,7 @@
   {
     "id": "flesh_rope",
     "name": "Flesh Rope",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Intestinal Fragment",
     "value": 16016,
@@ -1215,6 +1309,7 @@
   {
     "id": "fourier_de_limiter",
     "name": "Fourier De-limiter",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Phase Beam Upgrade",
     "value": null,
@@ -1225,6 +1320,7 @@
   {
     "id": "fragment_supercharger",
     "name": "Fragment Supercharger",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Positron Ejector Upgrade",
     "value": null,
@@ -1235,6 +1331,7 @@
   {
     "id": "fragmented_qualia",
     "name": "Fragmented Qualia",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Soul Fragment",
     "value": 16,
@@ -1247,6 +1344,7 @@
   {
     "id": "frameshift_catapult",
     "name": "Frameshift Catapult",
+    "type": "technology",
     "itemSpecialKind": "Ship",
     "typeLabel": "Illegally Modified Warp Drive",
     "value": null,
@@ -1257,6 +1355,7 @@
   {
     "id": "frigate_fuel_100_tonnes",
     "name": "Frigate Fuel (100 Tonnes)",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Stabilised Di-hydrogen Fuel",
     "value": 40000,
@@ -1269,6 +1368,7 @@
   {
     "id": "frigate_fuel_200_tonnes",
     "name": "Frigate Fuel (200 Tonnes)",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Stabilised Di-hydrogen Fuel",
     "value": 80000,
@@ -1281,6 +1381,7 @@
   {
     "id": "frigate_fuel_50_tonnes",
     "name": "Frigate Fuel (50 Tonnes)",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Stabilised Di-hydrogen Fuel",
     "value": 20000,
@@ -1293,6 +1394,7 @@
   {
     "id": "frost_crystal",
     "name": "Frost Crystal",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 12,
@@ -1310,6 +1412,7 @@
   {
     "id": "frostwort",
     "name": "Frostwort",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1322,6 +1425,7 @@
   {
     "id": "fuel_oxidiser",
     "name": "Fuel Oxidiser",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Consumable Frigate Upgrade",
     "value": 75000,
@@ -1334,6 +1438,7 @@
   {
     "id": "fungal_cluster",
     "name": "Fungal Cluster",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1346,6 +1451,7 @@
   {
     "id": "fungal_mould",
     "name": "Fungal Mould",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 16,
@@ -1362,6 +1468,7 @@
   {
     "id": "fusion_accelerant",
     "name": "Fusion Accelerant",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 1500000,
@@ -1376,6 +1483,7 @@
   {
     "id": "fusion_ignitor",
     "name": "Fusion Ignitor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Highly Refined Technology",
     "value": 15600000,
@@ -1386,6 +1494,7 @@
   {
     "id": "gamma_root",
     "name": "Gamma Root",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 16,
@@ -1402,6 +1511,7 @@
   {
     "id": "gamma_weed",
     "name": "Gamma Weed",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1414,6 +1524,7 @@
   {
     "id": "geknip",
     "name": "Geknip",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Trade commodity",
     "value": 20625,
@@ -1428,6 +1539,7 @@
   {
     "id": "gelatinous_fibres",
     "name": "Gelatinous Fibres",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Biometallic Strands",
     "value": 235,
@@ -1441,6 +1553,7 @@
   {
     "id": "geodesite",
     "name": "Geodesite",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Enriched Alloy Metal",
     "value": 150000,
@@ -1456,6 +1569,7 @@
   {
     "id": "geology_cannon",
     "name": "Geology Cannon",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Terrain Destruction Device",
     "value": null,
@@ -1466,6 +1580,7 @@
   {
     "id": "glass",
     "name": "Glass",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 200,
@@ -1481,6 +1596,7 @@
   {
     "id": "gold",
     "name": "Gold",
+    "type": "resource",
     "itemSpecialKind": "Exotic",
     "typeLabel": "Valuable Asteroid Mineral",
     "value": 353,
@@ -1500,6 +1616,7 @@
   {
     "id": "grantine",
     "name": "Grantine",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -1514,6 +1631,7 @@
   {
     "id": "grasping_tendrils",
     "name": "Grasping Tendrils",
+    "type": "technology",
     "itemSpecialKind": "AlienShip",
     "typeLabel": "Sentient Vessel Node",
     "value": null,
@@ -1524,6 +1642,7 @@
   {
     "id": "gravitino_ball",
     "name": "Gravitino Ball",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Trade commodity",
     "value": 42130,
@@ -1539,6 +1658,7 @@
   {
     "id": "gravitino_coil",
     "name": "Gravitino Coil",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Industrial Waste Manipulation Device",
     "value": null,
@@ -1549,6 +1669,7 @@
   {
     "id": "gravitino_host",
     "name": "Gravitino Host",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1561,6 +1682,7 @@
   {
     "id": "grip_boost_suspension",
     "name": "Grip Boost Suspension",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Handling Modification",
     "value": null,
@@ -1571,6 +1693,7 @@
   {
     "id": "gutrot_flower",
     "name": "Gutrot Flower",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -1583,6 +1706,7 @@
   {
     "id": "hadal_core",
     "name": "Hadal Core",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Horrific Sample",
     "value": 97500,
@@ -1600,6 +1724,7 @@
   {
     "id": "hardframe_body",
     "name": "Hardframe Body",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Core Replacement",
     "value": null,
@@ -1610,6 +1735,7 @@
   {
     "id": "hardframe_engine",
     "name": "Hardframe Engine",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Anomalous Material",
     "value": 28000,
@@ -1624,6 +1750,7 @@
   {
     "id": "hardframe_legs",
     "name": "Hardframe Legs",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Limb Replacement",
     "value": null,
@@ -1634,6 +1761,7 @@
   {
     "id": "harmonic_brain",
     "name": "Harmonic Brain",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Harnessed Sentience",
     "value": 480016,
@@ -1648,6 +1776,7 @@
   {
     "id": "heart_of_the_sun",
     "name": "Heart of the Sun",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -1661,6 +1790,7 @@
   {
     "id": "heat_capacitor",
     "name": "Heat Capacitor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 180000,
@@ -1673,6 +1803,7 @@
   {
     "id": "hermetic_seal",
     "name": "Hermetic Seal",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 800,
@@ -1688,6 +1819,7 @@
   {
     "id": "herox",
     "name": "Herox",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -1703,6 +1835,7 @@
   {
     "id": "hexite",
     "name": "Hexite",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Unrefined Organic Element",
     "value": 654,
@@ -1718,6 +1851,7 @@
   {
     "id": "hi_slide_suspension",
     "name": "Hi-slide Suspension",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Handling Modification",
     "value": null,
@@ -1728,6 +1862,7 @@
   {
     "id": "holographic_analyser",
     "name": "Holographic Analyser",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Consumable Frigate Upgrade",
     "value": 75000,
@@ -1740,6 +1875,7 @@
   {
     "id": "holographic_friend",
     "name": "Holographic Friend",
+    "type": "building",
     "itemSpecialKind": "",
     "typeLabel": "Simulated Trader Lifeform",
     "value": 500,
@@ -1750,6 +1886,7 @@
   {
     "id": "hot_ice",
     "name": "Hot Ice",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 320000,
@@ -1764,6 +1901,7 @@
   {
     "id": "hyaline_brain",
     "name": "Hyaline Brain",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Sentience Vessel",
     "value": 35000,
@@ -1779,6 +1917,7 @@
   {
     "id": "hydraulic_wiring",
     "name": "Hydraulic Wiring",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 3600,
@@ -1793,6 +1932,7 @@
   {
     "id": "hydrothermal_fuel_cell",
     "name": "Hydrothermal Fuel Cell",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Submarine Reactor Fuel",
     "value": 7200,
@@ -1808,6 +1948,7 @@
   {
     "id": "hypnotic_eye",
     "name": "Hypnotic Eye",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Horrific Sample",
     "value": 60000,
@@ -1824,6 +1965,7 @@
   {
     "id": "icarus_fuel_system",
     "name": "Icarus Fuel System",
+    "type": "technology",
     "itemSpecialKind": "AllVehicles",
     "typeLabel": "Solar Recharge Unit",
     "value": null,
@@ -1834,6 +1976,7 @@
   {
     "id": "impact_igniter",
     "name": "Impact Igniter",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Pulse Spitter Upgrade",
     "value": null,
@@ -1844,6 +1987,7 @@
   {
     "id": "impossible_membrane",
     "name": "Impossible Membrane",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Auto-Regenerating Lifeform",
     "value": 1616,
@@ -1854,6 +1998,7 @@
   {
     "id": "incinerator",
     "name": "Incinerator",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Short-Range Fire Delivery Unit",
     "value": null,
@@ -1864,6 +2009,7 @@
   {
     "id": "indium",
     "name": "Indium",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Blue",
     "value": 132,
@@ -1881,6 +2027,7 @@
   {
     "id": "indium_drive",
     "name": "Indium Drive",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Hyperdrive Upgrade: Blue Systems",
     "value": null,
@@ -1891,6 +2038,7 @@
   {
     "id": "infra_knife_accelerator",
     "name": "Infra-knife Accelerator",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Rapid Fire Starship Weapon",
     "value": null,
@@ -1901,6 +2049,7 @@
   {
     "id": "instability_drive",
     "name": "Instability Drive",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Pulse Engine Augmentation",
     "value": null,
@@ -1911,6 +2060,7 @@
   {
     "id": "interstellar_scanner",
     "name": "Interstellar Scanner",
+    "type": "technology",
     "itemSpecialKind": "Freighter",
     "typeLabel": "Long Range Sensor Technology",
     "value": null,
@@ -1921,6 +2071,7 @@
   {
     "id": "inverted_mirror",
     "name": "Inverted Mirror",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Burning Glassy Remnant",
     "value": 17000,
@@ -1939,6 +2090,7 @@
   {
     "id": "ion_battery",
     "name": "Ion Battery",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Portable Energy Storage",
     "value": 200,
@@ -1955,6 +2107,7 @@
   {
     "id": "ionised_cobalt",
     "name": "Ionised Cobalt",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Processed Subterranean Mineral",
     "value": 162,
@@ -1972,6 +2125,7 @@
   {
     "id": "iridesite",
     "name": "Iridesite",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Enriched Alloy Metal",
     "value": 150000,
@@ -1987,6 +2141,7 @@
   {
     "id": "isotopic_dust",
     "name": "Isotopic Dust",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Industrial Salvage",
     "value": 240,
@@ -2000,6 +2155,7 @@
   {
     "id": "kelp_sac",
     "name": "Kelp Sac",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 41,
@@ -2014,6 +2170,7 @@
   {
     "id": "korvax_casing",
     "name": "Korvax Casing",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "High value curiosity",
     "value": 22000,
@@ -2026,6 +2183,7 @@
   {
     "id": "large_rocket_tubes",
     "name": "Large Rocket Tubes",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Rockets Upgrade",
     "value": null,
@@ -2036,6 +2194,7 @@
   {
     "id": "larval_core",
     "name": "Larval Core",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Monstrosity",
     "value": 65000,
@@ -2055,6 +2214,7 @@
   {
     "id": "launch_auto_charger",
     "name": "Launch Auto-charger",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Launch System Upgrade",
     "value": null,
@@ -2065,6 +2225,7 @@
   {
     "id": "lemmium",
     "name": "Lemmium",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -2079,6 +2240,7 @@
   {
     "id": "life_support_gel",
     "name": "Life Support Gel",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Portable Life Support Power",
     "value": 200,
@@ -2095,6 +2257,7 @@
   {
     "id": "liquid_explosive",
     "name": "Liquid Explosive",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 800500,
@@ -2108,6 +2271,7 @@
   {
     "id": "liquid_sun",
     "name": "Liquid Sun",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Transmuted Metal",
     "value": 16,
@@ -2120,6 +2284,7 @@
   {
     "id": "liquidator_body",
     "name": "Liquidator Body",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Limb Replacement",
     "value": null,
@@ -2130,6 +2295,7 @@
   {
     "id": "liquidator_right_arm",
     "name": "Liquidator Right Arm",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Limb Replacement",
     "value": null,
@@ -2140,6 +2306,7 @@
   {
     "id": "lithium",
     "name": "Lithium",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 72,
@@ -2155,6 +2322,7 @@
   {
     "id": "living_glass",
     "name": "Living Glass",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 566000,
@@ -2169,6 +2337,7 @@
   {
     "id": "living_pearl",
     "name": "Living Pearl",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Semi-Conscious Gemstone",
     "value": 5050,
@@ -2185,6 +2354,7 @@
   {
     "id": "living_slime",
     "name": "Living Slime",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Junk",
     "value": 20,
@@ -2200,6 +2370,7 @@
   {
     "id": "living_water",
     "name": "Living Water",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Glassy Indeterminance",
     "value": 1616,
@@ -2212,6 +2383,7 @@
   {
     "id": "lubricant",
     "name": "Lubricant",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 110000,
@@ -2226,6 +2398,7 @@
   {
     "id": "luminance_engine",
     "name": "Luminance Engine",
+    "type": "technology",
     "itemSpecialKind": "RobotShip",
     "typeLabel": "Repurposed Sub-Light Drive",
     "value": null,
@@ -2236,6 +2409,7 @@
   {
     "id": "magnetic_resonator",
     "name": "Magnetic Resonator",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 6150,
@@ -2249,6 +2423,7 @@
   {
     "id": "magnetised_ferrite",
     "name": "Magnetised Ferrite",
+    "type": "resource",
     "itemSpecialKind": "Metal",
     "typeLabel": "Charged Metallic Element",
     "value": 82,
@@ -2267,6 +2442,7 @@
   {
     "id": "magno_gold",
     "name": "Magno-gold",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Alloy Metal",
     "value": 25000,
@@ -2281,6 +2457,7 @@
   {
     "id": "marrow_bulb",
     "name": "Marrow Bulb",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 41,
@@ -2296,6 +2473,7 @@
   {
     "id": "mass_accelerator",
     "name": "Mass Accelerator",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Blaze Javelin Upgrade",
     "value": null,
@@ -2306,6 +2484,7 @@
   {
     "id": "matter_beam",
     "name": "Matter Beam",
+    "type": "technology",
     "itemSpecialKind": "Freighter",
     "typeLabel": "Freighter-Mounted Teleportation Device",
     "value": null,
@@ -2316,6 +2495,7 @@
   {
     "id": "megawatt_heater",
     "name": "Megawatt Heater",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Hazard Protection Unit",
     "value": null,
@@ -2326,6 +2506,7 @@
   {
     "id": "memories_of_atlantid",
     "name": "Memories of Atlantid",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Forgotten Void Data",
     "value": 1919,
@@ -2338,6 +2519,7 @@
   {
     "id": "memory_fragment",
     "name": "Memory Fragment",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Rogue Technology Echo",
     "value": 16,
@@ -2350,6 +2532,7 @@
   {
     "id": "memory_resonator",
     "name": "Memory Resonator",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Loop Manifestation Technology",
     "value": 16,
@@ -2362,6 +2545,7 @@
   {
     "id": "metal_plating",
     "name": "Metal Plating",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 800,
@@ -2377,6 +2561,7 @@
   {
     "id": "methane",
     "name": "Methane",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Compressed Atmospheric Gas",
     "value": 35,
@@ -2391,6 +2576,7 @@
   {
     "id": "microprocessor",
     "name": "Microprocessor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 2000,
@@ -2406,6 +2592,7 @@
   {
     "id": "mind_ark",
     "name": "Mind Ark",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Crafted Product",
     "value": 1000,
@@ -2418,6 +2605,7 @@
   {
     "id": "mind_control_device",
     "name": "Mind Control Device",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Consumable Frigate Upgrade",
     "value": 75000,
@@ -2430,6 +2618,7 @@
   {
     "id": "mineral_compressor",
     "name": "Mineral Compressor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Consumable Frigate Upgrade",
     "value": 75000,
@@ -2442,6 +2631,7 @@
   {
     "id": "minotaur_ai_pilot",
     "name": "Minotaur Ai Pilot",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Autonomous Control Unit",
     "value": null,
@@ -2452,6 +2642,7 @@
   {
     "id": "minotaur_bore",
     "name": "Minotaur Bore",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Digging Laser",
     "value": null,
@@ -2462,6 +2653,7 @@
   {
     "id": "minotaur_cannon",
     "name": "Minotaur Cannon",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Heavy Mounted Weapon",
     "value": null,
@@ -2472,6 +2664,7 @@
   {
     "id": "minotaur_laser",
     "name": "Minotaur Laser",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Mining Utility",
     "value": null,
@@ -2482,6 +2675,7 @@
   {
     "id": "minotaur_radar_array",
     "name": "Minotaur Radar Array",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Minotaur Scan Attachment",
     "value": null,
@@ -2492,6 +2686,7 @@
   {
     "id": "modified_quanta",
     "name": "Modified Quanta",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -2505,6 +2700,7 @@
   {
     "id": "mordite",
     "name": "Mordite",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Harvested Substance",
     "value": 40,
@@ -2524,6 +2720,7 @@
   {
     "id": "mordite_root",
     "name": "Mordite Root",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -2536,6 +2733,7 @@
   {
     "id": "nanite_cluster",
     "name": "Nanite Cluster",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Technological Currency",
     "value": 20,
@@ -2548,6 +2746,7 @@
   {
     "id": "neutron_cannon",
     "name": "Neutron Cannon",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Explosive Energy Weapon",
     "value": null,
@@ -2558,6 +2757,7 @@
   {
     "id": "neutron_shielding",
     "name": "Neutron Shielding",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Hazard Protection Unit",
     "value": null,
@@ -2568,6 +2768,7 @@
   {
     "id": "nipnip",
     "name": "Nipnip",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -2580,6 +2781,7 @@
   {
     "id": "nipnip_buds",
     "name": "Nipnip Buds",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Medicinal Substance",
     "value": 17776,
@@ -2594,6 +2796,7 @@
   {
     "id": "nitrogen",
     "name": "Nitrogen",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Compressed Atmospheric Gas",
     "value": 20,
@@ -2608,6 +2811,7 @@
   {
     "id": "nitrogen_salt",
     "name": "Nitrogen Salt",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Enhanced Gas Product",
     "value": 50000,
@@ -2622,6 +2826,7 @@
   {
     "id": "nonlinear_optics",
     "name": "Nonlinear Optics",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Photon Cannon Upgrade",
     "value": null,
@@ -2632,6 +2837,7 @@
   {
     "id": "noospheric_orb",
     "name": "Noospheric Orb",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -2645,6 +2851,7 @@
   {
     "id": "novae_reclaiment",
     "name": "Novae Reclaiment",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -2658,6 +2865,7 @@
   {
     "id": "optical_drill",
     "name": "Optical Drill",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Material Gain Amplifier",
     "value": null,
@@ -2668,6 +2876,7 @@
   {
     "id": "organic_catalyst",
     "name": "Organic Catalyst",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 320000,
@@ -2681,6 +2890,7 @@
   {
     "id": "oxygen",
     "name": "Oxygen",
+    "type": "resource",
     "itemSpecialKind": "Fuel",
     "typeLabel": "Concentrated Liquid Fuel",
     "value": 34,
@@ -2699,6 +2909,7 @@
   {
     "id": "p_field_compressor",
     "name": "P-field Compressor",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Neutron Cannon Upgrade",
     "value": null,
@@ -2709,6 +2920,7 @@
   {
     "id": "paraffinium",
     "name": "Paraffinium",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -2726,6 +2938,7 @@
   {
     "id": "paralysis_mortar",
     "name": "Paralysis Mortar",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Stun Grenades",
     "value": null,
@@ -2736,6 +2949,7 @@
   {
     "id": "personal_forcefield",
     "name": "Personal Forcefield",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Defensive Shield Technology",
     "value": null,
@@ -2746,6 +2960,7 @@
   {
     "id": "phase_beam",
     "name": "Phase Beam",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Energy Weapon",
     "value": null,
@@ -2756,6 +2971,7 @@
   {
     "id": "phosphorus",
     "name": "Phosphorus",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -2773,6 +2989,7 @@
   {
     "id": "photic_jade",
     "name": "Photic Jade",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -2786,6 +3003,7 @@
   {
     "id": "pilot_echo",
     "name": "Pilot Echo",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unfragmented Traveller Essence",
     "value": 1600,
@@ -2798,6 +3016,7 @@
   {
     "id": "pilot_interface",
     "name": "Pilot Interface",
+    "type": "technology",
     "itemSpecialKind": "RobotShip",
     "typeLabel": "Glass / Boundary Terminal",
     "value": null,
@@ -2808,6 +3027,7 @@
   {
     "id": "pilot_signature",
     "name": "Pilot Signature",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unfragmented Traveller Identification",
     "value": 1600,
@@ -2818,6 +3038,7 @@
   {
     "id": "pirate_map",
     "name": "Pirate Map",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Illicit Geographic Data",
     "value": 888,
@@ -2828,6 +3049,7 @@
   {
     "id": "pirate_map_fragment_1_of_3",
     "name": "Pirate Map Fragment 1 of 3",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Scrambled Geographic Data",
     "value": 88,
@@ -2840,6 +3062,7 @@
   {
     "id": "pirate_map_fragment_2_of_3",
     "name": "Pirate Map Fragment 2 of 3",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Scrambled Geographic Data",
     "value": 88,
@@ -2852,6 +3075,7 @@
   {
     "id": "pirate_map_fragment_3_of_3",
     "name": "Pirate Map Fragment 3 of 3",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Scrambled Geographic Data",
     "value": 88,
@@ -2864,6 +3088,7 @@
   {
     "id": "plasma_launcher",
     "name": "Plasma Launcher",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Explosive Grenades",
     "value": null,
@@ -2874,6 +3099,7 @@
   {
     "id": "platinum",
     "name": "Platinum",
+    "type": "resource",
     "itemSpecialKind": "Exotic",
     "typeLabel": "Valuable Asteroid Mineral",
     "value": 505,
@@ -2893,6 +3119,7 @@
   {
     "id": "polished_stone",
     "name": "Polished Stone",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Recycled Minerals",
     "value": 82,
@@ -2907,6 +3134,7 @@
   {
     "id": "poly_fibre",
     "name": "Poly Fibre",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 130000,
@@ -2920,6 +3148,7 @@
   {
     "id": "portable_reactor",
     "name": "Portable Reactor",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Crafted Product",
     "value": 4200000,
@@ -2932,6 +3161,7 @@
   {
     "id": "portal_repository",
     "name": "Portal Repository",
+    "type": "building",
     "itemSpecialKind": "Maintenance",
     "typeLabel": "Mind Ark Notch",
     "value": null,
@@ -2942,6 +3172,7 @@
   {
     "id": "positron_ejector",
     "name": "Positron Ejector",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Close Range Starship Weapon",
     "value": null,
@@ -2952,6 +3183,7 @@
   {
     "id": "precision_minotaur_laser",
     "name": "Precision Minotaur Laser",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Advanced Minotaur Mining Laser",
     "value": null,
@@ -2962,6 +3194,7 @@
   {
     "id": "pressure_membrane",
     "name": "Pressure Membrane",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Reinforced Barometric Stabiliser",
     "value": null,
@@ -2972,6 +3205,7 @@
   {
     "id": "processed_meat",
     "name": "Processed Meat",
+    "type": "food",
     "itemSpecialKind": "",
     "typeLabel": "Edible Product",
     "value": 2100,
@@ -2988,6 +3222,7 @@
   {
     "id": "projectile_ammunition",
     "name": "Projectile Ammunition",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Universal Ammo Module",
     "value": 1,
@@ -3002,6 +3237,7 @@
   {
     "id": "pugneum",
     "name": "Pugneum",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Anomalous Material",
     "value": 138,
@@ -3021,6 +3257,7 @@
   {
     "id": "pulsating_core",
     "name": "Pulsating Core",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Superheated Life Fragment",
     "value": 1616,
@@ -3031,6 +3268,7 @@
   {
     "id": "pulse_spitter",
     "name": "Pulse Spitter",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Rapid Fire Projectile Weapon",
     "value": null,
@@ -3041,6 +3279,7 @@
   {
     "id": "pulse_spitter_ricochet_module",
     "name": "Pulse Spitter Ricochet Module",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Pulse Spitter Upgrade",
     "value": null,
@@ -3051,6 +3290,7 @@
   {
     "id": "pulsing_heart",
     "name": "Pulsing Heart",
+    "type": "technology",
     "itemSpecialKind": "AlienShip",
     "typeLabel": "Fused Organic Technology",
     "value": null,
@@ -3061,6 +3301,7 @@
   {
     "id": "pure_ferrite",
     "name": "Pure Ferrite",
+    "type": "resource",
     "itemSpecialKind": "Metal",
     "typeLabel": "Processed Metallic Minerals",
     "value": 28,
@@ -3079,6 +3320,7 @@
   {
     "id": "pyrite",
     "name": "Pyrite",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -3095,6 +3337,7 @@
   {
     "id": "q_resonator",
     "name": "Q-resonator",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Starship Infra-Knife Upgrade",
     "value": null,
@@ -3105,6 +3348,7 @@
   {
     "id": "quad_servo",
     "name": "Quad Servo",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Anomalous Material",
     "value": 20000,
@@ -3120,6 +3364,7 @@
   {
     "id": "quantum_computer",
     "name": "Quantum Computer",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 4200,
@@ -3133,6 +3378,7 @@
   {
     "id": "quantum_processor",
     "name": "Quantum Processor",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Crafted Product",
     "value": 4400000,
@@ -3145,6 +3391,7 @@
   {
     "id": "quartzite",
     "name": "Quartzite",
+    "type": "resource",
     "itemSpecialKind": "Stellar",
     "typeLabel": "Refined Stellar Metal: Purple",
     "value": 132,
@@ -3161,6 +3408,7 @@
   {
     "id": "radiant_brain",
     "name": "Radiant Brain",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Anomalous Material",
     "value": 35000,
@@ -3175,6 +3423,7 @@
   {
     "id": "radiant_shard",
     "name": "Radiant Shard",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Glassy Reality Intrusion",
     "value": 1900,
@@ -3194,6 +3443,7 @@
   {
     "id": "radon",
     "name": "Radon",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Compressed Atmospheric Gas",
     "value": 20,
@@ -3208,6 +3458,7 @@
   {
     "id": "rancid_flesh",
     "name": "Rancid Flesh",
+    "type": "food",
     "itemSpecialKind": "",
     "typeLabel": "Raw Ingredient",
     "value": 6200,
@@ -3223,6 +3474,7 @@
   {
     "id": "reactor_core",
     "name": "Reactor Core",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Rare Salvage Material",
     "value": 220000,
@@ -3236,6 +3488,7 @@
   {
     "id": "remembrance",
     "name": "Remembrance",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "A relic of another place",
     "value": null,
@@ -3246,6 +3499,7 @@
   {
     "id": "residual_goop",
     "name": "Residual Goop",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Junk",
     "value": 20,
@@ -3259,6 +3513,7 @@
   {
     "id": "resonance_amplifier",
     "name": "Resonance Amplifier",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Echo Seed Detection Device",
     "value": null,
@@ -3269,6 +3524,7 @@
   {
     "id": "resonance_matrix",
     "name": "Resonance Matrix",
+    "type": "technology",
     "itemSpecialKind": "Freighter",
     "typeLabel": "Hyperdrive Upgrade: Purple Systems",
     "value": null,
@@ -3279,6 +3535,7 @@
   {
     "id": "royal_echo",
     "name": "Royal Echo",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Lingering Soul Fragment",
     "value": 1600,
@@ -3291,6 +3548,7 @@
   {
     "id": "runaway_mould",
     "name": "Runaway Mould",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Junk",
     "value": 20,
@@ -3306,6 +3564,7 @@
   {
     "id": "rusted_metal",
     "name": "Rusted Metal",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Junk",
     "value": 20,
@@ -3319,6 +3578,7 @@
   {
     "id": "sac_venom",
     "name": "Sac Venom",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Trade commodity",
     "value": 64000,
@@ -3333,6 +3593,7 @@
   {
     "id": "sage_echo",
     "name": "Sage Echo",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Lingering Soul Fragment",
     "value": 1600,
@@ -3345,6 +3606,7 @@
   {
     "id": "salt",
     "name": "Salt",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Aquatic Mineral Extract",
     "value": 101,
@@ -3363,6 +3625,7 @@
   {
     "id": "salvaged_data",
     "name": "Salvaged Data",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Salvaged Technology",
     "value": 52000,
@@ -3377,6 +3640,7 @@
   {
     "id": "salvaged_glass",
     "name": "Salvaged Glass",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Recovered Sentinel Components",
     "value": 3000,
@@ -3391,6 +3655,7 @@
   {
     "id": "save_point",
     "name": "Save Point",
+    "type": "building",
     "itemSpecialKind": "",
     "typeLabel": "Construction module",
     "value": 2,
@@ -3401,6 +3666,7 @@
   {
     "id": "scatter_blaster",
     "name": "Scatter Blaster",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Scatter Shot Projectile Weapon",
     "value": null,
@@ -3411,6 +3677,7 @@
   {
     "id": "seed_of_dreams",
     "name": "Seed of Dreams",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voice of the Wordless Atlas",
     "value": 1600,
@@ -3424,6 +3691,7 @@
   {
     "id": "seed_of_hope",
     "name": "Seed of Hope",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voice of the Wordless Atlas",
     "value": 1600,
@@ -3436,6 +3704,7 @@
   {
     "id": "seed_of_life",
     "name": "Seed of Life",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voice of the Wordless Atlas",
     "value": 1600,
@@ -3449,6 +3718,7 @@
   {
     "id": "seed_of_power",
     "name": "Seed of Power",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voice of the Wordless Atlas",
     "value": 1600,
@@ -3462,6 +3732,7 @@
   {
     "id": "seed_of_will",
     "name": "Seed of Will",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Voice of the Wordless Atlas",
     "value": 1600,
@@ -3475,6 +3746,7 @@
   {
     "id": "seeds_of_glass",
     "name": "Seeds of Glass",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Frozen Archive",
     "value": 1616,
@@ -3485,6 +3757,7 @@
   {
     "id": "self_greasing_servos",
     "name": "Self-greasing Servos",
+    "type": "technology",
     "itemSpecialKind": "Mech",
     "typeLabel": "Motor Efficiency Upgrade",
     "value": null,
@@ -3495,6 +3768,7 @@
   {
     "id": "semiconductor",
     "name": "Semiconductor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 320000,
@@ -3509,6 +3783,7 @@
   {
     "id": "shattered_qualia",
     "name": "Shattered Qualia",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Soul Fragment",
     "value": 16,
@@ -3521,6 +3796,7 @@
   {
     "id": "shell_greaser",
     "name": "Shell Greaser",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Scatter Blaster Upgrade",
     "value": null,
@@ -3531,6 +3807,7 @@
   {
     "id": "silicate_powder",
     "name": "Silicate Powder",
+    "type": "resource",
     "itemSpecialKind": "Metal",
     "typeLabel": "Abundant Mineral",
     "value": 2,
@@ -3547,6 +3824,7 @@
   {
     "id": "silver",
     "name": "Silver",
+    "type": "resource",
     "itemSpecialKind": "Exotic",
     "typeLabel": "Valuable Asteroid Mineral",
     "value": 186,
@@ -3567,6 +3845,7 @@
   {
     "id": "simple_translator",
     "name": "Simple Translator",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Automatic Language Parser",
     "value": null,
@@ -3577,6 +3856,7 @@
   {
     "id": "sodium",
     "name": "Sodium",
+    "type": "resource",
     "itemSpecialKind": "Catalyst",
     "typeLabel": "Unrefined Catalytic Element",
     "value": 41,
@@ -3594,6 +3874,7 @@
   {
     "id": "sodium_nitrate",
     "name": "Sodium Nitrate",
+    "type": "resource",
     "itemSpecialKind": "Catalyst",
     "typeLabel": "Refined Catalytic Element",
     "value": 82,
@@ -3611,6 +3892,7 @@
   {
     "id": "solanium",
     "name": "Solanium",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 70,
@@ -3627,6 +3909,7 @@
   {
     "id": "solar_mirror",
     "name": "Solar Mirror",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Crafted Technology Component",
     "value": 6150,
@@ -3641,6 +3924,7 @@
   {
     "id": "solar_vine",
     "name": "Solar Vine",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -3653,6 +3937,7 @@
   {
     "id": "somnal_dust",
     "name": "Somnal Dust",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Decayed Spacetime Remnant",
     "value": 1616,
@@ -3665,6 +3950,7 @@
   {
     "id": "soul_engine",
     "name": "Soul Engine",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Crafted Product",
     "value": 1000,
@@ -3677,6 +3963,7 @@
   {
     "id": "spewing_vents",
     "name": "Spewing Vents",
+    "type": "technology",
     "itemSpecialKind": "AlienShip",
     "typeLabel": "Fused Organic Technology",
     "value": null,
@@ -3687,6 +3974,7 @@
   {
     "id": "star_bramble",
     "name": "Star Bramble",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -3699,6 +3987,7 @@
   {
     "id": "star_bulb",
     "name": "Star Bulb",
+    "type": "resource",
     "itemSpecialKind": "Flora",
     "typeLabel": "Harvested Agricultural Substance",
     "value": 32,
@@ -3715,6 +4004,7 @@
   {
     "id": "star_silk",
     "name": "Star Silk",
+    "type": "trade-good",
     "itemSpecialKind": "",
     "typeLabel": "Trade Goods",
     "value": 6000,
@@ -3728,6 +4018,7 @@
   {
     "id": "starshield_battery",
     "name": "Starshield Battery",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Portable Energy Storage",
     "value": 500,
@@ -3742,6 +4033,7 @@
   {
     "id": "starship_launch_fuel",
     "name": "Starship Launch Fuel",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Stabilised Di-hydrogen Fuel",
     "value": 450,
@@ -3756,6 +4048,7 @@
   {
     "id": "stasis_device",
     "name": "Stasis Device",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Highly Refined Technology",
     "value": 15600000,
@@ -3766,6 +4059,7 @@
   {
     "id": "state_phasure",
     "name": "State Phasure",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 1000,
@@ -3779,6 +4073,7 @@
   {
     "id": "storm_crystal",
     "name": "Storm Crystal",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Unique valuable curiosity",
     "value": 206000,
@@ -3795,6 +4090,7 @@
   {
     "id": "sulphurine",
     "name": "Sulphurine",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Compressed Atmospheric Gas",
     "value": 20,
@@ -3809,6 +4105,7 @@
   {
     "id": "superconductor",
     "name": "Superconductor",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Manufactured Gas Product",
     "value": 1500000,
@@ -3821,6 +4118,7 @@
   {
     "id": "superior_translator",
     "name": "Superior Translator",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Automatic Language Parser",
     "value": null,
@@ -3831,6 +4129,7 @@
   {
     "id": "survey_device",
     "name": "Survey Device",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Analysis Visor Upgrade",
     "value": null,
@@ -3841,6 +4140,7 @@
   {
     "id": "tainted_metal",
     "name": "Tainted Metal",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Salvaged Scrap",
     "value": 380,
@@ -3854,6 +4154,7 @@
   {
     "id": "teleport_receiver",
     "name": "Teleport Receiver",
+    "type": "technology",
     "itemSpecialKind": "AllShipsExceptAlien",
     "typeLabel": "Ship-Mounted Teleportation Device",
     "value": null,
@@ -3864,6 +4165,7 @@
   {
     "id": "thermal_buffer",
     "name": "Thermal Buffer",
+    "type": "technology",
     "itemSpecialKind": "Exocraft",
     "typeLabel": "Exocraft Hazard Protection Unit",
     "value": null,
@@ -3874,6 +4176,7 @@
   {
     "id": "thermic_condensate",
     "name": "Thermic Condensate",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Enhanced Gas Product",
     "value": 50000,
@@ -3888,6 +4191,7 @@
   {
     "id": "trade_rocket",
     "name": "Trade Rocket",
+    "type": "technology",
     "itemSpecialKind": "Suit",
     "typeLabel": "Mercantile Missile Summoning Device",
     "value": null,
@@ -3898,6 +4202,7 @@
   {
     "id": "trident_key",
     "name": "Trident Key",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Aquatic Relic",
     "value": 1000,
@@ -3911,6 +4216,7 @@
   {
     "id": "trident_key_lock",
     "name": "Trident Key Lock",
+    "type": "building",
     "itemSpecialKind": "Maintenance",
     "typeLabel": "Offering to the Sea",
     "value": null,
@@ -3921,6 +4227,7 @@
   {
     "id": "tritium",
     "name": "Tritium",
+    "type": "resource",
     "itemSpecialKind": "Exotic",
     "typeLabel": "Neutron-Rich Fuel Element",
     "value": 6,
@@ -3938,6 +4245,7 @@
   {
     "id": "tritium_hypercluster",
     "name": "Tritium Hypercluster",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Energetic Fragment",
     "value": 3200,
@@ -3952,6 +4260,7 @@
   {
     "id": "unstable_gel",
     "name": "Unstable Gel",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Advanced Agricultural Product",
     "value": 50000,
@@ -3965,6 +4274,7 @@
   {
     "id": "unstable_plasma",
     "name": "Unstable Plasma",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plasma Launcher Recharge",
     "value": 5750,
@@ -3981,6 +4291,7 @@
   {
     "id": "uranium",
     "name": "Uranium",
+    "type": "resource",
     "itemSpecialKind": "Earth",
     "typeLabel": "Localised Earth Element",
     "value": 62,
@@ -3999,6 +4310,7 @@
   {
     "id": "venom_urchin",
     "name": "Venom Urchin",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Plantable Seed",
     "value": 3,
@@ -4011,6 +4323,7 @@
   {
     "id": "vile_cortex",
     "name": "Vile Cortex",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Glorious Trophy",
     "value": 122000,
@@ -4025,6 +4338,7 @@
   {
     "id": "vile_spawn",
     "name": "Vile Spawn",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Hungering Embryo",
     "value": 16,
@@ -4038,6 +4352,7 @@
   {
     "id": "viral_heart",
     "name": "Viral Heart",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Semi-Sentient Protein Strand",
     "value": 190000,
@@ -4051,6 +4366,7 @@
   {
     "id": "viscous_fluids",
     "name": "Viscous Fluids",
+    "type": "resource",
     "itemSpecialKind": "Special",
     "typeLabel": "Junk",
     "value": 20,
@@ -4066,6 +4382,7 @@
   {
     "id": "voltaic_amplifier",
     "name": "Voltaic Amplifier",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Damage Overload Module",
     "value": null,
@@ -4076,6 +4393,7 @@
   {
     "id": "walker_brain",
     "name": "Walker Brain",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Anomalous Material",
     "value": 35000,
@@ -4090,6 +4408,7 @@
   {
     "id": "warp_cell",
     "name": "Warp Cell",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Hyperdrive Charging Unit",
     "value": 46750,
@@ -4105,6 +4424,7 @@
   {
     "id": "warp_hypercore",
     "name": "Warp Hypercore",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Hyperdrive Charging Unit",
     "value": 46750,
@@ -4119,6 +4439,7 @@
   {
     "id": "waveform_oscillator",
     "name": "Waveform Oscillator",
+    "type": "technology",
     "itemSpecialKind": "Weapon",
     "typeLabel": "Blaze Javelin Upgrade",
     "value": null,
@@ -4129,6 +4450,7 @@
   {
     "id": "weaver_echo",
     "name": "Weaver Echo",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Lingering Soul Fragment",
     "value": 1600,
@@ -4141,6 +4463,7 @@
   {
     "id": "whalesong_flute",
     "name": "Whalesong Flute",
+    "type": "curiosity",
     "itemSpecialKind": "",
     "typeLabel": "Cosmic Melody Instrument",
     "value": 16,
@@ -4153,6 +4476,7 @@
   {
     "id": "wings_of_aeron",
     "name": "Wings of Aeron",
+    "type": "technology",
     "itemSpecialKind": "",
     "typeLabel": "Corvette Flight Stabliser",
     "value": 1400000,
@@ -4163,6 +4487,7 @@
   {
     "id": "wiring_loom",
     "name": "Wiring Loom",
+    "type": "product",
     "itemSpecialKind": "",
     "typeLabel": "Universal Technology Platform",
     "value": 25000,
@@ -4177,6 +4502,7 @@
   {
     "id": "wormhole_brain",
     "name": "Wormhole Brain",
+    "type": "technology",
     "itemSpecialKind": "AlienShip",
     "typeLabel": "Sentient Vessel Node",
     "value": null,

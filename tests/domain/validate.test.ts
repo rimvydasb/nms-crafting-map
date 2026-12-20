@@ -12,6 +12,14 @@ describe("validateGameData", () => {
     expect(validateGameData(fixtureData())).toEqual([]);
   });
 
+  it("rejects an unknown item type", () => {
+    const data = fixtureData();
+    const bad = { ...item("copper", "Copper"), type: "gadget" } as unknown as ReturnType<typeof item>;
+    expect(messages({ ...data, items: [bad, ...data.items.slice(1)] })).toEqual([
+      'items[0].type: unknown item type "gadget" (use one of resource, product, technology, building, curiosity, trade-good, food)',
+    ]);
+  });
+
   it("rejects an unknown item in a recipe", () => {
     const data = fixtureData();
     const result = messages({

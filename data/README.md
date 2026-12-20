@@ -5,15 +5,15 @@ comes from, what the last update changed, and how to update it again after a new
 
 ## Where the data comes from
 
-| File                                       | What it is                                                                 | Edited by                                        |
-| ------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------------ |
-| `items.json`, `recipes.json`               | Items (name, type label, value in units, icon) and crafting and refining recipes | `npm run data:update` only. Do not edit by hand. |
-| `source.json`                              | The source version that `items.json` and `recipes.json` were made from     | `npm run data:update`                            |
-| `scope.json`                               | Which game items and recipes go on the map                                 | You, or the agent                                |
-| `manual/items.json`, `manual/recipes.json` | Items and recipes that the game data does not have                         | You, or the agent                                |
-| `acquisition.json`                         | Where and how each item is found: star systems, worlds, method, note       | You, or the agent                                |
-| `usage.json`                               | What items are good for, from player knowledge (community usages)          | You, or the agent                                |
-| `archive/`                                 | Old CSV files from before the move to JSON, for reference only             | Nobody                                           |
+| File                                       | What it is                                                                             | Edited by                                        |
+| ------------------------------------------ | -------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| `items.json`, `recipes.json`               | Items (name, type, type label, value in units, icon) and crafting and refining recipes | `npm run data:update` only. Do not edit by hand. |
+| `source.json`                              | The source version that `items.json` and `recipes.json` were made from                 | `npm run data:update`                            |
+| `scope.json`                               | Which game items and recipes go on the map                                             | You, or the agent                                |
+| `manual/items.json`, `manual/recipes.json` | Items and recipes that the game data does not have                                     | You, or the agent                                |
+| `acquisition.json`                         | Where and how each item is found: star systems, worlds, method, note                   | You, or the agent                                |
+| `usage.json`                               | What items are good for, from player knowledge (community usages)                      | You, or the agent                                |
+| `archive/`                                 | Old CSV files from before the move to JSON, for reference only                         | Nobody                                           |
 
 The data is extracted from the game files, not from the wiki. The [NMSE](https://github.com/vectorcmdr/NMSE)
 project (an open-source save editor) unpacks the game files with MBINCompiler and commits the result as JSON in
@@ -21,6 +21,24 @@ project (an open-source save editor) unpacks the game files with MBINCompiler an
 
 The wiki ([nomanssky.fandom.com](https://nomanssky.fandom.com)) is only a cross-check. It lags behind the game.
 When the wiki and the game data disagree, the game data wins.
+
+## Item types
+
+Each item has a `type`, one of `resource`, `product`, `technology`, `building`, `curiosity`, `trade-good` and
+`food`. The map filters by it. `npm run data:update` derives it from the game's tables (`itemTypeOf()` in
+`scripts/lib/convertGameData.ts`):
+
+| Type         | Game data                                                                                                                                                   |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `resource`   | Substances (Raw Materials, and records with only a substance Category, e.g. Pugneum, Nanite Cluster)                                                        |
+| `product`    | Products: Component, Consumable, CustomisationPart, Tradeable in the Products file (Circuit Board), and seeds and plants (groups Plantable Seed, Orb Plant) |
+| `technology` | Technology files and records with a `Teach` field (installed technology and upgrades), and corvette parts (Corvette file)                                   |
+| `building`   | ProductCategory BuildingPart (base parts) and Maintenance objects (locks, chests)                                                                           |
+| `curiosity`  | ProductCategory Curiosity, SpaceSalvage, ExhibitBone                                                                                                        |
+| `trade-good` | The Trade file, and Tradeable items outside the Products file (Star Silk, Living Pearl)                                                                     |
+| `food`       | The Food file (cooking)                                                                                                                                     |
+
+Items in `manual/items.json` need a `type` too.
 
 ## Last change: 2026-12-19, items that only other recipes need
 

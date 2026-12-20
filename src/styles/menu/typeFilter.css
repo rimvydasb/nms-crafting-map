@@ -1,0 +1,44 @@
+.type-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.type-filter legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.type-filter label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid var(--box-border);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+  transition:
+    border-color 100ms,
+    color 100ms;
+}
+
+.type-filter label.checked {
+  border-color: var(--orange-0);
+  color: var(--orange-0);
+  background-color: rgba(248, 188, 99, 0.08);
+}
+
+.type-filter input[type="checkbox"] {
+  margin: 0;
+  accent-color: var(--orange-0);
+}

@@ -4,11 +4,12 @@ import { SearchAction } from "../model/search";
 import { MenuProps } from "../UI/menu/menuProps";
 import { ItemPanelProps } from "../UI/itemPanel";
 import { RecipeGraph } from "../domain/RecipeGraph";
-import { preferredMode, SelectionQuery, selectSubgraph } from "../domain/selection";
+import { ALL_ITEM_TYPES, preferredMode, SelectionQuery, selectSubgraph } from "../domain/selection";
+import { ItemType } from "../domain/types";
 import { createRecipeGraph } from "../data/loadGameData";
 import { ViewModelBuilder, ViewNode } from "./viewModel";
 
-const INITIAL_QUERY: SelectionQuery = { search: "", mode: "recipe" };
+const INITIAL_QUERY: SelectionQuery = { search: "", mode: "recipe", types: ALL_ITEM_TYPES };
 
 /** Connects the data (RecipeGraph), the search state and the D3 map. */
 export class Graph {
@@ -46,8 +47,10 @@ export class Graph {
       onSearch: (name) => this.triggerAction("SEARCH", name),
       onDirection: () => this.triggerAction("TOGGLE_DIRECTION"),
       onReset: () => this.triggerAction("RESET_SEARCH"),
+      onToggleType: (type) => this.triggerAction("TOGGLE_TYPE", type),
       search: this.query.search,
       mode: this.query.mode,
+      types: this.query.types,
     };
   }
 
@@ -83,6 +86,18 @@ export class Graph {
       case "TOGGLE_DIRECTION":
         this.query = { ...this.query, mode: this.query.mode === "recipe" ? "usage" : "recipe" };
         break;
+      case "TOGGLE_TYPE": {
+        const types = new Set(this.query.types);
+        const type = args[0] as ItemType;
+        if (!types.delete(type)) {
+          types.add(type);
+        }
+        this.query = { ...this.query, types };
+        if (this.selected && !types.has(this.selected.item.type)) {
+          this.selected = undefined;
+        }
+        break;
+      }
       case "RESET_SEARCH":
         this.query = INITIAL_QUERY;
         this.selected = undefined;
@@ -94,7 +109,11 @@ export class Graph {
   /** Focuses the element and shows its recipes or usages, whichever it has (the current mode if both). */
   private select(node: ViewNode) {
     this.selected = node;
-    this.query = { search: node.item.name, mode: preferredMode(this.recipeGraph, node.item.id, this.query.mode) };
+    this.query = {
+      ...this.query,
+      search: node.item.name,
+      mode: preferredMode(this.recipeGraph, node.item.id, this.query.mode),
+    };
     this.render();
   }
 

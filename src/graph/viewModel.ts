@@ -51,6 +51,7 @@ export class ViewModelBuilder {
       return node;
     });
 
+    const shown = new Set(selection.itemIds);
     const links = new Map<string, { source: ViewNode; target: ViewNode; recipes: ResolvedRecipe[] }>();
     selection.recipes.forEach((recipe) => {
       const resolved = this.graph.resolve(recipe);
@@ -58,6 +59,10 @@ export class ViewModelBuilder {
       new Set(recipe.inputs.map((i) => i.item)).forEach((input) => {
         // An item that is both input and output of a recipe (e.g. a catalyst) gets no self-arrow.
         if (input === recipe.output.item) {
+          return;
+        }
+        // An input of a hidden type has no node, so no arrow.
+        if (!shown.has(input)) {
           return;
         }
         const key = linkKey(input, recipe.output.item);

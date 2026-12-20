@@ -1,9 +1,10 @@
-import { GameDataSource, Item, RecipeSource } from "../src/domain/types";
+import { GameDataSource, Item, ItemType, RecipeSource } from "../src/domain/types";
 
-export function item(id: string, name: string, value: number | null = 10): Item {
+export function item(id: string, name: string, value: number | null = 10, type: ItemType = "resource"): Item {
   return {
     id,
     name,
+    type,
     itemSpecialKind: "Test",
     typeLabel: "Test",
     value,
@@ -34,7 +35,7 @@ export function fixtureData(): GameDataSource {
       item("chromatic_metal", "Chromatic Metal", 245),
       item("carbon", "Carbon", 12),
       item("condensed_carbon", "Condensed Carbon", 24),
-      item("antimatter", "Antimatter", 5233),
+      item("antimatter", "Antimatter", 5233, "product"),
       item("sodium", "Sodium", 41),
       item("sodium_nitrate", "Sodium Nitrate", null),
     ],
