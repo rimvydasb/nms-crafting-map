@@ -81,7 +81,13 @@ export class ViewModelBuilder {
     };
   }
 
-  private node(id: ItemId): ViewNode {
+  /** Every node made so far, shown on the map or not. */
+  get allNodes(): Iterable<ViewNode> {
+    return this.nodeCache.values();
+  }
+
+  /** The node of an item, the same object in every build. */
+  node(id: ItemId): ViewNode {
     let node = this.nodeCache.get(id);
     if (!node) {
       node = { item: this.graph.requireItem(id), focused: false };
