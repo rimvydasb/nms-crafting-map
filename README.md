@@ -72,7 +72,7 @@ and shows an error overlay in `npm run dev`.
 1. Add the icon to `public/assets/` (e.g. `my_item.png`).
 2. Add the item to `data/manual/items.json`:
    ```json
-   { "id": "my_item", "name": "My Item", "category": "Special", "type": "Component",
+   { "id": "my_item", "name": "My Item", "itemSpecialKind": "Special", "typeLabel": "Component",
      "value": 1000, "image": "my_item.png", "wikiPath": "/wiki/My_Item" }
    ```
    `id` is lower_snake_case and must never change once used. `value` and `wikiPath` may be `null`.

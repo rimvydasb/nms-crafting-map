@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { RecipeGraph } from "../../src/domain/RecipeGraph";
-import { selectSubgraph } from "../../src/domain/selection";
+import { ALL_ITEM_TYPES, selectSubgraph } from "../../src/domain/selection";
 import { ViewModelBuilder } from "../../src/graph/viewModel";
 import { fixtureData } from "../fixture";
 
 const graph = RecipeGraph.fromData(fixtureData());
-const all = () => selectSubgraph(graph, { search: "", mode: "recipe" });
+const all = () => selectSubgraph(graph, { search: "", mode: "recipe", types: ALL_ITEM_TYPES });
 
 describe("ViewModelBuilder", () => {
   it("makes one directed link per ingredient→product pair", () => {
@@ -44,7 +44,9 @@ describe("ViewModelBuilder", () => {
   });
 
   it("marks matched items as focused", () => {
-    const { nodes } = new ViewModelBuilder(graph).build(selectSubgraph(graph, { search: "copper", mode: "usage" }));
+    const { nodes } = new ViewModelBuilder(graph).build(
+      selectSubgraph(graph, { search: "copper", mode: "usage", types: ALL_ITEM_TYPES }),
+    );
     expect(nodes.filter((n) => n.focused).map((n) => n.item.id)).toEqual(["copper"]);
   });
 
@@ -54,7 +56,7 @@ describe("ViewModelBuilder", () => {
     const copper = first.nodes.find((n) => n.item.id === "copper");
     if (!copper) throw new Error("missing");
     copper.x = 123;
-    const second = builder.build(selectSubgraph(graph, { search: "copper", mode: "usage" }));
+    const second = builder.build(selectSubgraph(graph, { search: "copper", mode: "usage", types: ALL_ITEM_TYPES }));
     expect(second.nodes.find((n) => n.item.id === "copper")).toBe(copper);
     expect(copper.x).toBe(123);
     expect(graph.requireItem("copper")).not.toHaveProperty("x");

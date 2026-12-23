@@ -1,7 +1,7 @@
 import { validateAcquisition } from "./acquisition.ts";
 import { ITEM_ID_PATTERN, recipeId } from "./ids.ts";
 import { validateCommunityUsage, validateGameUsages } from "./usage.ts";
-import { GameDataSource, Ingredient, RECIPE_TYPES } from "./types.ts";
+import { GameDataSource, Ingredient, isItemType, ITEM_TYPE_IDS, RECIPE_TYPES } from "./types.ts";
 
 export type ValidationIssue = {
   /** Where the problem is, e.g. "recipes[12].inputs[1].item". */
@@ -42,6 +42,9 @@ export function validateGameData(data: GameDataSource): ValidationIssue[] {
         add(`${path}.name`, `item name "${item.name}" is also used by "${other}"`);
       }
       itemNames.set(key, item.id);
+    }
+    if (!isItemType(item.type)) {
+      add(`${path}.type`, `unknown item type ${JSON.stringify(item.type)} (use one of ${ITEM_TYPE_IDS.join(", ")})`);
     }
     if (typeof item.image !== "string" || !item.image) {
       add(`${path}.image`, "item image is empty");

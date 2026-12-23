@@ -72,6 +72,7 @@
 
 /* Where to get it */
 
+#item-panel .item-kind,
 #item-panel .item-sources,
 #item-panel .item-usages {
   display: flex;

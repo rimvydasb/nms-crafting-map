@@ -1,7 +1,7 @@
 // Converts game data extracted from the No Man's Sky game files (the JSON databases of the NMSE project)
 // into the map's own format. Pure: no network, no file system, so it can be tested.
 import { itemIdFromName, recipeId } from "../../src/domain/ids";
-import { Ingredient, Item, ItemId, RecipeSource } from "../../src/domain/types";
+import { Ingredient, Item, ItemId, ItemType, RecipeSource } from "../../src/domain/types";
 import { GameUsage, sortGameUsages } from "../../src/domain/usage";
 
 /** An item as it is in the source JSON files. Only the fields that are used. */
@@ -10,6 +10,8 @@ export type SourceItem = {
   readonly Name?: string | null;
   readonly Icon?: string | null;
   readonly Category?: string | null;
+  /** Product records: Component, Consumable, Tradeable, Curiosity, BuildingPart, CustomisationPart... */
+  readonly ProductCategory?: string | null;
   readonly Group?: string | null;
   readonly BaseValueUnits?: number | null;
   readonly CurrencyType?: string | null;
@@ -181,7 +183,7 @@ export function convertGameData(
   const items: Item[] = [];
   const icons: Conversion["icons"] = [];
   for (const gameId of [...inScope].sort()) {
-    const item = sourceItems.get(gameId)?.item as SourceItem;
+    const { file, item } = sourceItems.get(gameId) as { file: string; item: SourceItem };
     const rename = scope.names?.[gameId];
     const name = rename?.name ?? item.Name?.trim();
     if (!name) {
@@ -210,8 +212,9 @@ export function convertGameData(
     items.push({
       id,
       name,
-      category: item.Category ?? "",
-      type: item.Group ?? "",
+      type: itemTypeOf(file, item),
+      itemSpecialKind: item.Category ?? "",
+      typeLabel: item.Group ?? "",
       value: item.CurrencyType === "Credits" && typeof item.BaseValueUnits === "number" ? item.BaseValueUnits : null,
       image,
       wikiPath:
@@ -254,6 +257,57 @@ export function convertGameData(
 const TECHNOLOGY_FILES = new Set(["Technology", "Technology Module", "Upgrades", "Constructed Technology", "Exocraft"]);
 /** Files whose items are base, space station or corvette parts. */
 const BUILDING_FILES = new Set(["Buildings", "Station", "Corvette"]);
+/** Product categories of things the player keeps or collects rather than uses up or builds. */
+const CURIOSITY_CATEGORIES = new Set(["Curiosity", "SpaceSalvage", "ExhibitBone"]);
+/** Groups of seeds and plants: products the player carries and plants, though the game files them as BuildingPart. */
+const PLANT_GROUPS = new Set(["Plantable Seed", "Orb Plant"]);
+/** Technology categories of objects placed in the world (sunken chests, locks) rather than installed. */
+const PLACED_TECHNOLOGY = "Maintenance";
+
+/**
+ * The map's item type, from the game's tables:
+ * - Food and Trade files: food and trade goods;
+ * - Corvette file: technology (engines, stabilisers and other modules fitted to a corvette);
+ * - seeds and plants (groups Plantable Seed, Orb Plant): products;
+ * - technologies (technology files without a product category, or records with a `Teach` field): technology, except
+ *   maintenance objects, which are placed like buildings;
+ * - products, by ProductCategory: BuildingPart is building; Curiosity, SpaceSalvage and ExhibitBone are curiosities;
+ *   Tradeable is a product in the Products file (crafted goods such as Circuit Board) and a trade good elsewhere;
+ *   Component, Consumable, CustomisationPart and the rest are products;
+ * - everything else is a substance: resource.
+ */
+export function itemTypeOf(file: string, item: SourceItem): ItemType {
+  if (file === "Food") {
+    return "food";
+  }
+  if (file === "Trade") {
+    return "trade-good";
+  }
+  if (file === "Corvette") {
+    return "technology";
+  }
+  if (item.Group && PLANT_GROUPS.has(item.Group)) {
+    return "product";
+  }
+  const product = item.ProductCategory && item.ProductCategory !== "None" ? item.ProductCategory : null;
+  if (file === "Technology Module" || (!product && (TECHNOLOGY_FILES.has(file) || item.Teach != null))) {
+    return item.Category === PLACED_TECHNOLOGY ? "building" : "technology";
+  }
+  if (!product) {
+    return "resource";
+  }
+  if (product === "BuildingPart") {
+    return "building";
+  }
+  if (CURIOSITY_CATEGORIES.has(product)) {
+    return "curiosity";
+  }
+  if (product === "Tradeable") {
+    return file === "Products" ? "product" : "trade-good";
+  }
+  return "product";
+}
+
 /** The game's damaged starship and Multi-Tool slots: their RequiredItems are the repair cost. */
 const DAMAGED_SLOT = /^(SHIP|WEAP)(SLOT|SENT|EASY)_DMG\d+$/;
 const NANITE_CLUSTER = "TECHFRAG";

@@ -12,11 +12,36 @@ export type ItemId = string;
 export type RecipeType = "crafting" | "refining";
 export const RECIPE_TYPES: readonly RecipeType[] = ["crafting", "refining"];
 
+/**
+ * What an item is, in the terms players use. Derived from the game's tables (substance, product, technology) and the
+ * product's ProductCategory, see itemTypeOf() in scripts/lib/convertGameData.ts.
+ */
+export const ITEM_TYPES = {
+  resource: "Resources",
+  product: "Products",
+  technology: "Technology",
+  building: "Building",
+  curiosity: "Curiosities",
+  "trade-good": "Trade goods",
+  food: "Food (Cooking)",
+} as const;
+
+export type ItemType = keyof typeof ITEM_TYPES;
+export const ITEM_TYPE_IDS = Object.keys(ITEM_TYPES) as ItemType[];
+
+export function isItemType(value: unknown): value is ItemType {
+  return typeof value === "string" && Object.hasOwn(ITEM_TYPES, value);
+}
+
 export type Item = {
   readonly id: ItemId;
   readonly name: string;
-  readonly category: string;
-  readonly type: string;
+  /** What the item is: resource, product, technology... */
+  readonly type: ItemType;
+  /** The game's Category: a substance class (Earth, Stellar...) or where a technology installs (Weapon, AllShipsExceptAlien...). "" for products. */
+  readonly itemSpecialKind: string;
+  /** The game's descriptive label (its Group), e.g. "Orbital Platform Evaluation Device". */
+  readonly typeLabel: string;
   /** Unit value in units ($). null when unknown. */
   readonly value: number | null;
   /** Icon file name, relative to the site's assets/ folder. */

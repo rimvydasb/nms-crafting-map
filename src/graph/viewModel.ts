@@ -51,6 +51,7 @@ export class ViewModelBuilder {
       return node;
     });
 
+    const shown = new Set(selection.itemIds);
     const links = new Map<string, { source: ViewNode; target: ViewNode; recipes: ResolvedRecipe[] }>();
     selection.recipes.forEach((recipe) => {
       const resolved = this.graph.resolve(recipe);
@@ -58,6 +59,10 @@ export class ViewModelBuilder {
       new Set(recipe.inputs.map((i) => i.item)).forEach((input) => {
         // An item that is both input and output of a recipe (e.g. a catalyst) gets no self-arrow.
         if (input === recipe.output.item) {
+          return;
+        }
+        // With no search, an input of a hidden type has no node, so no arrow.
+        if (!shown.has(input)) {
           return;
         }
         const key = linkKey(input, recipe.output.item);
@@ -76,7 +81,13 @@ export class ViewModelBuilder {
     };
   }
 
-  private node(id: ItemId): ViewNode {
+  /** Every node made so far, shown on the map or not. */
+  get allNodes(): Iterable<ViewNode> {
+    return this.nodeCache.values();
+  }
+
+  /** The node of an item, the same object in every build. */
+  node(id: ItemId): ViewNode {
     let node = this.nodeCache.get(id);
     if (!node) {
       node = { item: this.graph.requireItem(id), focused: false };

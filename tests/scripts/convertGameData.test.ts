@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { convertGameData, gameUsages, Scope, SourceItem, SourceRecipe } from "../../scripts/lib/convertGameData";
+import {
+  convertGameData,
+  gameUsages,
+  itemTypeOf,
+  Scope,
+  SourceItem,
+  SourceRecipe,
+} from "../../scripts/lib/convertGameData";
 
 function sourceItems(entries: [string, SourceItem][]) {
   return new Map(entries.map(([file, item]) => [item.Id, { file, item }]));
@@ -255,5 +262,43 @@ describe("gameUsages", () => {
   it("counts damaged slots as repairs even when excluded, and skips other excluded items", () => {
     expect(of("CRYSTAL")).toEqual(["egg-modifier", "repair", "selling"]);
     expect(of("SEED")).toEqual(["planting"]);
+  });
+});
+
+describe("itemTypeOf", () => {
+  const type = (file: string, item: Partial<SourceItem>) => itemTypeOf(file, { Id: "X", ...item });
+
+  it("reads substances as resources", () => {
+    expect(type("Raw Materials", { Category: "Earth" })).toBe("resource");
+    expect(type("Curiosities", { Category: "Special" })).toBe("resource");
+  });
+
+  it("reads technologies by file or Teach field, and maintenance objects as buildings", () => {
+    expect(type("Exocraft", { ProductCategory: "None" })).toBe("technology");
+    expect(type("Upgrades", {})).toBe("technology");
+    expect(type("Others", { Category: "Mech", Teach: false })).toBe("technology");
+    expect(type("Technology", { Category: "Maintenance", Teach: false })).toBe("building");
+  });
+
+  it("reads products by their product category", () => {
+    expect(type("Buildings", { ProductCategory: "BuildingPart" })).toBe("building");
+    expect(type("Products", { ProductCategory: "BuildingPart" })).toBe("building");
+    expect(type("Others", { ProductCategory: "SpaceSalvage" })).toBe("curiosity");
+    expect(type("Curiosities", { ProductCategory: "Curiosity" })).toBe("curiosity");
+    expect(type("Products", { ProductCategory: "Tradeable" })).toBe("product");
+    expect(type("Curiosities", { ProductCategory: "Tradeable" })).toBe("trade-good");
+    expect(type("Upgrades", { ProductCategory: "Consumable" })).toBe("product");
+    expect(type("Others", { ProductCategory: "CustomisationPart" })).toBe("product");
+  });
+
+  it("reads corvette parts as technology, and seeds and plants as products", () => {
+    expect(type("Corvette", { ProductCategory: "BuildingPart", Group: "Corvette Main Engine" })).toBe("technology");
+    expect(type("Products", { ProductCategory: "BuildingPart", Group: "Plantable Seed" })).toBe("product");
+    expect(type("Products", { ProductCategory: "BuildingPart", Group: "Orb Plant" })).toBe("product");
+  });
+
+  it("reads the Food and Trade files as food and trade goods", () => {
+    expect(type("Food", { ProductCategory: "Consumable" })).toBe("food");
+    expect(type("Trade", { ProductCategory: "Tradeable" })).toBe("trade-good");
   });
 });
